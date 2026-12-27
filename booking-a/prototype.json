@@ -1,0 +1,546 @@
+{
+  "links": [
+    {
+      "network": false,
+      "id": "main",
+      "name": "Основная",
+      "source": "",
+      "ya": "",
+      "vk": "",
+      "staff": -1,
+      "items": [],
+      "branches": [
+        0
+      ],
+      "prefs": {
+        "values": [
+          [
+            "mode",
+            "Меню"
+          ],
+          [
+            "layout",
+            "tags"
+          ],
+          [
+            "serviceLayout",
+            "tags"
+          ],
+          [
+            "scheme",
+            "light"
+          ],
+          [
+            "v0",
+            "Segoe UI"
+          ],
+          [
+            "v1",
+            "Segoe UI"
+          ],
+          [
+            "v2",
+            "#cbd8d3"
+          ],
+          [
+            "v3",
+            "#14785e"
+          ]
+        ],
+        "quick": true,
+        "compact": false,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "ads": [
+          {
+            "enabled": true,
+            "title": "Познакомьтесь с PIMENOV",
+            "text": "Барберы, услуги и атмосфера салона",
+            "page": "start",
+            "position": "top",
+            "from": "",
+            "to": "",
+            "url": "https://pimenov.one/"
+          }
+        ]
+      },
+      "primary": true
+    },
+    {
+      "network": true,
+      "id": "network",
+      "name": "Основная",
+      "source": "",
+      "ya": "",
+      "vk": "",
+      "staff": -1,
+      "items": [],
+      "branches": [
+        0,
+        1,
+        2
+      ],
+      "prefs": {
+        "values": [
+          [
+            "mode",
+            "Меню"
+          ],
+          [
+            "layout",
+            "tags"
+          ],
+          [
+            "serviceLayout",
+            "tags"
+          ],
+          [
+            "scheme",
+            "light"
+          ],
+          [
+            "v0",
+            "Segoe UI"
+          ],
+          [
+            "v1",
+            "Segoe UI"
+          ],
+          [
+            "v2",
+            "#cbd8d3"
+          ],
+          [
+            "v3",
+            "#14785e"
+          ]
+        ],
+        "quick": true,
+        "compact": false,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "ads": [
+          {
+            "enabled": true,
+            "title": "Познакомьтесь с PIMENOV",
+            "text": "Барберы, услуги и атмосфера салона",
+            "page": "start",
+            "position": "top",
+            "from": "",
+            "to": "",
+            "url": "https://pimenov.one/"
+          }
+        ]
+      },
+      "primary": true
+    },
+    {
+      "network": false,
+      "id": "vk",
+      "name": "VK Таргет",
+      "source": "vk",
+      "ya": "",
+      "vk": "",
+      "staff": -1,
+      "items": [],
+      "branches": [
+        0
+      ],
+      "primary": false,
+      "prefs": {
+        "values": [
+          [
+            "mode",
+            "Меню"
+          ],
+          [
+            "layout",
+            "tags"
+          ],
+          [
+            "serviceLayout",
+            "tags"
+          ],
+          [
+            "scheme",
+            "light"
+          ],
+          [
+            "v0",
+            "Segoe UI"
+          ],
+          [
+            "v1",
+            "Segoe UI"
+          ],
+          [
+            "v2",
+            "#cbd8d3"
+          ],
+          [
+            "v3",
+            "#14785e"
+          ]
+        ],
+        "quick": true,
+        "compact": false,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "ads": [
+          {
+            "enabled": true,
+            "title": "Познакомьтесь с PIMENOV",
+            "text": "Барберы, услуги и атмосфера салона",
+            "page": "start",
+            "position": "top",
+            "from": "",
+            "to": "",
+            "url": "https://pimenov.one/"
+          }
+        ]
+      }
+    },
+    {
+      "network": false,
+      "id": "ya",
+      "name": "Яндекс Бизнес",
+      "source": "yandex_business",
+      "ya": "",
+      "vk": "",
+      "staff": -1,
+      "items": [],
+      "branches": [
+        0
+      ],
+      "primary": false,
+      "prefs": {
+        "values": [
+          [
+            "mode",
+            "Меню"
+          ],
+          [
+            "layout",
+            "tags"
+          ],
+          [
+            "serviceLayout",
+            "tags"
+          ],
+          [
+            "scheme",
+            "light"
+          ],
+          [
+            "v0",
+            "Segoe UI"
+          ],
+          [
+            "v1",
+            "Segoe UI"
+          ],
+          [
+            "v2",
+            "#cbd8d3"
+          ],
+          [
+            "v3",
+            "#14785e"
+          ]
+        ],
+        "quick": true,
+        "compact": false,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "ads": [
+          {
+            "enabled": true,
+            "title": "Познакомьтесь с PIMENOV",
+            "text": "Барберы, услуги и атмосфера салона",
+            "page": "start",
+            "position": "top",
+            "from": "",
+            "to": "",
+            "url": "https://pimenov.one/"
+          }
+        ]
+      }
+    },
+    {
+      "network": false,
+      "id": "mnac",
+      "name": "Мнац",
+      "source": "",
+      "ya": "",
+      "vk": "",
+      "staff": 0,
+      "items": [],
+      "branches": [
+        0
+      ],
+      "primary": false,
+      "prefs": {
+        "values": [
+          [
+            "mode",
+            "Меню"
+          ],
+          [
+            "layout",
+            "tags"
+          ],
+          [
+            "serviceLayout",
+            "tags"
+          ],
+          [
+            "scheme",
+            "light"
+          ],
+          [
+            "v0",
+            "Segoe UI"
+          ],
+          [
+            "v1",
+            "Segoe UI"
+          ],
+          [
+            "v2",
+            "#cbd8d3"
+          ],
+          [
+            "v3",
+            "#14785e"
+          ]
+        ],
+        "quick": true,
+        "compact": false,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "ads": [
+          {
+            "enabled": true,
+            "title": "Познакомьтесь с PIMENOV",
+            "text": "Барберы, услуги и атмосфера салона",
+            "page": "start",
+            "position": "top",
+            "from": "",
+            "to": "",
+            "url": "https://pimenov.one/"
+          }
+        ]
+      }
+    },
+    {
+      "network": false,
+      "id": "hair",
+      "name": "Стрижка",
+      "source": "",
+      "ya": "",
+      "vk": "",
+      "staff": -1,
+      "items": [
+        0
+      ],
+      "branches": [
+        0
+      ],
+      "primary": false,
+      "prefs": {
+        "values": [
+          [
+            "mode",
+            "Меню"
+          ],
+          [
+            "layout",
+            "tags"
+          ],
+          [
+            "serviceLayout",
+            "tags"
+          ],
+          [
+            "scheme",
+            "light"
+          ],
+          [
+            "v0",
+            "Segoe UI"
+          ],
+          [
+            "v1",
+            "Segoe UI"
+          ],
+          [
+            "v2",
+            "#cbd8d3"
+          ],
+          [
+            "v3",
+            "#14785e"
+          ]
+        ],
+        "quick": true,
+        "compact": false,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "ads": [
+          {
+            "enabled": true,
+            "title": "Познакомьтесь с PIMENOV",
+            "text": "Барберы, услуги и атмосфера салона",
+            "page": "start",
+            "position": "top",
+            "from": "",
+            "to": "",
+            "url": "https://pimenov.one/"
+          }
+        ]
+      }
+    },
+    {
+      "network": false,
+      "id": "set",
+      "name": "Подборка услуг",
+      "source": "",
+      "ya": "",
+      "vk": "",
+      "staff": -1,
+      "items": [
+        0,
+        1
+      ],
+      "branches": [
+        0
+      ],
+      "primary": false,
+      "prefs": {
+        "values": [
+          [
+            "mode",
+            "Меню"
+          ],
+          [
+            "layout",
+            "tags"
+          ],
+          [
+            "serviceLayout",
+            "tags"
+          ],
+          [
+            "scheme",
+            "light"
+          ],
+          [
+            "v0",
+            "Segoe UI"
+          ],
+          [
+            "v1",
+            "Segoe UI"
+          ],
+          [
+            "v2",
+            "#cbd8d3"
+          ],
+          [
+            "v3",
+            "#14785e"
+          ]
+        ],
+        "quick": true,
+        "compact": false,
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "ads": [
+          {
+            "enabled": true,
+            "title": "Познакомьтесь с PIMENOV",
+            "text": "Барберы, услуги и атмосфера салона",
+            "page": "start",
+            "position": "top",
+            "from": "",
+            "to": "",
+            "url": "https://pimenov.one/"
+          }
+        ]
+      }
+    }
+  ],
+  "accountRef": "pimenov-demo",
+  "networkEntry": {
+    "priority": [
+      "lastAllowedBranch",
+      "ipCityInLink",
+      "cityPicker"
+    ],
+    "skipSingleCity": true,
+    "allowBranchChange": true
+  },
+  "catalog": {
+    "masters": [
+      "Мнац",
+      "Алина"
+    ],
+    "services": [
+      "Стрижка",
+      "Коррекция бороды"
+    ]
+  },
+  "participants": {
+    "placement": "beforeSteps",
+    "max": 4,
+    "selfOptional": true
+  },
+  "serviceCategoryLayout": "tags",
+  "staffCategoryLayout": "tags",
+  "promoBlocks": [
+    {
+      "enabled": true,
+      "title": "Познакомьтесь с PIMENOV",
+      "text": "Барберы, услуги и атмосфера салона",
+      "page": "start",
+      "position": "top",
+      "from": "",
+      "to": "",
+      "url": "https://pimenov.one/"
+    }
+  ],
+  "mode": "Меню",
+  "order": [
+    "services",
+    "staff",
+    "time"
+  ],
+  "quick": true,
+  "heading": "Segoe UI",
+  "body": "Segoe UI",
+  "theme": "light",
+  "density": "spacious",
+  "outerBackground": "#cbd8d3",
+  "accent": "#14785e"
+}

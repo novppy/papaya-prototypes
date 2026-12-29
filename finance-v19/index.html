@@ -1,0 +1,1097 @@
+<!doctype html><html lang=ru><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>PAPAYA · Обзор собственника</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1320px;padding:0 4% 32px;background:#f6f5f0;color:#202d28;font:15px Arial,sans-serif}header,.row,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{height:76px;border-bottom:1px solid #deded5}strong{font-size:32px;letter-spacing:-2.5px;color:black}small{color:#69736c;font-size:13px;line-height:1.55}.push{margin-left:auto}h1{font-size:34px;letter-spacing:-1.6px;margin:26px 0}h2{font-size:19px;letter-spacing:-.6px;margin:0}button,select{cursor:pointer;background:white;border:none;color:inherit;font:inherit;border-radius:12px;padding:12px;text-align:left}button:hover,select:hover{box-shadow:0 0 0 2px #b4c6b7}main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}section,.card{background:white;border-radius:22px;padding:23px;min-width:0}.wide{grid-column:span 2}.hero{background:#163d34;color:white}.hero small{color:#c3d6c9}.gold{background:#f7dba4}.big{font-size:clamp(24px,2.4vw,36px);font-weight:600;letter-spacing:-1.2px;margin:12px 0}.arrow{float:right;font-size:18px}nav{gap:4px}nav button{background:#ffffff14;color:white;font-size:13px;padding:9px}.active{background:#d3ebba;color:#18392e}#bars{height:131px;display:flex;gap:1%;align-items:end;margin:16px 0 7px}#bars button{flex:1;padding:0;border-radius:5px 5px 2px 2px;background:#89b59b;height:100%;position:relative}#bars .chosen{background:#f6ce81}#bars button:hover{background:#d3ebba}.line{padding:13px 0;border-bottom:1px solid #ededeb;display:flex;justify-content:space-between;gap:8px}.strip{display:flex;overflow:hidden;height:17px;border-radius:6px;margin:18px 0}.strip button{padding:0;border-radius:0}.strip button:hover{opacity:.7}.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px}input{width:100%;accent-color:#19634e;margin:13px 0}.hint{background:#f6f5ef;padding:14px;border-radius:12px;line-height:1.45;margin-top:12px}p{line-height:1.5}dialog{border:none;border-radius:22px;width:min(460px,94%);padding:24px;color:inherit}dialog::backdrop{background:#10241e77}.muted{color:#68776c}.seats{display:flex;gap:5px;margin:20px 0}.seats i{flex:1;height:32px;background:#e6e9e3;border-radius:7px}.seats .staff{background:#408366}.tag{padding:6px 10px;background:#e8ebe1;border-radius:20px;font-size:12px}
+@media(max-width:930px){main{grid-template-columns:repeat(2,minmax(0,1fr))}.cash{grid-column:span 2}}@media(max-width:610px){main{display:flex;flex-direction:column;gap:10px}header{height:62px}header small{display:none}h1{font-size:28px;width:100%;margin:16px 0 0}.controls{margin-bottom:15px;gap:6px}.controls select{font-size:13px;padding:10px;max-width:55%}.controls .push{margin:0}section,.card{padding:18px}.big{font-size:28px}.hero .row{justify-content:space-between}.hero nav{margin:0}#bars{height:105px}}
+.gold,.hero{container-type:inline-size}.pair{display:flex;align-items:center;justify-content:space-between;margin:16px 0;gap:4px;clear:both;white-space:nowrap}.pair .big{margin:0;font-size:min(36px,7cqw)}.trend{text-align:right;font-size:min(25px,5.9cqw);font-weight:bold;letter-spacing:-.4px}.trend small{display:block;font-weight:400;letter-spacing:0;font-size:min(13px,4.4cqw)}.hero .trend{color:#f6ce81}.gold .trend small{color:#66532a}[hidden]{display:none!important}.compact{grid-column:span 1!important}.entry,.tip{display:block;width:100%;font-size:14px;padding:12px 0}.entry b{float:right}.entry:hover{box-shadow:none;background:#f8f8f4}.track{background:#eeeae2;height:6px;border-radius:4px;position:relative;margin-top:8px}.track i{display:block;height:100%;background:#60917f;border-radius:5px}.track em{position:absolute;width:2px;height:12px;top:-3px;background:#a16524}.hot{color:#ae482a}.picked,.tip{background:#edf3ed}.tip{padding:12px;margin:9px 0}.tip small,section>small{display:block;margin-top:5px}.chooser,progress{width:100%;background:#f5f4ed;margin:12px 0;accent-color:#296651}.config{gap:4px;padding:8px 0;border-bottom:1px solid #eee;font-size:13px}.config input{width:auto}.config button,.dates button{padding:7px;font-size:12px}.config button:disabled{opacity:.3}.dates{display:flex;justify-content:space-between}.done{float:right;background:#183e34;color:white}.line{flex-wrap:wrap}.config label{flex:1}dialog{max-height:90dvh}.compact nav{margin-left:0}header button{font-size:13px;padding:9px}#curve svg{max-height:200px}#bars{min-width:0}#bars button{min-width:0}.hero .big{font-size:min(36px,7cqw)}@media(max-width:500px){.tag{display:none}header button{margin-left:auto}dialog{padding:15px}.entry b{font-size:13px}.config{font-size:12px}.dates button{padding:6px}}.verdict{font-weight:bold;margin:12px 0;color:#236947;line-height:1.35}.verdict.hot{color:#a44025}.hero .verdict{color:#c7e9bc;font-size:14px}.hero .warn{color:#ffda90}.sub{font-weight:bold;margin-bottom:0}.hint small{display:block;margin-top:6px}.hot{color:#aa4527}#curve small button{padding:5px}.entry small{clear:both}#menu{display:flex;gap:4px;padding-top:14px}#menu button{background:transparent;padding:10px 14px}#menu .chosen{background:#193f36;color:white}#menu button:last-child{margin-left:auto;background:#f7dba4}#ledger{border:0;width:100%;height:calc(100dvh - 146px)}@media(max-width:520px){#menu button{font-size:13px;padding:10px 6px}}#menu{flex-wrap:wrap}#sett nav button{color:#243932;background:#e8ebe4;padding:11px 15px}#sett .done,#pop .done{background:#193f36;color:white;float:none}.balances{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px;margin:20px 0}.balances button{padding:22px;border-radius:20px}.balances .marked{outline:3px solid #649878}.debt,.item8{width:100%;display:grid;grid-template-columns:1.5fr 1fr 1fr;align-items:center;border-top:1px solid #ebeee9;border-radius:0;padding:16px 4px;gap:8px}.item8{display:block}.debt small{display:block}.debt>b{text-align:right}.pay{display:flex;align-items:center;gap:8px}.pay input[type=checkbox]{width:auto}.pay input[type=number],#budget,#via{width:115px;margin:6px 0 6px auto;border:1px solid #ddd;padding:10px;border-radius:10px;font:inherit}#via{width:100%}#pop summary{cursor:pointer;padding:12px 0;color:#28644d}@media(max-width:680px){.debt{grid-template-columns:1fr auto;font-size:13px}.debt span:nth-child(2){grid-row:2}.debt>b{grid-row:1;grid-column:2}.balances{grid-template-columns:1fr 1fr;gap:8px}.balances button{padding:12px;font-size:13px}.balances .big{font-size:clamp(16px,5vw,24px)}#sett nav button{padding:9px;font-size:13px}#ledger{height:calc(100dvh - 180px)}}#pc .done,#editor9 .done,#editorPay9 .done{float:none;background:#193f36;color:white}#pc section{margin-bottom:14px}.bar9{margin-top:16px;gap:6px}.chart9 svg{max-height:270px;display:block;margin:auto}#pc input[type=date]{width:auto;margin:4px;padding:10px;border:none;border-radius:8px}.scroll9{overflow:auto}.week9{display:grid;grid-template-columns:repeat(7,minmax(99px,1fr));gap:5px;margin:15px 3px;min-width:750px}.week9>div{background:#f6f5f0;padding:5px;border-radius:10px}.week9 button{font-size:13px;width:100%;padding:6px;background:transparent;overflow-wrap:anywhere}.week9 small{display:block}.week9 .chip9{background:#dcece1;margin-top:3px;font-size:12px;cursor:grab}.week9 .marked{outline:2px solid #35715f}#editor9 input,#editorPay9 input,#editor9 select{padding:10px;border:1px solid #ddd;border-radius:10px;width:100%;margin:5px 0 12px;font:inherit}#editor9 [readonly]{background:#eee}#pc select{max-width:100%}#pc .balances button{overflow-wrap:anywhere}@media(max-width:600px){#pc .balances button:last-child{grid-column:span 2}#pc .bar9 button,#pc select{padding:9px;font-size:13px}#pc section{padding:13px}}#dock10{display:grid;grid-template-columns:minmax(230px,1fr) minmax(0,1.8fr);gap:8px 26px;align-items:center;background:white;border-radius:18px;padding:14px 20px;margin:12px 0}.top10{display:grid;gap:12px;font-size:13px}.top10 b{display:block;font-size:18px;margin-top:3px}#dock10 .chart9{margin:0;padding:0;border-radius:0;width:100%;max-width:620px;justify-self:center;grid-column:2;grid-row:1/3}#dock10 .chart9 h2{display:none}#dock10 .chart9 svg{height:auto;max-height:none;aspect-ratio:800/205}.brief10{font-size:13px;gap:5px 12px}.brief10 button{padding:7px}.brief10 .push{margin-left:0}.week9 .over10{outline:2px solid #bc7132;background:#ffedcf}.week9 .chip9{cursor:grab}#pc .week9>div{min-height:74px}
+@media(min-width:1050px){.top10>div{display:flex;align-items:baseline;justify-content:space-between;gap:6px}.top10 b{font-size:17px}}
+@media(max-width:780px){#dock10{display:block;padding:12px}.top10{grid-template-columns:repeat(3,1fr);gap:4px}.top10>div:last-child{text-align:right}.top10,.brief10,#dock10 small{font-size:11px}.top10 b{font-size:clamp(12px,3vw,16px)}#dock10 .chart9{margin:10px auto}.brief10{flex-wrap:wrap}}
+#reports12{font-variant-numeric:tabular-nums}#reports12 .done,#art12 .done{background:#193f36;color:white;float:none}#reports12 .balances>div{background:white;padding:18px;border-radius:16px;min-width:0}#reports12 .balances .hero{background:#193f36}#reports12 .big{font-size:clamp(16px,2vw,27px);overflow-wrap:anywhere}.filter12{margin:12px 0;padding:14px}.filter12>button,.rt12 button{background:#e8ebe4}.filter12 label,#art12 label{display:block;color:#54685e;font-size:13px;margin:9px 0}.filter12 input[type=date],#art12 input:not([type=checkbox]),#art12 select{display:block;width:100%;padding:9px 7px;border-radius:9px;border:1px solid #d5dad6;margin:4px 0;font:inherit;color:#163d34;background:white}#reports12 input[type=checkbox],#pop input[type=checkbox]{width:auto;margin:0 6px 0 0}.pick12 label{display:block;padding:8px}.scroll12{overflow:auto}#reports12 table{border-collapse:collapse;min-width:620px;width:100%;font-size:14px;margin-top:12px}#reports12 :is(th,td){text-align:right;padding:10px 8px;border-bottom:1px solid #e8ebe4}#reports12 :is(th,td):first-child{text-align:left;min-width:190px;overflow-wrap:anywhere;max-width:330px}#reports12 td:not(:first-child){white-space:nowrap}#reports12 td button{font:inherit;background:none;padding:4px;color:inherit}#reports12 .result{background:#dfece4;font-weight:bold}#reports12 .section{background:#f6f4ee;font-weight:600}#reports12 .detail td:first-child{padding-left:30px}.g12{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:5px;margin:16px 0}.g12 i{display:block;height:8px;border-radius:6px;margin-top:9px}#pop .item8{overflow-wrap:anywhere}#pop .item8 small{display:block}#reports12 .rt12 button{white-space:normal}#pop{overflow-wrap:anywhere}@media(max-width:650px){#reports12 .balances{grid-template-columns:1fr}#reports12 section{padding:10px}.filter12 .row{gap:4px}#reports12 input[type=date]{max-width:140px}}@media print{body{padding:0;background:white}#menu,header,.all12,.filter12,.rt12,#reports12 .controls,#reports12 section h2+button,.g12{display:none!important}.scroll12{overflow:visible}#reports12 section{padding:0}#reports12 table{font-size:10px;min-width:0}#reports12 tr{break-inside:avoid}#reports12 tr[hidden]{display:table-row!important}#reports12 .balances .hero{color:black;background:white}}
+.block13{flex:1;min-width:min(100%,276px);padding:12px;background:#f7f7f3;border-radius:14px}.block13 .row{gap:5px}.block13 label{flex:1;min-width:110px}.tags13 button{padding:7px 10px}.tags13{margin-top:8px}.filter12 form{margin-top:14px}.filter12 select{max-width:100%}.switches13{border-top:1px solid #eee;margin-top:8px}.metrics13{margin:12px 0;background:#f7f7f3;padding:14px}.metrics13 small{display:block;margin-top:12px}.scroll12{max-height:74vh}#reports12 th{background:#f6f5f0;position:sticky;top:0;z-index:2;min-width:170px}#reports12 td:first-child,#reports12 th:first-child{position:sticky;left:0;z-index:1;background:#f7f7f3;min-width:235px}#reports12 th:first-child{z-index:3}#reports12 .result td:first-child{background:#dfece4}#reports12 .detail td:first-child{background:white}@media(max-width:600px){#reports12 td:first-child,#reports12 th:first-child{position:static;min-width:160px}.tags13 button{font-size:12px;padding:7px}}@media print{.scroll12{max-height:none}#reports12 th,#reports12 td:first-child{position:static!important;min-width:0!important}}.builder14>div{border-bottom:1px solid #e8e7df;padding:10px 0}.builder14 .row{gap:4px;flex-wrap:nowrap}.builder14 .row label{flex:1}.builder14 button{padding:7px}.builder14 details label{display:block;padding:6px}.builder14 [draggable]{cursor:grab}.analysis14 .opts14{margin-top:16px}.analysis14 select{display:block;margin-top:8px;background:#f5f4ee;max-width:100%}.analysis14 label{max-width:100%}.analysis14 .scroll12{margin-bottom:20px}#reports12 .analysis14 td:first-child button{color:#246651;font-weight:600}#reports12 td small{display:block;font-weight:400}.analysis14 .rt12{gap:6px}#pop button.done{float:none}#pop:has(.builder14){width:min(600px,96%)}@media print{.opts14{display:none}} #pop:has(#rule15){width:min(650px,96%)}#rule15 label{display:block;color:#54685e;margin:12px 0;font-size:13px}#rule15 input,#rule15 select{display:block;width:100%;margin:4px 0;padding:10px;border:1px solid #d5dad6;background:white;color:#163d34;border-radius:10px;font-size:15px}#rule15 small{display:block;margin:6px 0}#preview15{background:#f6f5f0;padding:15px;border-radius:14px;margin:12px 0;font-size:14px}#preview15 .line{padding:10px 0 4px}#apply15:disabled{opacity:.4}#rule15 .done{background:#193f36;color:white}#plan16{font:15px/1.45 'Segoe UI',Arial,sans-serif;color:#203730}#plan16 *{box-sizing:border-box}#plan16 h1{font-size:clamp(25px,3vw,34px);letter-spacing:-1px;margin:12px 0}#plan16 h2{font-size:19px;letter-spacing:-.4px;margin:12px 0}#plan16 small,.muted16{display:block;color:#65756c;font-size:13px;margin:6px 0}.layout16{display:grid;grid-template-columns:1fr 1.12fr;align-items:start;gap:18px}.layout16>*{min-width:0}.card16{background:white;padding:20px 24px;border-radius:20px;margin-bottom:14px}.dark16{background:#173f34;color:white}#plan16 .dark16 small{color:#d8e6d9}.sand16{background:#f8dfaf}.value16{font-size:clamp(26px,3vw,38px);font-weight:650;letter-spacing:-1px}.heading16,.line16,.slider16{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.line16{border-bottom:1px solid #83887735;padding:9px 0}.slider16{margin:18px 0 23px}.slider16 span{white-space:nowrap}#plan16 input,#plan16 button,#plan16 select{font:inherit;border:0;border-radius:10px;padding:9px 11px;background:white;color:inherit;width:auto;margin:0;max-width:100%}#plan16 button,#plan16 select{cursor:pointer}#plan16 input[type=number]{background:#f2f4ee;width:110px;text-align:right;font-weight:600}#plan16 input[type=range]{width:100%;margin:1px 0;accent-color:#216b56;cursor:pointer;padding:0}#plan16 input[type=checkbox]{accent-color:#216b56}.shade16{padding:12px;border-radius:12px;background:#f4f4ed}.rail16,.track16{display:flex;background:#eeeae0;border-radius:8px;overflow:hidden;height:14px;margin:12px 0}.track16{height:6px}.rail16 i,.track16 i{background:#368568}.rail16 i+i{background:#edb559}#plan16 .accent16{background:#173f34;color:white}#plan16 table{border-collapse:collapse;min-width:100%;font-size:13px}#plan16 td,#plan16 th{text-align:right;white-space:nowrap;padding:9px 5px;border-bottom:1px solid #eee}#plan16 td button,#plan16 .heading16 input{background:#f4f4ed}#plan16 td:first-child,#plan16 th:first-child{text-align:left}.live16{position:sticky;top:0;z-index:2;background:#e4eedf;color:#173f34;padding:10px 15px;border-radius:12px;margin:12px 0;font-weight:600;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}@media(max-width:850px){.layout16{display:block}.card16{padding:14px}.live16{font-size:13px}#plan16 .slider16 label{max-width:51%}}#closing17 .done{float:none;background:#173f34;color:white}#closing17 section{margin:14px 0}.card17{background:white;border-radius:20px;padding:20px}.card17.hero{background:#173f34}.card17 .big{font-size:clamp(17px,2.1vw,29px)}#closing17 input[type=month]{width:auto;margin-left:auto;border:0;background:white;padding:11px;border-radius:10px;font:inherit}.ck17{border-top:1px solid #e8ebe4;padding:16px 0;overflow-wrap:anywhere}.ck17 small,#closing17 small{display:block;margin:7px 0}.ck17 button{background:#f4f4ef;padding:9px 13px}.changed17{background:#fff1cf}#why17{padding:10px;border:1px solid #ddd;border-radius:8px}#closing17 select{max-width:100%}@media(max-width:640px){#closing17 .balances{grid-template-columns:1fr}#closing17 .push,#closing17 input[type=month]{margin-left:0}#closing17 .row{gap:6px}#closing17 section{padding:15px}} #prefs18 .split18{display:grid;grid-template-columns:1.55fr 1fr;gap:18px;align-items:start}.steps18{margin:12px 0 20px}.models18{display:grid;grid-template-columns:1fr 1fr;gap:10px}.models18 button{border:1px solid #deded5;font-weight:bold;padding:16px}.models18 .selected18{background:#e8f1e4;border-color:#42765a}#prefs18 small{display:block;font-weight:400;margin:6px 0}.summary18{background:#173f34;color:white;padding:22px;border-radius:20px;margin-bottom:15px}.summary18 small{color:#d5ecdd}#prefs18 .main18{color:white;background:#193f36}#prefs18 label{display:block;margin:16px 0}#prefs18 input:not([type=checkbox]),#prefs18 select,#from18,#name18{display:block;max-width:100%;margin-top:7px;border-radius:11px;border:1px solid #deded5;padding:11px;background:white;font:inherit;width:auto}#prefs18 .toggle18{display:flex;justify-content:space-between;align-items:center;gap:14px}#prefs18 input[type=checkbox]{appearance:none;background:#dadcd6;padding:3px;flex:none;width:42px;height:24px;border-radius:24px;cursor:pointer;margin:0}#prefs18 input[type=checkbox]:checked{background:#27614e}#prefs18 input[type=checkbox]:before{display:block;width:18px;height:18px;border-radius:100%;background:white;content:''}#prefs18 input[type=checkbox]:checked:before{transform:translateX(18px)}#prefs18 summary{cursor:pointer;padding:15px 0;border-top:1px solid #eee}#prefs18 details{margin:14px 0}.footer18{margin-top:20px}#prefs18 section{min-width:0}#prefs18 .line{flex-wrap:wrap}@media(max-width:850px){#prefs18 .split18{grid-template-columns:1fr}#prefs18 .row{gap:6px}#prefs18 button{padding:10px}#prefs18 section{padding:14px}header{height:auto;padding:10px 0}#settings{font-size:12px}}@media(max-width:580px){.models18{grid-template-columns:1fr}#prefs18 .push{margin-left:0}header strong{width:100%}} </style>
+<header><strong>papaya</strong><small>Финансы</small><span class="tag push">Собственник · Демонстрация</span><button id=settings onclick="config()">Настроить обзор</button><button onclick="route(8)">⚙ Мастер настройки</button></header><div id=menu><button onclick="route(0)" class=chosen>Обзор</button><button onclick="route(1)">Операции</button><button onclick="route(2)">Кассы</button><button onclick="route(3)">Взаиморасчёты</button><button onclick="route(4)">Календарь</button><button onclick="route(5)">Отчёты</button><button onclick="route(6)">Планирование</button><button onclick="route(7)">Закрытие периода</button><button onclick="route(1,true)">＋ Расход</button></div><div id=dashboard>
+<div class="row controls"><h1>Финансы</h1><select id=salon class=push aria-label="Филиал"><option>Все филиалы</option><option>Боря Брей · Центр</option><option>PIMENOV</option><option>Нравится!</option></select><select id=period aria-label="Период"><option>1–28 декабря</option><option>1–28 ноября</option></select></div>
+<main id=grid></main><p><small>Демо · Обзор и журнал используют отдельные примеры данных. 28 декабря 2026 г.　 /　 P&L за выбранный период. Остатки и прогноз всегда на сегодня. План распределён равномерно по дням. Прогноз на конец месяца сохраняет средний дневной темп за первые 28 дней. Все суммы и рекомендации иллюстративные.</small></p>
+</div><div id=prefs18 hidden></div><div id=closing17 hidden></div><div id=plan16 hidden></div><div id=reports12 hidden></div><div id=pc hidden></div><div id=sett hidden></div><iframe hidden id=ledger title="Операции и кассы"></iframe><dialog id=pop><div class=row><h2 id=title></h2><button class=push onclick="pop.close()" aria-label="Закрыть">✕</button></div><div id=body></div></dialog>
+<textarea hidden id=sourceDoc>&lt;!doctype html&gt;&lt;html lang="ru"&gt;&lt;meta charset="utf-8"&gt;&lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;&lt;title&gt;Papaya · Операции&lt;/title&gt;
+&lt;style&gt;
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:#f5f4f0;color:#20211e;font:14px "Segoe UI",Arial,sans-serif}main{max-width:1320px;margin:auto;padding:0 4% 48px}header,.row,nav,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{height:78px;border-bottom:1px solid #dddcd5;gap:24px}.logo{font:bold 32px Arial;letter-spacing:-2.6px;color:black}small,label,summary{display:block;color:#716f68;font-size:13px}small{margin-top:5px}.push{margin-left:auto}button,select,input{font:inherit;color:inherit;border:1px solid #e1dfd8;background:white;border-radius:11px;padding:11px 14px;min-width:0;max-width:100%}button,select,summary{cursor:pointer}button:hover{border-color:#777}.primary,.on{background:#20211e;color:white;border-color:#20211e}.title{margin:32px 0 22px}h1{font-size:34px;letter-spacing:-1.3px;margin:0}section,article,dialog{background:white;border-radius:20px;border:1px solid #e9e7df;padding:21px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:20px}article b{display:block;margin-top:12px;font-size:26px;letter-spacing:-.7px}article:last-child{background:#e8e4d8}.green{color:#197457}.red{color:#ac5038}nav{margin:18px 0}nav button{border:0;background:#f5f4f0;padding:9px 14px}.line{display:grid;grid-template-columns:1.35fr 2fr 1.65fr 1.5fr 1fr 14px;border-top:1px solid #eeede8;padding:16px 6px;cursor:pointer}.line:hover{background:#faf9f6}.head{font-size:12px;color:#777;cursor:default}.sum{text-align:right;font-variant-numeric:tabular-nums}.tag{background:#f4f2ec;border-radius:7px;padding:5px 8px;display:inline-block;font-size:12px}.off{opacity:.55}.off b{text-decoration:line-through}dialog{width:min(455px,100%);max-width:100%;max-height:96dvh;padding:24px}dialog::backdrop{background:#17181166}h2{margin:0;letter-spacing:-.6px}label{margin:15px 0}label input,label select{display:block;width:100%;margin-top:6px;color:#222;font-size:16px}input[type=checkbox]{display:inline;width:auto}#amount{width:85%;border:0;font-size:40px;font-weight:600;padding:12px 0;outline:none}form .primary{width:100%;padding:15px;margin-top:18px}summary{padding:10px 0;color:#34342f}p{line-height:1.6}#notice{color:#176b50}#list{overflow-wrap:anywhere}#query{flex:1;min-width:145px}#chips button{font-size:13px;padding:8px}#chips{gap:5px}#detail p{border-bottom:1px solid #eee;padding-bottom:10px}
+@media(max-width:800px){header{height:62px}header small,.head,.arrow,.source{display:none}.title{margin:22px 0 15px}h1{font-size:26px;width:100%}.title .push{margin:0}.cards{grid-template-columns:1fr 1fr;gap:7px}article:last-child{grid-column:span 2}article,section{padding:12px}article b{font-size:19px}.line{grid-template-columns:1fr auto;gap:5px;font-size:13px}.line&gt;:first-child{grid-row:2;color:#76756d;font-size:11px}.line&gt;:first-child small{display:inline}.line&gt;:nth-child(3){grid-row:2;text-align:right;font-size:11px}.line&gt;:nth-child(3) small{display:none}.line .sum{grid-column:2;grid-row:1}nav{gap:4px}nav button{padding:8px}dialog{padding:18px}#editor{margin:auto auto 0;max-height:100dvh;border-radius:20px 20px 0 0}.row&gt;*{max-width:100%}#scope{max-width:52%}}
+&lt;/style&gt;
+&lt;style&gt;header{height:auto;padding-top:12px;border:0}header&gt;*:not(select),#switch{display:none!important}header select.push{margin:0}main{padding:0 0 20px}.title{margin-top:16px}&lt;/style&gt;&lt;main&gt;&lt;header&gt;&lt;span class=logo&gt;papaya&lt;/span&gt;&lt;small&gt;Финансы&lt;/small&gt;&lt;select class=push id=scope aria-label="Область"&gt;&lt;/select&gt;&lt;small&gt;Демо · Собственник&lt;/small&gt;&lt;/header&gt;&lt;style&gt;
+#panel section{margin-bottom:14px}#panel h2{margin-bottom:8px}.hero{background:#193f36;color:white;border:0;padding:25px}.hero small{color:#d2e3d9}.big{font-size:clamp(28px,4vw,44px);letter-spacing:-1px;margin:9px 0}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:14px}.tile{display:block;width:100%;text-align:left;border:none;padding:0;margin:20px 0;font-size:26px;font-weight:600}.tile:hover{color:#197457}.strip{display:flex;height:22px;border-radius:8px;overflow:hidden;margin:22px 0}.strip button{padding:0;border:1px solid white;border-radius:0}.strip button:hover{opacity:.7}.item{display:flex;width:100%;text-align:left;align-items:center;gap:12px;border:0;border-top:1px solid #eee;border-radius:0;padding:17px 4px}.item:hover{background:#faf9f5}.dot{width:12px;height:12px;border-radius:4px}#panel section p{overflow-wrap:anywhere}#panel .tag{margin-bottom:7px}#panel .primary{background:#193f36}#panel .warn{background:#fae3c9;color:#924729}#panel .row button{padding:10px}#panel .row small{margin:0}#panel select{max-width:100%}#switch{gap:4px}#switch button{padding:10px}input{accent-color:#193f36}
+&lt;/style&gt;&lt;nav id=switch&gt;&lt;button onclick="page(0)"&gt;Кассы&lt;/button&gt;&lt;button onclick="page(1)"&gt;Операции&lt;/button&gt;&lt;button onclick="page(2)"&gt;100 ₽ выручки&lt;/button&gt;&lt;/nav&gt;&lt;div id=panel&gt;&lt;/div&gt;&lt;div id=journal hidden&gt;
+&lt;div class="row title"&gt;&lt;h1&gt;Журнал операций&lt;/h1&gt;&lt;button class=push onclick="start('Поступление')"&gt;＋ Поступление&lt;/button&gt;&lt;button onclick="start('Инкассация')"&gt;Ещё операции&lt;/button&gt;&lt;button class=primary onclick="start()"&gt;＋ Расход&lt;/button&gt;&lt;/div&gt;
+&lt;div class=cards id=cards&gt;&lt;/div&gt;&lt;section&gt;
+&lt;div class=row&gt;&lt;input id=query placeholder="Поиск по статье, сотруднику…" aria-label="Поиск"&gt;&lt;select id=period aria-label="Период"&gt;&lt;option&gt;Все даты&lt;/option&gt;&lt;option&gt;Сегодня&lt;/option&gt;&lt;option&gt;За 7 дней&lt;/option&gt;&lt;option&gt;За 30 дней&lt;/option&gt;&lt;/select&gt;&lt;select id=sourceFilter aria-label="Источник"&gt;&lt;/select&gt;&lt;button onclick="resetAll()"&gt;Сбросить&lt;/button&gt;&lt;/div&gt;
+&lt;nav id=tabs&gt;&lt;/nav&gt;&lt;p id=notice role=status&gt;&lt;/p&gt;&lt;div class="line head"&gt;&lt;span&gt;Дата операции&lt;/span&gt;&lt;span&gt;Статья / операция&lt;/span&gt;&lt;span&gt;Филиал / автор&lt;/span&gt;&lt;span&gt;Источник&lt;/span&gt;&lt;span class=sum&gt;Сумма&lt;/span&gt;&lt;/div&gt;&lt;div id=list&gt;&lt;/div&gt;&lt;small id=count&gt;&lt;/small&gt;&lt;/section&gt;
+&lt;p&gt;&lt;small&gt;Демонстрационные данные · Нажмите на операцию, чтобы увидеть детали и историю. Изменения хранятся до перезагрузки страницы.&lt;/small&gt;&lt;/p&gt;&lt;/div&gt;&lt;/main&gt;
+&lt;dialog id=editor&gt;&lt;form id=entry&gt;&lt;div class=row&gt;&lt;h2 id=heading&gt;&lt;/h2&gt;&lt;button class=push type=button onclick="editor.close()"&gt;К журналу ×&lt;/button&gt;&lt;/div&gt;
+&lt;div class=row&gt;&lt;input id=amount inputmode=decimal placeholder="0" required aria-label="Сумма" pattern="[0-9]+([.,][0-9]{1,2})?"&gt;&lt;h2&gt;₽&lt;/h2&gt;&lt;/div&gt;
+&lt;div class=row id=chips&gt;&lt;/div&gt;
+&lt;label&gt;Статья&lt;input id=category list=choices placeholder="Выберите или введите свою"&gt;&lt;datalist id=choices&gt;&lt;/datalist&gt;&lt;/label&gt;
+&lt;label&gt;Филиал или сеть&lt;select id=branch&gt;&lt;/select&gt;&lt;/label&gt;
+&lt;label&gt;Источник оплаты&lt;select id=source&gt;&lt;/select&gt;&lt;/label&gt;
+&lt;label id=repay&gt;&lt;input type=checkbox id=refund&gt; Необходимо возмещение&lt;/label&gt;
+&lt;details id=extra&gt;&lt;summary&gt;Подробнее · даты, распределение, чек&lt;/summary&gt;
+&lt;label&gt;Тип операции&lt;select id=kind&gt;&lt;/select&gt;&lt;/label&gt;&lt;label&gt;Дата операции&lt;input id=day type=date required&gt;&lt;/label&gt;&lt;label id=recognition&gt;Дата признания дохода или расхода&lt;input id=month type=date&gt;&lt;/label&gt;&lt;label id=splitLabel&gt;Распределение между филиалами&lt;select id=split&gt;&lt;option&gt;По выручке&lt;/option&gt;&lt;option&gt;Поровну&lt;/option&gt;&lt;option&gt;Без распределения&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;&lt;label&gt;Комментарий / получатель&lt;input id=note&gt;&lt;/label&gt;&lt;label&gt;Чек&lt;input id=receipt type=file accept="image/*,application/pdf"&gt;&lt;/label&gt;&lt;small id=attached&gt;&lt;/small&gt;&lt;/details&gt;
+&lt;p id=hint&gt;&lt;/p&gt;&lt;button class=primary id=submitBtn&gt;Сохранить&lt;/button&gt;&lt;/form&gt;&lt;/dialog&gt;
+&lt;dialog id=detail&gt;&lt;/dialog&gt;
+&lt;script&gt;
+const $=id=&gt;document.getElementById(id),esc=v=&gt;String(v??'').replaceAll('&amp;','&amp;amp;').replaceAll('&lt;','&amp;lt;').replaceAll('&gt;','&amp;gt;').replaceAll('"','&amp;quot;'),options=(id,a)=&gt;$(id).innerHTML=a.map(x=&gt;'&lt;option&gt;'+esc(x)+'&lt;/option&gt;').join(''),money=n=&gt;n.toLocaleString('ru-RU',{maximumFractionDigits:2})+' ₽',date=n=&gt;{let d=new Date();d.setDate(d.getDate()-n);return new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,10)},today=date(0),fmt=d=&gt;d.split('-').reverse().join('.');
+const branches=['PIMENOV','Боря Брей · Центр','Нравится!','Сеть Боря Брей · Центр','Вся компания'],sources=['Наличные','Терминал Сбер','СБП','Расчётный счёт','Мои средства','Средства сотрудника'],types=['Расход','Поступление','Инкассация','Внесение наличных'],cats=['Материалы','Кофе','Реклама','Аренда','Хозтовары','Интернет'],names=['Собственник','Алина','Егор'];
+options('scope',['Все филиалы',...branches]);options('branch',branches);options('sourceFilter',['Все источники',...sources]);options('kind',types);options('choices',cats);
+let rows=[[0,1,'Оплата визита',3200,0,1],[0,0,'Кофе',1450,0,4],[0,0,'Реклама',18000,3,3],[0,1,'Продажа косметики',2600,1,2],[0,2,'Передача управляющему',20000,2,0],[1,0,'Материалы',7250,1,0],[1,1,'Оплата визита',2100,0,0],[2,3,'Размен',3000,0,0],[3,0,'Интернет',1500,2,3]].map(([d,k,c,a,b,s],i)=&gt;({d:date(d),k,c,a,b,s,m:date(d).slice(0,7),user:names[s===4?0:i%3],history:[],split:b&gt;=3?'По выручке':''}));
+for(let r of rows)r.catId=parent.match12(r.k,r.c);let view=0;let tab=0,current=null;
+function rename12(id,n){for(let r of rows)if(r.catId===id)r.c=n}
+const personal=r=&gt;r.s&gt;=4,flow=r=&gt;personal(r)||r.cancel?0:r.a*(r.k%2?1:-1),pl=r=&gt;r.settled||parent.noProfit12(r.catId)?"Расчёт без повторного начисления":r.k&gt;1||r.cancel?'Не влияет':r.m.split('-').reverse().join('.')+' · '+money(r.k?r.a:-r.a);
+function render(){if(window.frameElement&amp;&amp;view===1)parent.reflect(1);
+let b=scope.selectedIndex-1,s=sourceFilter.selectedIndex-1,q=query.value.trim().toLowerCase(),a=rows.filter(r=&gt;(b&lt;0||b===4||b===r.b||b===3&amp;&amp;r.b===1)&amp;&amp;(s&lt;0||s===r.s)&amp;&amp;(!period.selectedIndex||r.d&gt;=date([0,0,6,29][period.selectedIndex])&amp;&amp;r.d&lt;=today)&amp;&amp;[r.c,r.user,r.note,branches[r.b],r.a,types[r.k]].join(' ').toLowerCase().includes(q)).sort((x,y)=&gt;y.d.localeCompare(x.d));
+let plus=0,minus=0;for(let r of a){let f=flow(r);if(f&gt;0)plus+=f;else minus-=f}
+cards.innerHTML=['Поступления · ДДС','Списания · ДДС','Изменение денег · ДДС'].map((t,i)=&gt;'&lt;article&gt;&lt;small&gt;'+t+'&lt;/small&gt;&lt;b class="'+['green','red',''][i]+'"&gt;'+money([plus,minus,plus-minus][i])+'&lt;/b&gt;&lt;/article&gt;').join('');
+tabs.innerHTML=['Все','Расходы','Поступления','Инкассация','Внесения','Отменённые'].map((t,i)=&gt;'&lt;button class="'+(tab===i?'on':'')+'" onclick="tab='+i+';render()"&gt;'+t+'&lt;/button&gt;').join('');
+a=a.filter(r=&gt;!tab||(tab===5?r.cancel:!r.cancel&amp;&amp;r.k===tab-1));
+list.innerHTML=a.map(r=&gt;'&lt;div class="line '+(r.cancel?'off':'')+'" role=button tabindex=0 onkeydown="if(event.key===\'Enter\')show('+rows.indexOf(r)+')" onclick="show('+rows.indexOf(r)+')"&gt;&lt;span&gt;'+fmt(r.d)+' &lt;small&gt;№ '+(1000+rows.length-rows.indexOf(r))+'&lt;/small&gt;&lt;/span&gt;&lt;span&gt;&lt;b&gt;'+esc(r.c)+'&lt;/b&gt;&lt;small&gt;'+(r.cancel?'Отменено':types[r.k])+(r.refund?' · К возмещению':'')+'&lt;/small&gt;&lt;/span&gt;&lt;span&gt;'+branches[r.b]+'&lt;small&gt;'+r.user+'&lt;/small&gt;&lt;/span&gt;&lt;span class=source&gt;&lt;span class=tag&gt;'+esc(r.channel||sources[r.s])+'&lt;/span&gt;&lt;/span&gt;&lt;b class="sum '+(r.k%2?'green':'red')+'"&gt;'+(r.k%2?'+':'−')+money(r.a)+(personal(r)?'&lt;small&gt;Без ДДС&lt;/small&gt;':'')+'&lt;/b&gt;&lt;span class=arrow&gt;›&lt;/span&gt;&lt;/div&gt;').join('')||'&lt;p&gt;Операций нет. Измените фильтры.&lt;/p&gt;';
+count.textContent='Операций в списке — '+a.length+' · Итоги ДДС по всем типам до выбора вкладки. Сетевые платежи показаны на уровне сети.';
+}
+for(let id of ['query','scope','period','sourceFilter'])$(id).oninput=render;
+function resetAll(){query.value='';scope.selectedIndex=period.selectedIndex=sourceFilter.selectedIndex=tab=0;render()}
+function export12(){return rows.map((r,i)=&gt;({...r,ref:i,sourceName:r.channel||sources[r.s]}))}
+function configure18(flags){boxes.forEach((b,i)=&gt;b.shift=flags[[1,0,2][i]])}
+function channels18(){
+let k=kind.selectedIndex,opts=parent.prefs18.channels(branch.selectedIndex)
+source.innerHTML=''
+for(let s of (k===0?[0,3,4,5]:k===1?[0,3]:[0]))source.add(new Option(sources[s],s))
+if(k===1)for(let x of opts)source.add(new Option(x.n,x.s))
+}
+function syncKind(){let k=kind.selectedIndex;cats.splice(0,cats.length,...parent.picker12(k));options('choices',cats);channels18();heading.textContent=current?'Изменить операцию':types[k];recognition.hidden=k&gt;1;chips.innerHTML=k?'':cats.slice(0,4).map(c=&gt;'&lt;button type=button onclick="category.value=this.textContent"&gt;'+esc(c)+'&lt;/button&gt;').join('');sync()}
+function sync(){let p=+source.value&gt;=4;repay.hidden=!p;splitLabel.hidden=branch.selectedIndex&lt;3||kind.selectedIndex!==0;hint.textContent=p?'Личные средства · Остаток кассы не изменится.':kind.selectedIndex&gt;1?'Только ДДС · Без влияния на прибыль.':''}
+kind.onchange=syncKind;branch.onchange=()=&gt;{channels18();sync()};source.onchange=sync;
+function start(type='Расход',r=null){current=r;entry.reset();kind.value=type;syncKind();amount.value=r?.a??'';category.value=r?.c??'';branch.selectedIndex=r?.b??Math.max(0,scope.selectedIndex-1);channels18();source.value=String(r?.s??(type==='Расход'?4:0));if(r&amp;&amp;[1,2].includes(r.s)){let n=r.channel||sources[r.s],i=[...source.options].findIndex(x=&gt;x.text===n);if(i&lt;0){source.add(new Option(n,r.s));i=source.options.length-1}source.selectedIndex=i}refund.checked=!!r?.refund;day.onchange=()=&gt;month.value=day.value;day.max=today;day.value=r?.d||today;month.value=r?.rec||r?.d||today;note.value=r?.note||'';attached.textContent=r?.file?.name||'';split.value=r?.split||'По выручке';extra.open=!!r||kind.selectedIndex&gt;1;sync();editor.showModal();amount.focus()}
+entry.onsubmit=e=&gt;{e.preventDefault();let a=Number(amount.value.replace(',','.'));if(!(a&gt;0&amp;&amp;Number.isFinite(a)))return alert('Введите положительную сумму');let k=kind.selectedIndex,s=+source.value,r={a,k,s,channel:source.selectedOptions[0].text,c:category.value.trim()||(k&lt;2?'Без статьи':types[k]),d:day.value,rec:month.value||day.value,m:(month.value||day.value).slice(0,7),catId:parent.match12(k,category.value.trim()),b:branch.selectedIndex,refund:s&gt;=4&amp;&amp;refund.checked,note:note.value,file:receipt.files[0]||current?.file,split:splitLabel.hidden?'':split.value,user:current?.user||names[0],history:current?.history||[]};if(parent.lock17(r.b,r.d,r.rec)||current&amp;&amp;parent.lock17(current.b,current.d,current.rec))return alert("Период закрыт");if(!s&amp;&amp;boxes[r.b]?.shift&amp;&amp;!boxes[r.b].open)return alert("Откройте смену кассы");if(current){r.history.push('До изменения · '+summaryOf(current));Object.assign(current,r)}else rows.unshift(r);editor.close();if(view===0){cash()}else resetAll();notice.textContent=(current?'Изменено':'Сохранено')+' · '+r.c+' · '+money(a)};
+function summaryOf(r){return [fmt(r.d),types[r.k],r.c,money(r.a),branches[r.b],r.channel||sources[r.s],r.note,r.split,r.refund?'К возмещению':'',pl(r)].filter(Boolean).join(' · ')}
+function show(i){let r=rows[i];detail.innerHTML='&lt;div class=row&gt;&lt;h2&gt;'+esc(r.c)+'&lt;/h2&gt;&lt;button class=push onclick="detail.close()"&gt;×&lt;/button&gt;&lt;/div&gt;&lt;p&gt;'+esc(summaryOf(r))+'&lt;/p&gt;&lt;p&gt;ДДС　'+money(flow(r))+'&lt;br&gt;P&amp;L　'+pl(r)+'&lt;/p&gt;&lt;small&gt;Автор · '+r.user+'&lt;/small&gt;'+(r.file?'&lt;p&gt;&lt;a download="'+esc(r.file.name)+'" href="'+URL.createObjectURL(r.file)+'"&gt;Чек · '+esc(r.file.name)+'&lt;/a&gt;&lt;/p&gt;':'')+r.history.map(h=&gt;'&lt;p&gt;'+esc(h)+'&lt;/p&gt;').join('')+(r.settled?'Взаиморасчёты':r.cancel?'Отменено':'&lt;p class=row&gt;&lt;button onclick="detail.close();start(types[rows['+i+'].k],rows['+i+'])"&gt;Изменить&lt;/button&gt;&lt;button class=red onclick="cancelRow('+i+')"&gt;Отменить операцию&lt;/button&gt;&lt;/p&gt;');detail.showModal()}
+function cancelRow(i){if(parent.lock17(rows[i].b,rows[i].d,rows[i].rec))return alert("Период закрыт");let reason=prompt('Причина отмены');if(!reason?.trim())return;rows[i].cancel=true;rows[i].history.push('Отмена · Собственник · '+reason);detail.close();notice.textContent='Операция отменена';render()}
+
+let logs=[],blind=false,range=0
+const boxes=[{base:12400,shift:true,open:true},{base:13250,shift:false},{base:22600,shift:true,open:true}]
+function page(v){
+view=v;$('journal').hidden=v!==1;$('panel').hidden=v===1;scope.hidden=false;if(window.frameElement)parent.reflect(v)
+Array.from($('switch').children).forEach((el,i)=&gt;el.className=i===v?'on':'')
+if(v===0)cash();else if(v===1)render();
+}
+scope.options[4].hidden=true;scope.options[5].hidden=true;scope.oninput=()=&gt;page(view)
+const bal=i=&gt;Math.round((boxes[i].base+rows.filter(r=&gt;r.b===i&amp;&amp;r.s===0).reduce((a,r)=&gt;a+flow(r),0))*100)/100
+function drill(i){resetAll();scope.selectedIndex=i+1;sourceFilter.selectedIndex=1;page(1)}
+function moveCash(i,k){start(types[k]);branch.selectedIndex=i;source.selectedIndex=0;sync()}
+function cash(){
+let b=scope.selectedIndex-1,ids=[0,1,2].filter(i=&gt;b&lt;0||b===4||b===i||b===3&amp;&amp;i===1),events=logs.filter(l=&gt;ids.includes(l.i))
+$('panel').innerHTML='&lt;div class="row title"&gt;&lt;h1&gt;Кассы салонов&lt;/h1&gt;&lt;label class=push&gt;&lt;input type=checkbox '+(blind?'checked':'')+' onchange="blind=this.checked;cash()"&gt; Скрыть остаток при сверке&lt;/label&gt;&lt;/div&gt;&lt;section class=hero&gt;&lt;small&gt;Наличные салона · сейчас&lt;/small&gt;&lt;div class=big&gt;'+(blind?'••••':money(ids.reduce((s,i)=&gt;s+bal(i),0)))+'&lt;/div&gt;&lt;small&gt;Касс в выборке · '+ids.length+'　 /　 Неразобранных расхождений · '+events.filter(l=&gt;l.diff).length+'&lt;/small&gt;&lt;/section&gt;&lt;div class=tiles&gt;'+ids.map(i=&gt;{
+let x=boxes[i],last=events.find(l=&gt;l.i===i&amp;&amp;l.diff!=null)
+return '&lt;section&gt;&lt;span class=tag&gt;'+(x.shift?x.open?'● Смена открыта':'Смена закрыта':'∞ Непрерывная')+'&lt;/span&gt;&lt;h2&gt;'+branches[i]+'&lt;/h2&gt;&lt;small&gt;Основная касса · наличные&lt;/small&gt;'+(blind?'&lt;p&gt;Остаток скрыт&lt;/p&gt;':'&lt;button class=tile onclick="drill('+i+')"&gt;'+money(bal(i))+'　↗&lt;small&gt;Открыть операции&lt;/small&gt;&lt;/button&gt;')+'&lt;p&gt;'+(last?last.diff?'&lt;span class="tag warn"&gt;Разница '+money(last.diff)+' · не разобрано&lt;/span&gt;':'&lt;span class=green&gt;Последняя сверка сошлась&lt;/span&gt;':'Сверок пока нет')+'&lt;/p&gt;&lt;div class=row&gt;&lt;button class=primary onclick="checkBox('+i+')"&gt;Сверить&lt;/button&gt;'+(x.shift?'&lt;button onclick="toggleShift('+i+')"&gt;'+(x.open?'Закрыть':'Открыть')+' смену&lt;/button&gt;':'')+'&lt;/div&gt;'+(!x.shift||x.open?'&lt;p class=row&gt;&lt;button onclick="moveCash('+i+',2)"&gt;Инкассация&lt;/button&gt;&lt;button onclick="moveCash('+i+',3)"&gt;Внесение&lt;/button&gt;&lt;/p&gt;':'')+'&lt;/section&gt;'
+}).join('')+'&lt;/div&gt;&lt;section&gt;&lt;h2&gt;История смен и сверок&lt;/h2&gt;'+ (events.map(l=&gt;'&lt;p&gt;&lt;b&gt;'+branches[l.i]+'&lt;/b&gt; · '+l.time+' · '+l.action+'&lt;small&gt;Собственник '+(l.diff==null?'':' · По учёту '+money(l.expected)+' · Факт '+money(l.actual)+(l.diff?' · Не разобрано · '+money(l.diff)+' · '+esc(l.note):' · Сошлось'))+'&lt;/small&gt;&lt;/p&gt;').join('')||'&lt;small&gt;Проведите сверку в любой кассе. Она не изменит остаток.&lt;/small&gt;')+'&lt;/section&gt;&lt;small&gt;Демо · Остатки включают начальные суммы и операции журнала. Личные средства мастеров и безналичные платежи исключены. Изменения действуют до перезагрузки.&lt;/small&gt;'
+}
+function diffs17(i,m){return logs.filter(x=&gt;x.i===i&amp;&amp;x.month===m&amp;&amp;x.diff).length}
+function logCash(i,action,data={}){logs.unshift({i,action,month:today.slice(0,7),time:new Date().toLocaleString('ru-RU'),...data});cash()}
+function toggleShift(i){if(boxes[i].open)return checkBox(i,true);boxes[i].open=true;logCash(i,'Открытие смены')}
+function checkBox(i,closing=false){
+let expected=bal(i)
+detail.innerHTML='&lt;form id=verify&gt;&lt;div class=row&gt;&lt;h2&gt;'+(closing?'Закрытие смены':'Сверка кассы')+'&lt;/h2&gt;&lt;button type=button class=push onclick="detail.close()"&gt;×&lt;/button&gt;&lt;/div&gt;&lt;p&gt;'+branches[i]+' · Наличные&lt;/p&gt;&lt;p&gt;'+(blind?'Остаток скрыт до подтверждения':'По учёту · '+money(expected))+'&lt;/p&gt;&lt;label&gt;Пересчитано, ₽&lt;input id=actualSum type=number min=0 step=0.01 required autofocus&gt;&lt;/label&gt;&lt;p id=result&gt;&lt;/p&gt;&lt;label&gt;Комментарий к расхождению&lt;input id=reason&gt;&lt;/label&gt;&lt;button class=primary&gt;'+(closing?'Сверить и закрыть смену':'Подтвердить сверку')+'&lt;/button&gt;&lt;/form&gt;'
+$('verify').onsubmit=e=&gt;{e.preventDefault();let actual=Number($('actualSum').value),diff=Math.round((actual-expected)*100)/100,note=$('reason').value.trim()
+if(diff&amp;&amp;!note){$('result').textContent='Есть расхождение. Добавьте комментарий.'; $('actualSum').readOnly=true;$('reason').focus();return}
+if(closing)boxes[i].open=false;detail.close();logCash(i,closing?'Сверка и закрытие':'Сверка',{expected,actual,diff,note})}
+detail.showModal()
+}
+page(0)
+
+function balance9(b,s){return s===0?bal(b):[160000,120000,150000][b]+rows.filter(r=&gt;r.b===b&amp;&amp;r.s===3).reduce((a,r)=&gt;a+flow(r),0)}
+function post8(b,s,entries){if(parent.lock17(b,today))return "Период закрыт";
+if(!s&amp;&amp;boxes[b].shift&amp;&amp;!boxes[b].open)return 'Смена закрыта. Откройте кассу.'
+if(!s&amp;&amp;entries.reduce((a,r)=&gt;a+(r.k?0:r.a),0)&gt;bal(b))return 'Недостаточно наличных. Измените сумму или источник.'
+for(let row of entries)rows.unshift({...row,b,s,d:today,m:today.slice(0,7),user:names[0],history:[],settled:true})
+return ''
+}
+&lt;/script&gt;&lt;/html&gt;
+
+</textarea><script>
+const rub=n=>Math.round(n).toLocaleString('ru-RU')+' ₽',pct=n=>(100*n).toFixed(1).replace('.',',')+'%',sum=a=>a.reduce((x,y)=>x+y,0),line=(a,b)=>'<div class=line><span>'+a+'</span><b>'+b+'</b></div>',names=['Мастера','Материалы','Аренда','Прочие расходы','Прибыль'],colors=['#2f725f','#8cb99c','#e7ac58','#d68767','#183a33']
+let dataset,metric=0,activeDay=27
+function modal(t,s){document.getElementById('title').textContent=t;document.getElementById('body').innerHTML=s;pop.showModal()}
+function draw(){
+let b=salon.selectedIndex,m=period.selectedIndex,ids=b?[b-1]:[0,1,2],tot=f=>sum(ids.map(f))
+let days=Array.from({length:28},(_,d)=>tot(i=>[31500,46500,55000][i]+((d*17+i*13+d*d*3+7*m)%23)*790+((d+1+m*2)%7>=5?14400:0)-m*5100))
+let rev=sum(days),costs=[0,1,2,3].map((j)=>tot(i=>Math.round(daysFor(i)*[[.44,.05,.15,.17],[.40,.07,.12,.17],[.39,.14,.12,.18]][i][j])))
+function daysFor(i){return sum(days.map((_,d)=>[31500,46500,55000][i]+((d*17+i*13+d*d*3+7*m)%23)*790+((d+1+m*2)%7>=5?14400:0)-m*5100))}
+let profit=rev-sum(costs),parts=[...costs,profit],units=parts.map(x=>Math.round(x/rev*1000));units[4]+=1000-sum(units)
+let seats=tot(i=>[8,5,12][i]),staff=tot(i=>[3,4,8][i]),busy=tot(i=>[3*.91,4*.83,8*.66][i]-m*.15),idle=tot(i=>Math.round(daysFor(i)*[.15,.12,.12][i]*(1-[3/8,4/5,8/12][i])))
+let cash=tot(i=>[420000,590000,740000][i]),reserve=tot(i=>[120000,180000,240000][i]),forecast=[0,1,2,3].map(j=>cash+tot(i=>[[0,-165000,-92000,34000],[0,-98000,-175000,65000],[0,-225000,-124000,24000]][i][j])),limit=Math.min(...forecast)-reserve
+dataset={days,parts,units,staff,busy,seats,idle,forecast,reserve,limit}
+grid.innerHTML=`<section class="hero wide"><div class=row><span>По дням · ${m?'ноябрь':'декабрь'}</span><nav class=push><button onclick="metric=0;draw()" class="${metric?'':'active'}">Выручка</button><button onclick="metric=1;draw()" class="${metric?'active':''}">Прибыль</button></nav></div><div class=pair><div class=big>${rub(metric?profit:rev)}</div><span class=trend title="Средняя сумма за день × число дней в месяце"><small>Прогноз · ${m?"30 ноя":"31 дек"}</small>≈ ${rub((metric?profit:rev)/days.length*(m?30:31))}</span></div><div id=pace></div><small id=day></small><div id=bars></div><div class=row style="justify-content:space-between"><small>1</small><small>7</small><small>14</small><small>21</small><small>28</small></div></section>
+<button class="card gold" onclick="report()"><span class=arrow>↗</span>Прибыль за период<div class=pair><div class=big>${rub(profit)}</div><span class=trend title="Средняя сумма за день × число дней в месяце"><small>Прогноз · ${m?"30 ноя":"31 дек"}</small>≈ ${rub((profit)/days.length*(m?30:31))}</span></div>Рентабельность · ${pct(profit/rev)}<div class=strip>${parts.map((n,i)=>'<div style="background:'+colors[i]+';width:'+n/rev*100+'%"></div>').join('')}</div>Из каждой 1 000 ₽ остаётся<br><b style="font-size:24px">${units[4]} ₽</b><p style="margin-bottom:0">Разобрать расходы →</p></button>
+<section class=cash><h2>Сколько можно изъять?</h2><div class=big>${rub(limit)}</div><small>С учётом резерва · горизонт 30 дней</small>${line('Доступно сейчас',rub(cash))}${line('Резерв',rub(reserve))}<label><input id=slider aria-label="Изъятие" type=range min=0 max=${cash} step=1000 value=${limit} oninput="model()"></label><div id=answer></div><button style="padding-left:0;color:#246854" onclick="projection()">Прогноз остатков ↗</button></section>
+<section><h2>Куда уходят 1 000 ₽</h2><div class=strip>${units.map((n,i)=>'<button aria-label="'+names[i]+'" onclick="report('+i+')" style="width:'+n/10+'%;background:'+colors[i]+'"></button>').join('')}</div>${units.map((n,i)=>'<button class=line style="width:100%" onclick="report('+i+')"><span><i class=dot style="background:'+colors[i]+'"></i>'+names[i]+'</span><b>'+n+' ₽　›</b></button>').join('')}</section>
+<button class=card onclick="resources()"><span class=arrow>↗</span><h2>Рабочие места</h2><div class=big>${staff} из ${seats}</div><small>В среднем с мастером одновременно</small><div class=seats>${Array.from({length:seats},(_,i)=>'<i class="'+(i<staff?'staff':'')+'"></i>').join('')}</div>${line('Загрузка мастеров',pct(busy/staff))}${line('Места с клиентами',pct(busy/seats))}<div class=hint>${b===1?'Приоритет — найм мастеров':b===3?'Проверить спрос по направлениям':'Где есть резерв для роста?'}　→</div></button>`
+let daily=days.map(x=>metric?x*profit/rev:x)
+bars.innerHTML=daily.map((v,i)=>'<button aria-label="'+(i+1)+' · '+rub(v)+'" onclick="pick('+i+')" onmouseenter="pick('+i+')" style="height:'+v/Math.max(...daily)*100+'%"></button>').join('')
+pick(activeDay);extra(ids,m);if(withdraw!==null)slider.value=withdraw;model()
+}
+function pick(i){activeDay=i;day.textContent=(i+1)+(period.selectedIndex?' ноября':' декабря')+' · '+(metric?'оценка по средней марже · ':'')+rub(dataset.days[i]*(metric?dataset.parts[4]/sum(dataset.days):1));Array.from(bars.children).forEach((el,j)=>el.className=j===i?'chosen':'')}
+function report(k){let {parts,units}=dataset;modal('P&L · '+period.value,'<p>'+salon.value+'</p>'+line('Выручка',rub(sum(parts)))+parts.map((n,i)=>line((i===k?'● ':'')+names[i],rub(n))).join('')+'<p class=hint>'+(k==null?'Расходы признаны за период. Изъятия собственника на прибыль не влияют.':names[k]+' · '+pct(parts[k]/sum(parts))+' выручки, или около '+units[k]+' ₽ из 1 000 ₽.')+'</p>')}
+function model(){withdraw=+slider.value;calendar();let x=+slider.value,d=dataset.limit-x;answer.innerHTML='<b>Изъять '+rub(x)+'</b><br><small style="color:'+(d<0?'#ab4226':'#256449')+'">'+(d< -dataset.reserve?'Разрыв '+rub(-d-dataset.reserve):d<0?'Ниже резерва на '+rub(-d):'Сверх резерва останется '+rub(d))+'</small>'}
+function projection(){modal('Остатки после изъятия','<p>Изъятие сегодня · '+rub(+slider.value)+'</p>'+dataset.forecast.map((n,i)=>line(['Сегодня','4 января','12 января','27 января'][i],rub(n-slider.value))).join('')+line('Резерв',rub(dataset.reserve))+'<p class=hint>В демо расчёт по четырём контрольным датам. Максимум равен минимальному прогнозному остатку до изъятия за вычетом резерва.</p>')}
+function resources(){let {staff,busy,seats,idle}=dataset;modal('Причины простоя',line('Нет мастера',pct(1-staff/seats))+line('Мастер без клиента',pct((staff-busy)/seats))+line('Мастер с клиентом',pct(busy/seats))+'<p>Доли рассчитаны от всех часов работы мест.</p>'+line('Аренда мест без мастера',rub(idle))+'<small>Оценка по доле часов без мастера в каждом филиале. Уже входит в расходы.</small><p class=hint>'+[ 'В «Боря Брей» проверьте спрос на дополнительные смены. В «Нравится!» посмотрите свободные окна у работающих мастеров.', 'Сопоставьте отказы в записи с часами пик. Если спрос устойчив, запустите поиск мастера.', 'Проверьте лист ожидания в часы пик перед добавлением смены.', 'Подберите клиентов по «Личному ритму» на свободные часы до запуска скидок.'][salon.selectedIndex]+'</p>')}
+const labels=['Динамика выручки','Прибыль','Изъятие','Структура выручки','Рабочие места','Рейтинг филиалов','Платёжный календарь','Требует внимания','План выручки'],metrics=['Выручка','Прибыль','Рентабельность','Загрузка мастеров','Загрузка мест','План на 28-е, %'],branches=['Боря Брей · Центр','PIMENOV','Нравится!']
+const initial=()=>labels.map((_,i)=>({i,show:true,w:[0,6].includes(i)})).sort((a,b)=>(a.i===8?1.5:a.i)-(b.i===8?1.5:b.i))
+let layout=initial(),rank=0,focusDate=1,selectedCost=1,withdraw=null,stats
+try{let l=JSON.parse(localStorage.papaya7);if(l.length===9)layout=l}catch{}
+function arrange(){
+let cards=[...grid.children]
+layout.forEach(({i,w,show},j)=>{let el=cards[i];el.hidden=!show;el.style.order=j;el.classList.toggle('wide',w);el.classList.toggle('compact',!w)})
+}
+function config(){
+let row=({i,w,show},j)=>`<div class="row config"><label><input type=checkbox ${show?'checked':''} onchange="change(${j},0)"> ${labels[i]}</label><button class=push onclick="change(${j},1)" title="Изменить ширину">${w?'Широкая':'Обычная'}</button><button aria-label="Выше" onclick="change(${j},2)" ${j?'':'disabled'}>↑</button><button aria-label="Ниже" onclick="change(${j},3)" ${j===8?'disabled':''}>↓</button></div>`
+let html='<small>Выберите карточки и ширину для компьютера. Порядок действует и на телефоне.</small>'+layout.map(row).join('')+'<button onclick="layout=initial();save()">Сбросить</button><button class=done onclick="pop.close()">Готово</button>'
+if(pop.open)document.getElementById('body').innerHTML=html;else modal('Настроить обзор',html)
+}
+function change(j,k){let a=layout[j];if(k===0){if(a.show&&layout.filter(x=>x.show).length===1)return alert('Оставьте хотя бы одну карточку');a.show=!a.show}else if(k===1)a.w=!a.w;else{let p=j+(k===2?-1:1);layout[j]=layout[p];layout[p]=a}save()}
+function save(){try{localStorage.papaya7=JSON.stringify(layout)}catch{}arrange();config()}
+function compute(i,m){
+let v=0;for(let d=0;d<28;d++)v+=[31500,46500,55000][i]+((d*17+i*13+d*d*3+7*m)%23)*790+((d+1+m*2)%7>=5?14400:0)-m*5100
+let costs=[[.44,.05,.15,.17],[.4,.07,.12,.17],[.39,.14,.12,.18]][i].map(x=>Math.round(x*v)),p=v-sum(costs),busy=[2.73,3.32,5.28][i]-m*.15,plan=[1410000,1630000,2070000][i]
+return {costs,plan,values:[v,p,p/v,busy/[3,4,8][i],busy/[8,5,12][i],v/plan]}
+}
+function extra(ids,m){
+let all=branches.map((_,i)=>compute(i,m)),plan=sum(ids.map(i=>all[i].plan)),v=sum(dataset.days)
+let days=m?30:31,target=Math.round(plan*days/28),end=Math.round(v*days/28),gap=v-plan,delta=end-target,left=days-28,month=m?'ноября':'декабря'
+stats={all,m}
+const status=(n)=>n>0?'Опережаем на '+rub(n):n<0?'Отстаём на '+rub(-n):'Идём по плану'
+let summary=`<h2>План выручки</h2><small>На 28 ${month} · ${pct(v/plan)} плана на дату</small><div class="verdict ${gap<0?'hot':''}">${status(gap)}</div>${line('План к 28-му',rub(plan))}${line('Факт за 28 дней',rub(v))}<p class=sub>К ${days} ${month} при текущем темпе</p>${line('План месяца',rub(target))}${line('Прогноз',rub(end))}<div class="hint ${delta<0?'hot':''}">${delta<0?'Не хватит ':delta>0?'Сверх плана ':'По плану '}${delta?rub(Math.abs(delta)):''}<small>Осталось ${left} дня. Для выполнения плана нужно ещё ${rub(Math.max(0,target-v))}, в среднем ${rub(Math.ceil(Math.max(0,target-v)/left))} в день.</small></div>`
+let pace=`<div class="verdict ${gap<0?'warn':''}">${status(gap)} · ${pct(v/plan)} плана на 28 ${month}</div>`
+document.getElementById('pace').innerHTML=metric?'':pace
+grid.insertAdjacentHTML('beforeend',`
+<section><h2>Рейтинг филиалов</h2><small>Все филиалы · выберите для перехода</small><select class=chooser aria-label="Показатель рейтинга" onchange="rank=this.selectedIndex;ranking()">${metrics.map((n,i)=>'<option '+(i===rank?'selected':'')+'>'+n+'</option>').join('')}</select><div id=ranks></div></section>
+<section><h2>Платёжный календарь</h2><small>Хватит ли денег на платежи после изъятия?</small><div id=curve></div></section>
+<section><h2>Требует внимания</h2><small>PAPAYA Ассистент</small><div id=tips></div></section>
+<section>${summary}</section>`)
+
+
+ranking();arrange()
+}
+
+function ranking(){let v=stats.all.map(a=>a.values[rank]);ranks.innerHTML=[0,1,2].sort((a,b)=>v[b]-v[a]).map((i,n)=>`<button class="entry ${salon.selectedIndex===i+1?'picked':''}" onclick="salon.selectedIndex=${i+1};withdraw=null;draw();window.scrollTo(0,0)"><span>${n+1}. ${branches[i]}</span><b>${rank<2?rub(v[i]):pct(v[i])}</b><div class=track><i style="width:${v[i]/Math.max(...v)*100}%"></i></div></button>`).join('')}
+function calendar(){
+let {limit,reserve,forecast}=dataset,x=+slider.value,v=forecast.map(n=>n-x),low=Math.min(...v),hi=Math.max(...v,reserve),lo=Math.min(low,0),y=n=>150-125*(n-lo)/(hi-lo),xs=[15,143,290,565],dates=['28 дек','4 янв','12 янв','27 янв'],z=v.indexOf(low)
+let outgoing=[0,Math.round(forecast[0]*.4),Math.round(forecast[0]*.25),Math.round(forecast[0]*.15)],incoming=outgoing.map((n,i)=>i?n+forecast[i]-forecast[i-1]:0)
+let detail=focusDate?line('На начало интервала',rub(v[focusDate-1]))+line('Поступления','+'+rub(incoming[focusDate]))+line(['','Выплаты мастерам','Аренда','Поставщики'][focusDate],'−'+rub(outgoing[focusDate])):line('До изъятия',rub(forecast[0]))+line('Изъятие','−'+rub(x))
+curve.innerHTML=`<div class="verdict ${low<reserve?'hot':''}">${low<0?'Не хватит '+rub(-low):low<reserve?'Платежи покрыты, ниже резерва на '+rub(reserve-low):'На платежи хватит. Резерв сохранён'}</div><small>Изъятие сегодня · ${rub(x)} <button onclick="projection()">Все остатки ↗</button></small><svg viewBox="0 0 580 168" width="100%" role="img" aria-label="Прогноз остатка"><path d="M15 ${y(0)} H565" stroke="#cbcfc8"/><path d="M15 ${y(reserve)} H565" stroke="#c48231" stroke-width="2" stroke-dasharray="7 6"/><polyline fill="none" stroke="#347961" stroke-width="4" points="${v.map((n,i)=>xs[i]+','+y(n)).join(' ')}"/>${v.map((n,i)=>'<circle cx="'+xs[i]+'" cy="'+y(n)+'" r="'+(focusDate===i?10:6)+'" fill="'+(n<0?'#ab4226':n<reserve?'#d1933d':'#347961')+'"/>').join('')}</svg><div class=dates>${dates.map((d,i)=>'<button class="'+(focusDate===i?'active':'')+'" onclick="focusDate='+i+';calendar()">'+d+'</button>').join('')}</div>${detail}${line('Остаток · '+dates[focusDate],rub(v[focusDate]))}<small>Пунктир — резерв ${rub(reserve)} · минимум ${rub(low)} на ${dates[z]}<br>Выберите дату, чтобы увидеть движения за интервал. Демо по четырём датам.</small>`
+tips.innerHTML=`<button class=tip onclick="projection()">${low<reserve?'Снизить изъятие на '+rub(reserve-low):'Проверить минимальный остаток'} ↗<small>${dates[z]} · ${low<0?'кассовый разрыв':low<reserve?'ниже резерва':'резерв сохранён'}</small></button><button class=tip onclick="resources()">${['Сравнить загрузку филиалов','Проверить спрос на новые смены','Изучить лист ожидания','Подобрать клиентов на свободные часы'][salon.selectedIndex]} ↗<small>Посмотреть причины простоя</small></button>`
+}
+
+salon.onchange=()=>{withdraw=null;draw()};period.onchange=draw;draw()
+function reflect(v){
+let idx=v===8?-1:v===7?7:v===6?6:v===5?5:v===4?4:v===3?3:v===0?2:v===1?1:0
+Array.from(document.getElementById('menu').children).forEach((el,i)=>el.classList.toggle('chosen',idx===i))
+}
+let pane=document.getElementById('ledger')
+function route(n,quick=false){
+let w=pane.contentWindow,sc=w.document.getElementById('scope'),map=[0,2,1,3]
+if(!pc.hidden)salon.selectedIndex=b9;if(!sett.hidden)salon.selectedIndex=branch8;if((n===0||n===3||n===4||n===5)&&!pane.hidden){let k=map[sc.selectedIndex]||0;if(salon.selectedIndex!==k){salon.selectedIndex=k;withdraw=null;draw()}}
+if(n!==8&&n!==7&&n!==6&&n!==5&&n!==4&&n!==3&&n&&pane.hidden){w.resetAll();sc.selectedIndex=map[salon.selectedIndex]}
+sett.hidden=n!==3;pc.hidden=n!==4;el("plan16").hidden=n!==6;R.hidden=n!==5;close17.hidden=n!==7;el("prefs18").hidden=n!==8;pane.hidden=n===8||n===7||n===6||!n||n===3||n===4||n===5;document.getElementById('dashboard').hidden=!!n;document.getElementById('settings').hidden=!!n
+if(n===8){reflect(8);prefs18.render()}else if(n===7){reflect(7);render17()}else if(n===6){reflect(6);if(!el("plan16").innerHTML)plan16.select(salon.selectedIndex)}else if(n===5){reflect(5);render12()}else if(n===4){b9=salon.selectedIndex;reflect(4);render9()}else if(n===3){switch8(salon.selectedIndex);reflect(3)}else if(n){w.page(n===2?0:1);if(quick)w.start()}else reflect(-1)
+window.scrollTo(0,0)
+}
+pane.onload=()=>{prefs18.sync();if(pane.contentWindow.export12)init17();if(close17.hidden&&el("plan16").hidden&&R.hidden&&pc.hidden&&pane.hidden&&sett.hidden)reflect(-1)}
+const el=id=>document.getElementById(id),sett=el('sett'),tabs8=['Обзор','Сотрудники','Контрагенты','Подотчёт'],records=[],log8=[]
+let group=0,filter8=0,branch8=2
+function add(b,t,n,c,d,a,details=[]){records.push({id:records.length,b,t,n,c,d,a,details})}
+add(2,1,'Валентина Данилина','Доход за декабрь',28,48350,[['Услуги',62400],['Продажи',3200],['Премия',5000],['Удержание',-1500],['Покупки',-750],['Аванс',-20000]])
+add(2,1,'Мнац','Доход за декабрь',29,42500,[['Услуги',45000],['Аванс',-2500]])
+add(2,1,'Алина','Доход за декабрь',27,31400,[['Услуги',31400]])
+add(1,1,'Егор','Комиссия салона',26,-22000,[['Доход мастера · 60%',108000],['Принято мастером',-180000],['Передано салону',50000]])
+add(1,1,'Алина','Смешанная оплата',30,25000,[['Доход мастера',60000],['Получено наличными',-35000]])
+add(3,1,'Марина','Доход за декабрь',29,36500,[['Услуги',36500]])
+for(let b=1;b<=3;b++){
+add(b,2,'Профкосметика','Поставка №'+b+'01',25,12000)
+add(b,2,'Профкосметика','Поставка №'+b+'02',30,23000)
+add(b,3,'Анна · управляющий','Компенсация покупки',29,5000)
+add(b,3,'Анна · управляющий','На руках',0,24500)}
+const rows8=()=>records.filter(r=>!branch8||r.b===branch8),total8=a=>sum(a.map(r=>Math.abs(r.a))),late=r=>r.d&&r.d<28&&r.a!==0
+function switch8(b){branch8=b;filter8=0;paint()}
+function paint(){
+let a=rows8().filter(r=>!group||r.t===group),due=a.filter(r=>r.d&&r.a>0),receive=a.filter(r=>r.a<0),delay=a.filter(late),hand=a.filter(r=>!r.d),cards=[['К выплате',due,1],['К получению',receive,2],['Просрочено',delay,3],['На руках',hand,4]].filter(x=>x[1].length)
+if(!cards.some(x=>x[2]===filter8))filter8=0
+let list=(filter8?cards.find(x=>x[2]===filter8)[1]:a).slice().sort((x,y)=>(!x.a-!y.a)||((x.d||99)-(y.d||99)))
+sett.innerHTML=`<div class="row controls"><h1>Взаиморасчёты</h1><select class=push aria-label="Филиал расчётов" onchange="switch8(+this.value)">${['Все филиалы',...branches].map((n,i)=>'<option value="'+i+'" '+(branch8===i?'selected':'')+'>'+n+'</option>').join('')}</select></div>
+<nav>${tabs8.map((t,i)=>'<button class="'+(group===i?'done':'')+'" onclick="group='+i+';switch8(branch8)">'+t+'</button>').join('')}</nav>
+<div class=balances>${cards.map(([n,v,k])=>`<button class="${filter8===k?'marked':''} ${k===1?'hero':k===3?'gold':''}" onclick="filter8=filter8===${k}?0:${k};paint()">${n}<div class=big>${rub(total8(v))}</div><small>${['','С учётом просрочки','Расчёты с мастерами','Уже входит в расчёты','Средства компании'][k]}</small></button>`).join('')}</div>
+<section><div class=row><h2>${filter8?'Выбранные позиции':'Календарь расчётов'}</h2>${filter8?'<button onclick="filter8=0;paint()">Сбросить ×</button>':''}${group<2&&due.some(r=>r.t===1)?'<button class="push done" onclick="batch()">Выплатить сотрудникам</button>':''}</div>
+<p><small>28 декабря 2026 · ${branch8?'Расчёты только по выбранному филиалу':'Для массовой выплаты выберите один филиал'}</small></p>
+${list.map(r=>`<button class=debt onclick="item8(${r.id})"><span><b>${r.n}</b><small>${r.c} · ${branches[r.b-1]}</small></span><span class="${late(r)?'hot':''}">${!r.a?'Закрыто':!r.d?'Подотчёт':late(r)?'Просрочено с '+r.d+' дек':r.d===28?'Сегодня':r.d+' декабря'}</span><b>${r.a<0?'Получить ':r.d&&r.a?'Выплатить ':''}${rub(Math.abs(r.a))} ›</b></button>`).join('')}</section>
+${group!==3?'<p><button onclick="schedule8()">План платежей по датам ↗</button></p>':''}
+<small>Демо · Выплаты и поступления попадут в журнал операций. Обзор финансов использует отдельный пример. Изменения действуют до перезагрузки.</small>`
+}
+function open8(t,h){if(pop.open)pop.close();modal(t,h)}
+function schedule8(){let a=rows8().filter(r=>r.d&&r.a&&(!group||r.t===group));open8('План платежей',[...new Set(a.map(r=>r.d))].sort().map(d=>'<p>'+d+' декабря '+(d<28?'· просрочено':'')+'</p>'+[1,-1].map(s=>{let v=total8(a.filter(r=>r.d===d&&r.a*s>0));return v?line(s>0?'Выплатить':'Получить',rub(v)):''}).join('')).join('')||'<p>Все обязательства закрыты</p>')}
+function item8(i){
+let r=records[i],h='<p>'+branches[r.b-1]+' · '+r.c+'</p>'+r.details.map(([n,v])=>line(n,rub(v))).join('')
+if(i===0)h+='<details><summary>Пример начисления за визит · 720 ₽</summary>'+line('28 декабря · Стрижка','2 000 ₽')+line('Скидка','−200 ₽')+line('Бонусы за счёт салона','300 ₽')+line('База × 40%','1 800 × 0,4')+'</details>'
+if(!r.d)h+=line('Инкассации',rub(30000))+line('Оплачено расходов',rub(5500))
+h+=log8.filter(l=>l.id===i).map(l=>line(l.n,rub(l.v))).join('')+line(!r.d?'На руках':r.a<0?'Получить':'К выплате',rub(Math.abs(r.a)))
+if(r.a)h+='<p><button class=done onclick="form8(['+i+'])">'+(!r.d?'Вернуть в кассу':r.a<0?'Принять оплату':'Выплатить')+'</button></p>'
+if(r.t===2)h+='<button onclick="supplier('+r.b+')">Оплата поставщику по сроку ↗</button>'
+open8(r.n,h)}
+function supplier(b){let a=records.filter(r=>r.b===b&&r.t===2&&r.a).sort((a,b)=>a.d-b.d);if(a.length)form8(a.map(x=>x.id),true);else open8('Поставщик','<p>Все поставки оплачены</p>')}
+function batch(){if(!branch8)return open8('Выберите филиал',branches.map((n,i)=>'<button class=item8 onclick="switch8('+(i+1)+');batch()">'+n+'</button>').join(''));let a=rows8().filter(r=>r.t===1&&r.a>0);if(a.length)form8(a.map(r=>r.id));else open8('Выплаты','<p>В этом филиале нет выплат</p>')}
+let pending8=[],auto8=false
+function form8(ids,auto=false){pending8=ids.map(i=>records[i]);auto8=auto;let r=pending8[0],max=total8(pending8)
+open8(r.a<0?'Получение комиссии':!r.d?'Возврат в кассу':'Выплата',`<p>${branches[r.b-1]}</p><form onsubmit="event.preventDefault();pay8()">${auto?'<label>Сначала самая ранняя поставка<input id=budget type=number min=1 max='+max+' value='+max+' required oninput="recalc()"></label>':''}
+${pending8.map(x=>`<label class=pay>${auto?'':'<input type=checkbox checked id=use'+x.id+' onchange="recalc()">'}${x.t===2?x.c:x.n}<input type=number min=1 required id=amt${x.id} max=${Math.abs(x.a)} value=${Math.abs(x.a)} ${auto?'disabled':''} oninput="recalc()"></label>`).join('')}
+<select id=via aria-label="Источник"><option value=0>Касса филиала</option>${r.d?'<option value=3 selected>Расчётный счёт</option>':''}</select><p id=err8 class=hot role=alert></p><button id=go8 class=done>Провести</button></form>`);recalc()}
+function recalc(){
+let left=auto8?+el('budget').value:0
+let a=pending8.map(r=>{let inp=el('amt'+r.id);if(auto8){inp.value=Math.min(Math.abs(r.a),Math.max(0,left));left-=+inp.value}else inp.disabled=!el('use'+r.id).checked
+return auto8||!inp.disabled?+inp.value:0})
+el('go8').textContent='Провести · '+rub(sum(a));el('go8').disabled=!sum(a);return a}
+function pay8(){if(edit9){el("err8").textContent="Завершите моделирование в календаре";return}
+let a=recalc(),s=+el('via').value,b=pending8[0].b,items=[]
+pending8.forEach((r,j)=>{if(a[j])items.push({r,v:a[j],k:r.a<0||!r.d?1:0})})
+if(!items.length||items.some(x=>x.r.b!==b||x.v>Math.abs(x.r.a)||x.v<=0))return
+let error=pane.contentWindow.post8([0,1,0,2][b],s,items.map(({r,v,k})=>({a:v,k,c:(!r.d?'Возврат подотчёта':r.c)+' · '+r.n})))
+if(error){el('err8').textContent=error;return}
+items.forEach(({r,v,k})=>{r.a-=Math.sign(r.a)*v;log8.push({id:r.id,n:(k?'Получено':'Выплачено')+(s?' · банк':' · касса'),v})})
+pop.close();paint();open8('Проведено',line('Сумма',rub(sum(a)))+line('Операций',items.length)+'<button onclick="pop.close();route(1)">Открыть журнал ↗</button>')}
+
+const pc=el('pc'),stamp=Date.UTC(2026,11,28),iso9=d=>new Date(stamp+d*86400000).toISOString().slice(0,10),day9=d=>new Date(stamp+d*86400000).toLocaleDateString('ru-RU',{day:'numeric',month:'short',timeZone:'UTC'}),num9=s=>Math.round((Date.parse(s)-stamp)/86400000)
+let view9=0,b9=0,s9=-1,start9=0,end9=29,mode9=30,focus9=0,edit9=null,actual9=[],seq9=100,status9=0
+let plans9=records.filter(r=>r.d).map(r=>({id:r.id,b:r.b,t:r.n+' · '+r.c,a:-r.a,d:r.d-28,s:3,link:true}))
+for(let b=1;b<=3;b++){
+for(let j=0;j<4;j++){
+for(let [d,t,a] of [[4,'Аренда',-[180000,240000,210000][b-1]],[9,'Расчёты с банком',90000],[14,'Материалы',-45000],[20,'Реклама',-25000],[24,'Выплаты мастерам',-85000]])plans9.push({id:seq9++,b,t,a,d:d+j*30,s:3})
+}}
+const current9=()=>edit9||plans9,scope9=r=>(!b9||r.b===b9)&&(s9<0||r.s===s9),due9=r=>Math.max(0,r.d)
+function sync9(){for(let list of [plans9,edit9])if(list)for(let r of list)if(r.link)r.a=-records[r.id].a}
+function flow9(list){
+let ids=b9?[b9]:[1,2,3],src=[3,0].filter(x=>s9<0||x===s9),bal=sum(ids.map(i=>sum(src.map(s=>pane.contentWindow.balance9([0,1,0,2][i],s))))),reserve=sum(ids.map(i=>sum(src.map(s=>s===0?3000:40000)))),out=[]
+for(let d=0;d<=end9;d++){
+let a=list.filter(r=>r.a&&scope9(r)&&due9(r)===d),income=sum(ids.map(i=>sum(src.map(s=>Math.round([12500,19000,15500][i-1]*(s?0.85:.15)*(d%7>=5?1.35:1)))))),plus=income+sum(a.filter(r=>r.a>0).map(r=>r.a)),minus=-sum(a.filter(r=>r.a<0).map(r=>r.a)),opening=bal
+bal+=plus-minus;if(d>=start9)out.push({d,bal,opening,reserve,income,plus,minus,a})
+}return out}
+function opt9(a,k){return a.map(([i,n])=>'<option value="'+i+'" '+(i===k?'selected':'')+'>'+n+'</option>').join('')}
+function period9(n){mode9=n;if(n){start9=0;end9=n-1}render9()}
+function dates9(){let a=num9(el('dateA').value),z=num9(el('dateZ').value);if(!(a>=0&&z>=a&&z<=119))return alert('Выберите даты по порядку в пределах 120 дней от 28 декабря');start9=a;end9=z;render9()}
+function model9(action){if(action===1)edit9=plans9.map(x=>({...x}));else{if(action===2)plans9=edit9;edit9=null}render9()}
+function chart9(data,old,preview=false){
+let v=[...data,...old].map(o=>o.bal),r=data[0].reserve,lo=Math.min(...v,0),hi=Math.max(...v,r),y=a=>185-160*(a-lo)/(hi-lo),x=i=>16+i*768/Math.max(1,data.length-1)
+let path=(l,c,dash)=>'<polyline points="'+l.map((o,i)=>x(i)+','+y(o.bal)).join(' ')+'" fill="none" stroke="'+c+'" stroke-width="3" stroke-dasharray="'+dash+'"/>'
+return `<section class=chart9><div class=row><h2>Остаток к концу дня</h2><small>План ━　${edit9||preview?'Сценарий ┄　':''}Резерв · ${rub(r)}</small></div>
+<svg preserveAspectRatio="xMidYMid meet" viewBox="0 0 800 205" width="100%"><rect x="0" y="${y(0)}" width="800" height="${185-y(0)}" fill="#fae2dc"/><path d="M0 ${y(r)}H800" stroke="#d7a455" stroke-width="2" stroke-dasharray="6 4"/><path d="M0 ${y(0)}H800" stroke="#b65c45"/>${path(old,'#28634f','none')}${edit9||preview?path(data,'#bc7132','7 4'):''}${data.map((o,i)=>`<circle cx="${x(i)}" cy="${y(o.bal)}" r="${(target10??focus9)===o.d?7:3}" fill="${o.bal<0?'#ab4226':'#255746'}"/><rect x="${x(i)-380/data.length}" width="${760/data.length}" height="200" fill="transparent" style="cursor:pointer" onclick="focus9=${o.d};render9()"><title>${day9(o.d)} · ${rub(o.bal)}</title></rect>`).join('')}</svg>
+<div class=dates><small>${day9(start9)}</small><small>Выберите день на графике</small><small>${day9(end9)}</small></div></section>`
+}
+function row9(r){return `<button class=debt draggable=true ondragend="end10()" ondragstart="drag10=${r.id};event.dataTransfer.setData('text/plain','p${r.id}')" onclick="detail9(${r.id})"><span><b>${safe9(r.t)}</b><small>${branches[r.b-1]} · ${r.s?'Счёт':'Касса'}</small></span><span class="${r.d<0?'hot':''}">${r.d<0?'Просрочено · ':''}${day9(r.d)}</span><b>${r.a>0?'+':''}${rub(r.a)} ›</b></button>`}
+const safe9=t=>t.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+function render9(){
+let scroll=pc.querySelector(".scroll9")?.scrollLeft||0;
+sync9();let data=flow9(current9()),old=flow9(plans9),min=data.reduce((a,b)=>a.bal<=b.bal?a:b),last=data.at(-1),gap=data.find(o=>o.bal<0),f=data.find(o=>o.d===focus9)||min;focus9=f.d
+let items=data.flatMap(o=>o.a).sort((a,b)=>a.d-b.d)
+pc.innerHTML=`<div class="row controls"><h1>Платёжный календарь</h1><button class="push done" onclick="detail9(-1)">＋ Запланировать</button></div>
+<div class=row><select aria-label="Филиал" onchange="b9=+this.value;render9()">${opt9(['Вся компания',...branches].map((n,i)=>[i,n]),b9)}</select><select aria-label="Источник" onchange="s9=+this.value;render9()">${opt9([[-1,'Все источники'],[3,'Расчётные счета'],[0,'Кассы']],s9)}</select><select aria-label="Период" onchange="period9(+this.value)">${opt9([[7,'Неделя'],[30,'30 дней'],[31,'Месяц'],[90,'Квартал'],[0,'Свои даты']],mode9)}</select><small>${day9(start9)} — ${day9(end9)}</small></div>
+${mode9?'':`<p><input id=dateA type=date value="${iso9(start9)}"><input id=dateZ type=date value="${iso9(end9)}"><button onclick="dates9()">Показать</button></p>`}
+<div class="row bar9">${['Календарь и прогноз','Список'].map((t,j)=>{let i=j*2;return '<button class="'+(view9===i?'done':'')+'" onclick="view9='+i+';render9()">'+t+'</button>'}).join('')}${edit9?'<button class=push onclick="model9(0)">Отменить</button><button class=gold onclick="model9(2)">Применить сценарий</button>':'<button class=push onclick="model9(1)">Моделировать</button>'}</div>
+${edit9?'<p class=hint>Моделирование · изменения действуют во всех фильтрах черновика. Остаток в конце периода изменится на '+rub(last.bal-old.at(-1).bal)+'. Оплаты временно недоступны.</p>':''}
+${view9===2?'':'<div id="dock10">'+dock10(data,old)+'</div>'}
+${view9!==2?month9(data):`<section><div class=row><h2>Обязательства</h2><select class=push onchange="status9=+this.value;render9()">${opt9([[0,'Все открытые'],[1,'Просроченные'],[2,'Выплаты'],[3,'Поступления']],status9)}</select></div><p><small>Выберите платёж для переноса или оплаты. Прогноз продаж показан отдельно в сводке дня.</small></p>${items.filter(r=>[true,r.d<0,r.a<0,r.a>0][status9]).map(row9).join('')||'Нет платежей'}</section>`}
+${view9===2?'':`<section><div class=row><h2>${day9(f.d)}</h2><select class=push onchange="jump9(+this.value)">${opt9(data.map(o=>[o.d,day9(o.d)]),f.d)}</select></div>${line('Ожидаемая выручка',rub(f.income))}${f.a.map(row9).join('')}${line('Остаток вечером',rub(f.bal))}</section>`}
+<small>Демо · 28 декабря 2026. Остатки учитывают журнал и стартовые суммы. Просрочки включены в сегодняшний план. Выручка прогнозируется отдельно. Периоды считаются от сегодня. Изменения до перезагрузки.</small>`
+if(pc.querySelector(".scroll9"))pc.querySelector(".scroll9").scrollLeft=scroll
+}
+function jump9(d){focus9=d;if(view9===2)view9=0;render9()}
+function month9(data){return '<section><small>Перетащите платёж для моделирования. На телефоне нажмите на платёж и выберите дату.</small><div class=scroll9><div class=week9>'+['Пн','Вт','Ср','Чт','Пт','Сб','Вс'].map(n=>'<b>'+n+'</b>').join('')+'<div style="display:contents"></div>'+data.map((o,i)=>`<div class="${focus9===o.d?'marked':''}" style="${i?'':'grid-column:'+(o.d%7+1)}" ondragover="hover10(event,${o.d})" ondrop="drop9(event,${o.d})"><button onclick="jump9(${o.d})">${day9(o.d)}<small class="${o.bal<0?'hot':''}">${rub(o.bal)}</small></button>${o.a.map(r=>`<button class=chip9 draggable=true ondragend="end10()" ondragstart="drag10=${r.id};event.dataTransfer.setData('text/plain','p${r.id}')" onclick="detail9(${r.id})">${safe9(r.t)}<br>${rub(r.a)}</button>`).join('')}</div>`).join('')+'</div></div></section>'}
+
+let drag10=null,target10=null
+function dock10(data,old,preview=false){
+ const low=l=>l.reduce((a,b)=>a.bal<=b.bal?a:b),m=low(data),prev=low(old),gap=data.find(x=>x.bal<0),change=m.bal-prev.bal,day=data.find(x=>x.d===(target10??focus9))||m
+ return `<div class="top10"><div>Минимум · ${day9(m.d)}<b>${rub(m.bal)}</b></div><div class="${gap?'hot':''}">${gap?'Разрыв с '+day9(gap.d):m.bal<m.reserve?'Резерв нарушен':'Резерв сохранён'}<b>${preview||edit9?'Было '+rub(prev.bal):'Старт '+rub(data[0].opening)}</b></div><div>На ${day9(end9)}<b>${rub(data.at(-1).bal)}</b></div></div>
+ ${chart9(data,old,preview)}<div class="row brief10"><b>${day9(day.d)} · ${rub(day.bal)}</b><span>${preview||edit9?'Изменение минимума '+(change>0?'+':'')+rub(change):'Остаток вечером'}</span>${preview?'<span class=push>Предпросмотр</span>':edit9?'<button class=push onclick="model9(0)">Отменить</button><button class=gold onclick="model9(2)">Применить</button>':''}</div>`
+}
+function hover10(e,d){
+ if(drag10===null)return
+ e.preventDefault();if(target10===d)return
+ target10=d;pc.querySelector('.over10')?.classList.remove('over10');e.currentTarget.classList.add('over10')
+ let trial=current9().map(r=>r.id===drag10?{...r,d}:r)
+ el('dock10').innerHTML=dock10(flow9(trial),flow9(plans9),true)
+}
+function end10(){
+ if(drag10===null)return
+ drag10=target10=null;pc.querySelector('.over10')?.classList.remove('over10')
+ el('dock10').innerHTML=dock10(flow9(current9()),flow9(plans9))
+}
+function drop9(e,d){
+ e.preventDefault();let r=current9().find(x=>x.id===drag10)
+ if(!r||due9(r)===d)return end10()
+ if(!edit9)edit9=plans9.map(x=>({...x}))
+ edit9.find(x=>x.id===drag10).d=d
+ drag10=target10=null;focus9=d;render9()
+}
+function detail9(id){
+let r=current9().find(o=>o.id===id),d=r?r.d:focus9
+open8(r?safe9(r.t):'Новый платёж',`<form id=editor9 onsubmit="event.preventDefault();save9(${id})">${r?'<p>'+branches[r.b-1]+' · '+rub(r.a)+'</p>':`<input id=name9 placeholder="Назначение" maxlength=60 required><select id=dir9><option value="-1">Выплата</option><option value="1">Поступление</option></select><select id=br9>${opt9(branches.map((n,i)=>[i+1,n]),b9||1)}</select>`}
+<label>Дата планового платежа<input type=date id=dt9 min="${iso9(Math.min(d,0))}" max="${iso9(119)}" value="${iso9(d)}" required></label>
+<label>Сумма по плану, ₽<input type=number id=value9 min=1 required value="${r?Math.abs(r.a):''}" ${r?.link?'readonly':''}></label>
+<select id=source9>${opt9([[3,'Расчётный счёт'],[0,'Касса']],r?r.s:s9===0?0:3)}</select>
+${r?.link?'<small>Сумма из взаиморасчётов. Можно оплатить по частям. Перенос меняет только плановую дату.</small>':''}
+<p><button class=done>Сохранить в ${edit9?'сценарии':'плане'}</button></p></form>
+${r&&!edit9?`<form id=editorPay9 onsubmit="event.preventDefault();finish9(${id})"><label>Сумма сегодня, ₽<input id=payAmount9 type=number min=1 max=${Math.abs(r.a)} required value=${Math.abs(r.a)}></label><small>Источник берётся из поля выше</small><p id=err9 class=hot></p><button class=done>${r.a<0?'Оплатить':'Принять'} сегодня</button></form>`:''}`)
+}
+function save9(id){
+let r=current9().find(o=>o.id===id)
+if(!r){if(!el('name9').value.trim())return;r={id:seq9++,b:+el('br9').value,t:el('name9').value.trim(),a:+el('dir9').value};current9().push(r)}
+r.d=num9(el('dt9').value);r.s=+el('source9').value;if(!r.link)r.a=Math.sign(r.a)*Number(el('value9').value)
+focus9=due9(r);pop.close();render9()
+}
+function finish9(id){
+if(edit9)return
+let r=plans9.find(x=>x.id===id),a=+el('payAmount9').value,s=+el('source9').value
+if(!(a>0&&a<=Math.abs(r.a)))return
+let err=pane.contentWindow.post8([0,1,0,2][r.b],s,[{c:r.t,a,k:r.a>0?1:0}])
+if(err){el('err9').textContent=err;return}
+r.a-=Math.sign(r.a)*a
+if(r.link){records[id].a=-r.a;log8.push({id,n:'Через календарь',v:a})}
+pop.close();render9();open8('Платёж проведён',line('Сегодня',rub(a))+line('Осталось',rub(Math.abs(r.a)))+'<button onclick="pop.close();route(1)">Открыть журнал ↗</button>')
+}
+
+const R=el('reports12'),RT=['Отчёт о движении денежных средств','Отчёт о прибылях и убытках'],units=['Боря Брей · Центр','PIMENOV','Нравится! · Центральный','Нравится! · Южный'],nets=['Боря Брей','PIMENOV','Нравится!'],netOf=[0,1,2,2],groups=['Выручка','Переменные расходы','Постоянные расходы','Прочие доходы','Прочие расходы','Налог на прибыль','Без влияния на прибыль'],activities=['Операционная деятельность','Инвестиционная деятельность','Финансовая деятельность'],defs=[
+['Оплата визита',0],['Продажа косметики',0],['Вознаграждение мастеров',1],['Материалы',1],['Банковские комиссии',1],['Аренда',2],['Реклама',2],['Интернет',2],['Кофе',2],['Хозтовары',2],['Проценты на остаток',3],['Проценты по кредитам',4],['Налог на прибыль',5],['Покупка оборудования',6,1],['Вложения собственника',6,2,1],['Изъятия собственника',6,2],['Амортизация оборудования',2],['Выплаты по обязательствам',6],['Поступления по обязательствам',6,0,1]]
+const safe12=x=>safe9(String(x)).replaceAll('"','&quot;').replaceAll("'","&#39;"),fmt12=d=>d?d.split('-').reverse().join('.'):'—',money12=x=>x.toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2}),round12=x=>Math.round(x*100)/100
+let articles=defs.map(([n,g,h=0,k=+(g===0||g===3)],id)=>({n,g,h,k,id,sys:true,off:false})),type12=1,selected12=[0,1,2,3],range12=['2026-12-01','2026-12-28','2026-11-01','2026-11-28'],compare12=true,visual12=false,hidden12=new Set(),reportsData=[],base12=[],extra12=[],rowCache=[],col12=[],catKind=0
+function seed12(){
+for(let b=0;b<4;b++)for(let m=0;m<2;m++){
+let i=netOf[b],weight=[1,1,.6,.4][b],dt=d=>'2026-'+(12-m)+'-'+String(d).padStart(2,'0'),v=compute(i,m),put=(id,a,d,p=d,n='')=>base12.push({id,b,a:Math.round(a*weight)*(articles[id].k?1:-1),d:d?dt(d):'',p:p?dt(p):'',n:n||articles[id].n,src:d?'Расчётный счёт':'Начисление'})
+for(let j=0;j<28;j++){let day=[31500,46500,55000][i]+((j*17+i*13+j*j*3+7*m)%23)*790+((j+1+m*2)%7>=5?14400:0)-m*5100
+put(0,day*.94,j+1,j+1,'Услуги за день');put(1,day*.06,j+1,j+1,'Продажи за день')}
+let [a,c,l,z]=v.costs
+put(2,a,0,28);put(3,c,12,16);put(5,l,5,1);put(4,z*.18,26);put(6,z*.45,8);put(7,z*.07,7);put(12,z*.22,0,28);put(16,z*.08,0,25)
+if(!m){put(13,65000,10,0);put(14,80000,3,0);put(15,40000,21,0);base12.push({id:2,b,a:-Math.round(compute(i,1).costs[0]*weight),d:dt(4),p:'',n:'Выплата за ноябрь',src:'Расчётный счёт'})}
+}
+base12.push({id:7,b:1,a:-3600,d:'2026-12-06',p:'2026-11-30',n:'Интернет за ноябрь',src:'Расчётный счёт'})
+}
+seed12()
+function entries12(){
+let a=base12.concat(late17).map(x=>({...x})),j=pane.contentWindow.export12()
+for(let r of j){
+if(r.cancel||r.k>1)continue
+let cat=articles.find(x=>x.id===r.catId&&x.k===r.k)||articles.find(x=>x.k===r.k&&x.n===r.c)
+let id=r.settled?17+r.k:cat?.id
+if(id===undefined)id=19+r.k
+let p=r.settled?'':r.rec||r.d
+let bs=[[1],[0],[2,3],[0],[0,1,2,3]][r.b]
+if(r.b===4&&(!r.split||r.split==='Без распределения'))bs=[4]
+let weights=bs.map(b=>r.split==='По выручке'?sum(base12.filter(t=>t.b===b&&t.p.startsWith((p||r.d).slice(0,7))&&t.id<=1).map(t=>t.a)):1),total=sum(weights),left=r.a
+bs.forEach((b,i)=>{let portion=i===bs.length-1?left:round12(r.a*(total?weights[i]/total:1/bs.length));left=round12(left-portion);a.push({id,b,a:portion*(r.k?1:-1),d:r.s>=4?'':r.d,p,n:r.c+(r.note?' · '+r.note:''),src:r.sourceName,ref:r.ref})})
+}
+return a.filter(t=>selected12.includes(t.b)||(t.b===4&&selected12.length===4))
+}
+for(let k of [0,1])articles.push({id:articles.length,n:k?'Прочие поступления':'Прочие списания',g:k?3:4,k,h:0,sys:true})
+function calc12(from,to){
+let key=type12?'p':'d',all=reportsData.filter(o=>o[key]&&(!type12||articles[o.id].g!==6)),list=all.filter(o=>o[key]>=from&&o[key]<=to),lines=[],total=a=>round12(sum(a.map(o=>o.a))),subtotal=(name,rows,v=total(rows),style='result')=>{lines.push({name,rows,v,style});return v}
+function section(name,fn){let a=list.filter(fn);subtotal(name,a,total(a),'section');for(let cat of articles.filter(c=>fn({id:c.id}))){
+let x=a.filter(t=>t.id===cat.id);subtotal(cat.n,x,total(x),'detail')}}
+if(type12){
+let through=g=>list.filter(t=>articles[t.id].g<=g)
+for(let g=0;g<6;g++){
+section(groups[g],o=>articles[o.id].g===g)
+if(g===1)subtotal('Маржинальная прибыль',through(g))
+if(g===2)subtotal('Операционная прибыль',through(g))
+if(g===4)subtotal('Прибыль до налогообложения',through(g))
+}
+let profit=subtotal('Чистая прибыль',list),rev=total(through(0))
+return {lines,list,values:[rev,round12(rev-profit+total(list.filter(t=>articles[t.id].g===3))),profit],labels:['Выручка','Все расходы','Чистая прибыль']}
+}
+let prior=all.filter(t=>t.d<from),opening=subtotal('Остаток на начало периода',prior,round12(sum(selected12.map(b=>[120000,160000,90000,60000][b]))+total(prior)))
+for(let h=0;h<3;h++){
+let act=activities[h]
+for(let k of [1,0])section(act+(k?' · поступления':' · выплаты'),t=>articles[t.id].h===h&&articles[t.id].k===k)
+subtotal(act+' · чистый денежный поток',list.filter(t=>articles[t.id].h===h))}
+subtotal('Всего поступлений',list.filter(t=>t.a>0));subtotal('Всего выплат',list.filter(t=>t.a<0))
+let net=subtotal('Изменение денежных средств',list),closing=subtotal('Остаток на конец периода',prior.concat(list),round12(opening+net))
+return {lines,list,values:[opening,net,closing],labels:['Начальный остаток','Чистый денежный поток','Конечный остаток']}
+}
+function scopeName(){return selected12.length===4?'Вся компания':selected12.map(i=>units[i]).join(', ')}
+function scope12(){
+open8('Состав отчёта','<div class=pick12><button onclick="choose12([0,1,2,3])">Вся компания</button>'+nets.map((n,k)=>'<p><b>Сеть «'+n+'»</b> <button onclick="choose12('+JSON.stringify(units.map((_,i)=>i).filter(i=>netOf[i]===k))+')">Выбрать сеть</button></p>'+units.map((u,i)=>netOf[i]===k?'<label><input type=checkbox id=u12'+i+' '+(selected12.includes(i)?'checked':'')+'> '+u+'</label>':'').join('')).join('')+'<p><button class=done onclick="apply12()">Применить выбор</button></p></div>')}
+function choose12(ids){units.forEach((_,i)=>el('u12'+i).checked=ids.includes(i))}
+function apply12(){let ids=units.map((_,i)=>i).filter(i=>el('u12'+i).checked);if(!ids.length)return alert('Выберите хотя бы один филиал');selected12=ids;path14=[];pop.close();render12()}
+function dates12(){let a=range12.map((d,i)=>el('rdate'+i)?.value??d)
+if(mode13==='month'&&a[0]&&a[1]&&(Date.parse(a[1])-Date.parse(a[0]))/86400000>3660)return alert('Для разбивки по месяцам выберите до десяти лет. Для более длинного периода выберите общий отчёт.');if(!a[0]||!a[1]||a[1]<a[0]||compare12&&(!a[2]||!a[3]||a[3]<a[2]))return alert('Проверьте начало и конец каждого периода')
+range12=a;render12()}
+const period12=i=>fmt12(range12[i])+' — '+fmt12(range12[i+1])
+function render12(){
+reportsData=enhance13(entries12());build13()
+col12=[calc12(...range12.slice(0,2)),calc12(...range12.slice(2))]
+let [cur,prev]=col12;rowCache=cur.lines
+R.innerHTML=`<div class="row controls"><h1>Финансовые отчёты</h1><button class=push onclick="catalog12()">Статьи доходов и расходов</button><button onclick="profit14?export14():download12()">Выгрузить в Excel</button><button onclick="window.print()">Печать</button></div>
+<div class="row rt12">${[...RT,"Прибыльность"].map((n,i)=>'<button class="'+((profit14?2:type12)===i?'done':'')+'" onclick="profit14='+i+'===2;type12=Math.min(1,'+i+');hidden12.clear();render12()">'+n+'</button>').join('')}</div>
+${filters13()}
+${profit14?profitability14():`
+<div class=balances>${cur.labels.map((n,i)=>'<div class="'+(i===2?'hero':'')+'">'+n+'<div class=big>'+money12(cur.values[i])+' ₽</div>'+(delta13()?'<small>Изменение · '+money12(round12(cur.values[i]-prev.values[i]))+' ₽</small>':'')+'</div>').join('')}</div>
+<section><div class=row><h2>${RT[type12]}</h2><button class=push onclick="visual12=!visual12;render12()">${visual12?'Подробный отчёт':'Отобразить диаграмму по группам'}</button></div>
+<p>${scopeName()} · ${period12(0)} · Российские рубли</p>
+<small>${type12?'По дате признания доходов и расходов. Расходы показаны со знаком минус.':'По фактической дате оплаты. Внутренние перемещения и личные средства исключены.'} Нажмите сумму для просмотра операций.</small>
+${metrics13(cur)}${visual12?graph12():''}
+<div class="row all12"><button class=done onclick="builder14()">Конструктор отчёта</button><button onclick="all12(false)">Развернуть все статьи</button><button onclick="all12(true)">Свернуть все статьи</button></div>${report14()}</section>`}
+<p><small>В демонстрации есть данные за ноябрь и 1–28 декабря 2026 года и операции журнала. Остальные даты могут быть пустыми. Распределение рекламы и стоимость простоя рассчитаны по примерным долям. Для примера сеть «Нравится!» разделена на два филиала. Нераспределённые общие операции включены только в отчёт всей компании. Изменения действуют до перезагрузки.</small></p>`
+}
+function all12(hide){
+hidden12.clear();if(hide)rowCache.forEach((v,i)=>{if(v.style==='section')hidden12.add(i)});render12()}
+function fold12(i){if(hidden12.has(i))hidden12.delete(i);else hidden12.add(i);render12()}
+function graph12(){let a=rowCache.filter(l=>l.style==='section'),max=Math.max(1,...a.map(x=>Math.abs(x.v)));return '<div class=g12>'+a.map(l=>'<button onclick="drill12('+rowCache.indexOf(l)+',0)">'+safe12(l.name)+' · '+money12(l.v)+' ₽<i style="width:'+Math.abs(l.v)*100/max+'%;background:'+(l.v<0?'#d79e53':'#27705a')+'"></i></button>').join('')+'</div>'}
+function drill12(i,k){let l=rowCache[i],a=col12[k].lines[i],rows=a?.rows||[]
+open8(safe12(l.name),'<p>'+period12(k*2)+' · '+money12(a?.v||0)+' ₽</p>'+(!type12&&l.name.startsWith('Остаток')?line('Стартовые средства до первой операции',money12(sum(selected12.map(b=>[120000,160000,90000,60000][b])))):'')+(rows.length?rows.slice().sort((x,y)=>(x.p||x.d).localeCompare(y.p||y.d)).map(x=>'<div class=hint><b>'+safe12(x.n)+'</b> · '+money12(x.a)+' ₽<small>'+(units[x.b]||'Компания')+' · '+safe12(x.src)+'<br>Оплата · '+fmt12(x.d)+'<br>Признание · '+fmt12(x.p)+'</small></div>').join(''):'Нет операций за выбранный период'))}
+function catalog12(){
+open8('Статьи доходов и расходов','<div class=row>'+['Расходы','Доходы'].map((n,k)=>'<button class="'+(catKind===k?'done':'')+'" onclick="catKind='+k+';catalog12()">'+n+'</button>').join('')+'<button class=push onclick="article12(-1)">＋ Статья</button></div><p><small>Переименование и перенос между группами меняют представление прошлых операций. Архив сохраняет их в отчётах.</small></p>'+articles.filter(x=>x.k===catKind).map(x=>'<button class=item8 onclick="article12('+x.id+')"><b>'+safe12(x.n)+'</b><small>'+groups[x.g]+' · '+(x.sys?'Стандартная':'Пользовательская')+(x.off?' · В архиве':'')+'</small></button>').join(''))}
+function article12(i){let x=articles[i]||{k:catKind,g:catKind?0:1,h:0,n:''}
+open8((i<0?'Новая статья':'Редактирование статьи')+' · '+(x.k?'доходы':'расходы'),`<form id=art12 onsubmit="event.preventDefault();saveArticle12(${i})"><label>Название<input required maxlength=90 id=artname></label><label>Группа в отчёте о прибылях и убытках<select id=artgroup>${opt9(groups.map((n,j)=>[j,n]).filter(([j])=>(x.k?[0,3,6]:[1,2,4,5,6]).includes(j)),x.g)}</select></label><label>Вид деятельности для денежных потоков<select id=artact>${opt9(activities.map((n,j)=>[j,n]),x.h)}</select></label><p><label><input type=checkbox id=artoff ${x.off?'checked':''}> Убрать в архив</label></p><button class=done>Сохранить</button><button type=button onclick="catalog12()">К списку</button></form>`)
+el('artname').value=x.n}
+function saveArticle12(i){
+let n=el('artname').value.trim()
+if(!n||groups.includes(n)||articles.some(x=>x.id!==i&&x.n.toLowerCase()===n.toLowerCase()))return alert('Введите уникальное название')
+let x=articles[i]||{id:articles.length,k:catKind,sys:false};hidden12.clear()
+if(i<0)articles.push(x)
+Object.assign(x,{n,g:+el('artgroup').value,h:+el('artact').value,off:el('artoff').checked})
+pane.contentWindow.rename12(x.id,n);render12();catalog12()}
+function download12(){
+let first=[[RT[type12]],[scopeName(),period12(0)],[type12?'Включено в расчёт':'По факту оплаты',...(type12?switch13.filter((n,i)=>tog13[i]):[])],['Показатель',...cols13.map(c=>c.name),...(delta13()?['Изменение в рублях']:[])]]
+table14().forEach(r=>first.push([(r.f?r.name+(r.f.op==='%'?' (%)':''):rowCache[r.i].name),...r.values.map(x=>x??'—'),...(delta13()?[r.delta??'—']:[])]))
+let second=[['Период','Филиал','Статья','Описание','Дата оплаты','Дата признания','Источник','Сумма в рублях']]
+col12.slice(0,delta13()?2:1).forEach((a,i)=>a.list.forEach(r=>second.push([period12(i*2),units[r.b]||'Компания',articles[r.id].n,r.n,fmt12(r.d),fmt12(r.p),r.src,r.a])))
+let file=workbook12([first,second]),a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=RT[type12]+' '+range12[0]+' — '+range12[1]+'.xlsx';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+function workbook12(sheets){
+let ns='http://schemas.openxmlformats.org/',rel=ns+'officeDocument/2006/relationships',main=ns+'spreadsheetml/2006/main',rels=a=>'<Relationships xmlns="'+ns+'package/2006/relationships">'+a.map(([t,p],i)=>'<Relationship Id="rId'+(i+1)+'" Type="'+rel+'/'+t+'" Target="'+p+'"/>').join('')+'</Relationships>',files={
+'[Content_Types].xml':'<Types xmlns="'+ns+'package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>'+['workbook','worksheets/sheet1','worksheets/sheet2'].map((p,i)=>'<Override PartName="/xl/'+p+'.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.'+(i?'worksheet':'sheet.main')+'+xml"/>').join('')+'</Types>',
+'_rels/.rels':rels([['officeDocument','xl/workbook.xml']]),
+'xl/_rels/workbook.xml.rels':rels([['worksheet','worksheets/sheet1.xml'],['worksheet','worksheets/sheet2.xml']]),
+'xl/workbook.xml':'<workbook xmlns="'+main+'" xmlns:r="'+rel+'"><sheets><sheet name="Отчёт" sheetId="1" r:id="rId1"/><sheet name="Операции" sheetId="2" r:id="rId2"/></sheets></workbook>'}
+sheets.forEach((s,i)=>files['xl/worksheets/sheet'+(i+1)+'.xml']='<worksheet xmlns="'+main+'"><cols><col min="1" max="1" width="65" customWidth="1"/><col min="2" max="150" width="35" customWidth="1"/></cols><sheetData>'+s.map((row,j)=>'<row r="'+(j+1)+'">'+row.map(v=>typeof v==='number'?'<c><v>'+v+'</v></c>':'<c t="inlineStr"><is><t>'+safe12(v).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g,'')+'</t></is></c>').join('')+'</row>').join('')+'</sheetData></worksheet>')
+let enc=new TextEncoder(),buf=[],cd=[],off=0,len=0,w=n=>[n&255,n>>>8&255],u=n=>[...w(n),...w(n>>>16)]
+for(let [n,v] of Object.entries(files)){let data=enc.encode(v),crc=-1
+for(let b of data){crc^=b;for(let i=8;i;i--)crc=(crc>>>1)^((crc&1)?0xedb88320:0)}
+let h=[20,0,0,0,0,0,0,0,33,0,...u(~crc),...u(data.length),...u(data.length),...w(n.length),0,0],name=enc.encode(n),head=new Uint8Array([80,75,3,4,...h,...name]),dir=new Uint8Array([80,75,1,2,20,0,...h,...Array(10).fill(0),...u(off),...name]);buf.push(head,data);cd.push(dir);off+=head.length+data.length;len+=dir.length}
+return new Blob([...buf,...cd,new Uint8Array([80,75,5,6,0,0,0,0,...w(cd.length),...w(cd.length),...u(len),...u(off),0,0])],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'})}
+
+function picker12(k){return articles.filter(x=>x.k===k&&!x.off).map(x=>x.n)}
+function match12(k,n){return articles.find(x=>x.k===k&&x.n===n)?.id}
+function noProfit12(id){return articles[id]?.g===6}
+
+let mode13='period',tog13=[true,true,true,true,false],cols13=[],by13='',preset13=[],amount13=false
+const switch13=['Расходы сети','Расходы управляющей компании','Разовые расходы','Амортизация','Выделить стоимость простоя'],tag13=['Месяц','Квартал','Год'],options13=['Сравнение периодов','По месяцам','По сетям','По филиалам'],modes13=['period','month','net','unit']
+try{preset13=JSON.parse(localStorage.views13||'[]')}catch{}
+function iso13(y,m,d){return new Date(Date.UTC(y,m,d)).toISOString().slice(0,10)}
+function bounds13(date,n,step=0){let [y,m]=date.split('-').map(Number),a=Math.floor((m-1)/n)*n+step*n;return [iso13(y,a,1),iso13(y,a+n,0)]}
+function tagRange13(i,n,d=0){
+let a=range12.map((x,j)=>el('rdate'+j)?.value||x),pair=bounds13(a[i],n,d)
+a.splice(i,2,...pair)
+if(compare12&&i===0&&mode13==='period')a.splice(2,2,...bounds13(pair[0],n,-1))
+range12=a;render12()}
+function dateBlock13(i){
+let [a,b]=range12.slice(i,i+2),n=[1,3,12].find(k=>bounds13(a,k).join()===[a,b].join())
+return `<div class=block13><b>${i?'Период сравнения':'Отчётный период'}</b><div class="row tags13">${tag13.map((s,j)=>'<button type=button class="'+(n===[1,3,12][j]?'done':'')+'" onclick="tagRange13('+i+','+[1,3,12][j]+')">'+s+'</button>').join('')}${n?[-1,1].map(d=>'<button type=button aria-label="'+(d<0?'Назад':'Вперёд')+'" onclick="tagRange13('+i+','+n+','+d+')">'+(d<0?'‹':'›')+'</button>').join(''):''}</div><div class=row>${[i,i+1].map(k=>'<label>'+(k%2?'По':'С')+'<input type=date required id=rdate'+k+' value="'+range12[k]+'"></label>').join('')}</div></div>`}
+function filters13(){return `<section class=filter12><div class=row><button onclick="scope12()">${scopeName()}　⌄</button><select aria-label="Разбивка отчёта" onchange="mode13=this.value;render12()">${opt9(options13.map((s,i)=>[modes13[i],s]),mode13)}</select><button class=push onclick="views13()">Мои представления</button></div><form onsubmit="event.preventDefault();dates12()"><div class=row>${dateBlock13(0)}${mode13==='period'&&compare12?dateBlock13(2):''}<button class=done>Сформировать</button></div></form>
+<div class=row>${mode13==='period'?'<label><input type=checkbox '+(compare12?'checked':'')+' onchange="compare12=this.checked;dates12()">Сравнить периоды</label><small>Быстрый выбор основного периода подставляет предыдущий для сравнения. Его можно изменить.</small>':''}</div>
+${type12?'<div class="row switches13">'+switch13.map((n,i)=>'<label><input type=checkbox '+(tog13[i]?'checked':'')+' onchange="tog13['+i+']=this.checked;render12()">'+n+'</label>').join('')+'</div>':''}</section>`}
+function views13(){open8('Мои представления','<p>Сохраняются вид отчёта, даты, состав филиалов, разбивка, видимость групп и настройки расходов.</p><input id=viewName13 placeholder="Название" maxlength=60><button class=done onclick="save13()">Сохранить</button>'+preset13.map((p,i)=>'<div class=row><button onclick="restore13('+i+')">'+safe12(p.name)+'</button><button class=push onclick="preset13.splice('+i+',1);store13();views13()">Удалить</button></div>').join(''))}
+function store13(){try{localStorage.views13=JSON.stringify(preset13)}catch{alert('Настройки доступны только в текущем сеансе')}}
+function save13(){let name=el('viewName13').value.trim();if(!name)return;preset13.push({name,kind:type12,dates:[...range12],mode:mode13,ids:[...selected12],tog:[...tog13],comp:compare12,h:[...hidden12],vis:visual12,rules:structuredClone(rules15),layout:structuredClone(setup14),profit:profit14,path:structuredClone(path14),dim:dim14,style:style14,timing:timing14});store13();views13()}
+function restore13(i){let p=preset13[i];type12=p.kind;range12=[...p.dates];mode13=p.mode;selected12=[...p.ids];tog13=[...p.tog];compare12=p.comp;hidden12=new Set(p.h);visual12=p.vis;if(p.rules)rules15=structuredClone(p.rules);setup14=structuredClone(p.layout||[blank14(),blank14()]);profit14=!!p.profit;path14=structuredClone(p.path||[]);dim14=p.dim||0;style14=p.style||0;timing14=p.timing||0;pop.close();render12()}
+function build13(){
+let ids=selected12,orig=reportsData,[a,b,c,d]=range12
+cols13=[]
+function add(name,start,end,which=ids){
+selected12=which;reportsData=orig.filter(x=>which.includes(x.b)||which.length===4&&x.b===4)
+let o=calc12(start,end);cols13.push({...o,name,start,end,which})}
+if(mode13==='period'){add(period12(0),a,b);if(compare12)add(period12(2),c,d)}
+if(mode13==='unit')for(let i of ids)add(units[i],a,b,[i])
+if(mode13==='net')for(let i of new Set(ids.map(x=>netOf[x])))add(nets[i],a,b,ids.filter(x=>netOf[x]===i))
+if(mode13==='month'){let x=a;while(x<=b){let e=bounds13(x,1)[1];add(new Date(x).toLocaleDateString('ru-RU',{month:'long',year:'numeric',timeZone:'UTC'}),x,e<b?e:b);if(e>=b)break;x=bounds13(x,1,1)[0]}}
+selected12=ids;reportsData=orig
+if(mode13!=='period')add('Итого за период',a,b)
+}
+function delta13(){return mode13==='period'&&compare12}
+function report13(){
+let parent=-1
+let t=rowCache.map((l,i)=>{
+if(l.style==='section')parent=i
+let fold=l.style==='section'?'<button onclick="fold12('+i+')" aria-label="Состав группы">'+(hidden12.has(i)?'＋':'−')+'</button>':''
+return '<tr class="'+l.style+'" '+(l.style==='detail'&&hidden12.has(parent)?'hidden':'')+'><td>'+fold+safe12(l.name)+'</td>'+cols13.map((c,k)=>'<td><button onclick="details13('+i+','+k+')">'+money12(c.lines[i].v)+'</button></td>').join('')+(delta13()?'<td>'+money12(round12(l.v-cols13[1].lines[i].v))+'</td>':'')+'</tr>'
+}).join('')
+return '<div class=scroll12><table><thead><tr><th>Показатель</th>'+cols13.map(c=>'<th>'+c.name+'</th>').join('')+(delta13()?'<th>Изменение в рублях</th>':'')+'</tr></thead><tbody>'+t+'</tbody></table></div>'}
+function details13(i,k){let col=cols13[k],a=col.lines[i]
+open8(safe12(a.name),'<p>'+col.name+' · '+money12(a.v)+' ₽</p>'+(!type12&&a.name.startsWith('Остаток')?line('Стартовые средства',money12(sum(col.which.map(b=>[120000,160000,90000,60000][b])))):'')+a.rows.map(x=>'<div class=hint><b>'+safe12(x.n)+'</b> · '+money12(x.a)+' ₽<small>'+(units[x.b]||'Компания')+' · '+safe12(x.src)+'<br>Оплата · '+fmt12(x.d)+'<br>Признание · '+fmt12(x.p)+'</small></div>').join('')+(!a.rows.length?'Нет операций':''))
+}
+function metrics13(cur){
+if(!type12)return ''
+let by=name=>cur.lines.find(x=>x.name===name).v,rev=cur.values[0],mar=by('Маржинальная прибыль'),fix=-by('Постоянные расходы'),before=by('Операционная прибыль'),cost=k=>sum(cur.list.filter(r=>r.flag===k).map(r=>r.a))
+return '<section class=metrics13>'+line('Рентабельность по чистой прибыли',rev>0?pct(cur.values[2]/rev):'Нет выручки')+line('Точка безубыточности по выручке',mar>0?money12(fix*rev/mar)+' ₽':'Недостаточно данных')+line('Операционная прибыль до общих расходов',money12(before-cost(0)-cost(1))+' ₽')+line('После расходов сети',money12(before-cost(1))+' ₽')+line('После расходов управляющей компании',money12(before)+' ₽')+'<small>Для расчёта точки безубыточности постоянные расходы делятся на долю маржинальной прибыли. Учтены выбранные переключатели.</small></section>'}
+function enhance13(a){
+let out=[]
+for(let r of a){
+if(r.id===6&&r.ref==null){let n=0;for(let [f,w] of [[0,.4],[1,.25],[2,.15],[-1,.2]]){let x=f===-1?round12(r.a-n):round12(r.a*w);n+=x;out.push({...r,a:x,flag:f,n:['Реклама сети','Реклама управляющей компании','Разовая кампания'][f]||'Реклама филиала',id:f<0?6:21+f})}}
+else if(r.id===5&&r.b<4&&tog13[4]&&type12){let idle=round12(r.a*[5/8,.2,.3,.4][r.b]);out.push({...r,a:round12(r.a-idle)},{...r,id:24,n:'Простой рабочих мест',a:idle})}
+else out.push(r)}
+for(let r of out)if(r.id>=21&&r.id<=23)r.flag=r.id-21;return out.filter(r=>!type12||((r.flag==null||r.flag<0||tog13[r.flag])&&(r.id!==16||tog13[3])))}
+for(let n of ['Расходы сети на рекламу','Расходы управляющей компании на рекламу','Разовая рекламная кампания','Стоимость простоя рабочих мест'])articles.push({id:articles.length,n,k:0,g:2,h:0,sys:true,off:false})
+
+const blank14=()=>({order:[],skip:[],calc:[]})
+let setup14=[blank14(),blank14()],profit14=false,dim14=0,path14=[],style14=0,timing14=0,edit14=-1
+const labels14=['Филиал','Направление','Категория','Услуга','Мастер'],pathNames14=['Филиалы','Направления','Категории','Услуги','Мастера']
+const slots14=[
+[0,'Парикмахерский зал','Стрижки','Мужская стрижка','Егор',5,1200,45,41,40],
+[0,'Парикмахерский зал','Стрижки','Мужская стрижка','Алина',3,1200,45,52,40],
+[0,'Парикмахерский зал','Борода','Коррекция бороды','Егор',2,700,25,24,20],
+[1,'Парикмахерский зал','Стрижки','Мужская стрижка','Мнац',5,2300,60,55,50],
+[1,'Парикмахерский зал','Стрижки','Мужская стрижка','Валентина',4,2100,60,65,55],
+[1,'Парикмахерский зал','Борода','Моделирование бороды','Валентина',2,1400,40,38,70],
+...[2,3].flatMap(b=>[[b,'Парикмахерский зал','Стрижки','Женская стрижка',b===2?'Анна':'Ольга',4,1800,60,55,80],[b,'Парикмахерский зал','Окрашивание','Сложное окрашивание','Марина',b===2?6:3,5500,180,195,1150],[b,'Ногтевой сервис','Маникюр','Маникюр с покрытием',b===2?'Алёна':'Дарья',4,2200,90,98,220],[b,'Косметология','Уход','Уход за лицом',b===2?'Ирина':'Светлана',2,3200,75,70,650]])]
+const price14=n=>Number.isFinite(n)?money12(round12(n))+' ₽':'—',ratio14=(n,d)=>d?money12(n*100/d)+' %':'—'
+const methods15=['По выручке','По часам услуг','Поровну','По количеству услуг','По рабочим местам','По занятым местам','По мастерам','По площади','Свои проценты','Прямое отнесение','Без распределения']
+const modes15=['Упрощённый','Нормативный','Фактический'],demo15=slots14.map((x,i)=>[ [4,2,2,3,1,1,3,2,3,1,3,2,3,1][i], [2,1,1,2,1,1,2,1,2,1,2,1,2,1][i], [25,15,12,30,17,13,28,22,18,16,30,24,20,16][i] ])
+let rules15={exp:{},mat:{'n2:Окрашивание':{mode:2,v:0,percent:false},'n2:Маникюр':{mode:0,v:0,percent:false}}},draft15,tab15=0,unit15=2,category15=5,scope15='b',level15='s',slot15=7
+const in15=b=>slots14.map((x,i)=>i).filter(i=>slots14[i][0]===b)
+function keys15(i){let x=slots14[i],b=x[0];return ['s'+i,'c'+b+':'+x[2],'d'+b+':'+x[1],'b'+b,'n'+netOf[b]+':'+x[2],'n'+netOf[b],'all']}
+function mat15(i,db){let k=keys15(i).find(k=>db.mat[k]);let c=prefs18.profile(netOf[slots14[i][0]])[8];return k?db.mat[k]:{mode:c.custom?c.mode:1,v:slots14[i][9],percent:false}}
+function expense15(id,b,db){let k=['b'+b,'n'+netOf[b],'all'].map(x=>id+'-'+x).find(z=>db.exp[z]);let c=prefs18.profile(netOf[b])[9];return db.exp[k]||{mode:articles[id].g===2?(c.custom?c.mode:style14):0}}
+function weight15(i,m){let x=slots14[i],v=x[5],q=v/x[6];return [v,q*x[7+timing14],1,q,demo15[i][0],demo15[i][1],1/slots14.filter(y=>y[0]===x[0]&&y[4]===x[4]).length,demo15[i][2]][m]||0}
+function stock15(r,i){if(r.ref!=null||r.id!==3||!r.p||!r.p.endsWith('-16'))return 0
+let stock=[3600,2400,800,5500,4300,1900,9500,68000,6400,12100,5600,30500,4700,9600]
+return Math.round(stock[i]*(r.p.startsWith('2026-11')?.9:1))*100}
+function parts14(items,db=rules15){
+let out=[]
+for(let r of items){
+let group=articles[r.id].g,ids=in15(r.b),cents=Math.round(Math.abs(r.a)*100),sign=Math.sign(r.a),left=cents
+function emit(i,n,method){
+if(!n)return
+let x=slots14[i],a=sign*n/100,count=r.id===0&&x?a/x[6]:0
+out.push({...r,a,key:[units[r.b]||'Компания',...(x?x.slice(1,5):Array(4).fill(r.id===24?'Простой мест':'Без распределения'))],group,count,hours:x?count*x[7+timing14]/60:0,method})
+left-=n}
+if(!ids.length||r.id===24){emit(-1,left,'Без распределения');continue}
+let rule=expense15(r.id,r.b,db),weights=[],m=rule.mode
+if(r.id===3){
+let stocks=ids.filter(i=>mat15(i,db).mode===2)
+if(sum(stocks.map(i=>stock15(r,i)))>left){emit(-1,left,'Проверить списания');continue}
+for(let i of stocks)emit(i,stock15(r,i),'Фактический')
+for(let i of ids){
+let x=slots14[i],cfg=mat15(i,db)
+if(cfg.mode===2)continue
+let norm=cfg.mode===0?x[6]*.08:cfg.percent?x[6]*cfg.v/100:cfg.v
+weights.push([i,x[5]/x[6]*norm,modes15[cfg.mode]])}
+}else for(let i of ids)weights.push([i,m===8?rule.shares[i]||0:m===9?+(rule.direct===i):weight15(i,m),methods15[m]])
+let total=sum(weights.map(w=>w[1])),pool=left,run=0
+if(total>0)for(let [i,w,method] of weights){run+=w;let n=Math.round(pool*run/total)-(pool-left);emit(i,n,method)}
+if(left)emit(-1,left,'Без распределения')
+}
+return out}
+function open15(t=0){
+draft15=structuredClone(rules15);tab15=t;unit15=selected12.includes(2)?2:selected12[0];slot15=in15(unit15)[unit15>=2?1:0];scope15='b';level15='s';panel15()}
+function key15(){return category15+'-'+(scope15==='all'?'all':scope15==='n'?'n'+netOf[unit15]:'b'+unit15)}
+function mkey15(){return keys15(slot15)[['s','c','d','b','nc','n','all'].indexOf(level15)]}
+function editRule15(){let k=key15();return draft15.exp[k]??=structuredClone(expense15(category15,unit15,draft15))}
+function editMat15(){let k=mkey15();return draft15.mat[k]??=structuredClone(keys15(slot15).slice(keys15(slot15).indexOf(k)).map(z=>draft15.mat[z]).find(Boolean)||{mode:1,v:slots14[slot15][9],percent:false})}
+function chooseMode15(n){let r=editRule15();r.mode=n;r.direct=slot15;r.shares={};let ids=in15(unit15),v=Math.floor(10000/ids.length);ids.forEach((i,j)=>r.shares[i]=(j===0?10000-v*(ids.length-1):v)/100);panel15()}
+function field15(name,value,fn,cap=999999){return '<label>'+safe12(name)+'<input type=number min=0 max='+cap+' step=0.01 required value="'+value+'" oninput="'+fn+';preview15()"></label>'}
+function valid15(){return Object.values(draft15.exp).every(x=>x.mode!==8||Math.round(100*sum(Object.values(x.shares)))===10000&&Object.values(x.shares).every(v=>v>=0&&v<=100))&&Object.values(draft15.mat).every(x=>x.mode!==1||x.v>=0&&x.v<=(x.percent?100:999999))}
+function select15(label,arr,val,fn){return '<label>'+label+'<select onchange="'+fn+';panel15()">'+opt9(arr,val)+'</select></label>'}
+function panel15(){
+let ids=in15(unit15),x=slots14[slot15],rule=expense15(category15,unit15,draft15),cfg=mat15(slot15,draft15),m=rule.mode
+let fields=tab15?select15('Услуга и мастер',ids.map(i=>[i,slots14[i].slice(3,5).join(' · ')]),slot15,'slot15=+this.value')+select15('Где действует настройка',[['s','Эта услуга у мастера'],['c','Категория · '+x[2]],['d','Направление · '+x[1]],['b','Весь филиал'],['nc','Категория во всей сети'],['n','Вся сеть'],['all','Вся компания']],level15,'level15=this.value'):
+select15('Статья расходов',articles.filter(a=>!a.k&&!a.off&&a.g!==6&&![3,24].includes(a.id)).map(a=>[a.id,safe12(a.n)]),category15,'category15=+this.value')+select15('Где действует настройка',[['b','Этот филиал'],['n','Вся сеть'],['all','Вся компания']],scope15,'scope15=this.value')
+if(tab15){
+let c=draft15.mat[mkey15()]||keys15(slot15).slice(keys15(slot15).indexOf(mkey15())).map(k=>draft15.mat[k]).find(Boolean)||{mode:1,v:x[9],percent:false}
+fields+=select15('Учёт материалов',modes15.map((n,i)=>[i,n]),c.mode,'editMat15().mode=+this.value')
+if(c.mode===1)fields+=select15('Норматив',[[0,'Рублей за услугу'],[1,'Процентов от цены']],+c.percent,'editMat15().percent=!!+this.value;editMat15().v=+this.value?10:100')+field15('Значение норматива',c.v,'editMat15().v=Number(this.value)',c.percent?100:999999)
+fields+='<small>Сначала вычитаем списания по демонстрационным складским данным. Остаток делим между другими услугами по нормативным весам. Для упрощённого режима вес равен 8% выручки. Если получателей нет, остаток показываем отдельно.</small>'
+}else{
+let local=draft15.exp[key15()]||(scope15==="b"?rule:scope15==="n"&&draft15.exp[category15+"-all"]||{mode:0})
+m=local.mode
+fields+=select15('Распределение внутри филиала',methods15.map((n,i)=>[i,n]).filter(([i])=>scope15==='b'||![8,9].includes(i)),m,'chooseMode15(+this.value);return')
+if(m===9&&scope15==='b')fields+=select15('Кому отнести расход',ids.map(i=>[i,slots14[i].slice(3,5).join(' · ')]),local.direct,'editRule15().direct=+this.value')
+if(m===8&&scope15==='b')fields+=ids.map(i=>field15(slots14[i].slice(3,5).join(' · ')+' · %',local.shares[i],'editRule15().shares['+i+']=Number(this.value)',100)).join('')
+fields+='<small>Прямое назначение и свои проценты доступны на уровне филиала. Рабочие места, площади и часы заданы для примера.</small>'
+}
+let warning=tab15?keys15(slot15).slice(0,keys15(slot15).indexOf(mkey15())).some(k=>draft15.mat[k]):scope15!=='b'&&!!draft15.exp[category15+'-b'+unit15]
+open8('Правила распределения',`<div id=rule15><div class=row>${['Расходы','Материалы'].map((n,t)=>'<button class="'+(t===tab15?'done':'')+'" onclick="tab15='+t+';panel15()">'+n+'</button>').join('')}</div>
+${select15('Филиал для проверки',selected12.map(i=>[i,units[i]]),unit15,'unit15=+this.value;slot15=in15(unit15)[0]')}${fields}
+<p>${warning?'Более точное правило имеет приоритет. ':''}<button onclick="reset15()">Убрать правило этого уровня</button></p>
+<div id=preview15></div><div class=row><button onclick="pop.close()">Отмена</button><button class="push done" id=apply15 onclick="commit15()">Применить правила</button></div><small>В прототипе изменения пересчитывают открытый отчёт и сравнение до перезагрузки страницы.</small></div>`)
+preview15()}
+function reset15(){if(tab15)delete draft15.mat[mkey15()];else delete draft15.exp[key15()];panel15()}
+function preview15(){
+let rows=col12[0].list.filter(x=>x.b===unit15&&x.id===(tab15?3:category15)),a=parts14(rows,draft15),before=parts14(rows),ok=valid15()&&![...el('rule15').querySelectorAll('input')].some(x=>!x.validity.valid)
+let amount=l=>round12(-sum(l.map(x=>x.a))),names=[...new Set([...a,...before].map(x=>x.key.slice(3).join(' · ')))],r=draft15.exp[key15()]
+el('apply15').disabled=!ok
+el('preview15').innerHTML='<b>Предпросмотр · '+period12(0)+'</b>'+(!tab15&&r?.mode===8?line('Сумма долей',money12(sum(Object.values(r.shares)))+' %'):'')+(!ok?'<p class=hot>Проверьте значения и сумму долей. Для каждого правила нужно 100%.</p>':'')+(rows.length?names.map(n=>{let f=x=>x.key.slice(3).join(' · ')===n,v=a.filter(f);return line(n,price14(amount(before.filter(f)))+' → '+price14(amount(v)))+'<small>'+[...new Set(v.map(o=>o.method))].join(', ')+'</small>'}).join('')+line('Итого по статье',price14(amount(rows))):'<p>В этом периоде по статье нет расходов.</p>')}
+function commit15(){if(!valid15())return;rules15=structuredClone(draft15);pop.close();render12()}
+
+function bucket14(col){
+let items=parts14(col.list).filter(o=>path14.every(([d,v])=>o.key[d]===v)),map=new Map()
+for(let o of items){let name=o.key[dim14];if(!map.has(name))map.set(name,[]);map.get(name).push(o)}
+function stat(name,list){let value=fn=>round12(sum(list.filter(fn).map(o=>o.a))),rev=value(o=>o.group===0),pay=-value(o=>o.id===2),variable=-value(o=>o.group===1),net=value(()=>true),hours=sum(list.map(o=>o.hours)),materials=-value(o=>o.id===3)
+return {name,list,rev,pay,variable,materials,net,hours,margin:round12(rev-variable),other:round12(rev-variable-net)}}
+return {rows:[...map].map(([n,l])=>stat(n,l)).sort((a,b)=>b.net-a.net),total:stat('Итого',items)}}
+const heads14=['Выручка','Доход мастеров','Материалы','Все переменные расходы','Маржинальная прибыль','Остальные расходы за вычетом прочих доходов','Чистая прибыль','Рентабельность','Часы услуг','Доход мастеров в час','Прибыль салона в час']
+function numbers14(r){return [r.rev,r.pay,r.materials,r.variable,r.margin,r.other,r.net,r.rev?round12(100*r.net/r.rev):null,round12(r.hours),r.hours?round12(r.pay/r.hours):null,r.hours?round12(r.net/r.hours):null]}
+let displayed14=[]
+function detail14(i,k){let r=displayed14[k].rows[i]||displayed14[k].total
+open8(safe12(r.name),'<p>'+cols13[k].name+'</p>'+numbers14(r).map((v,j)=>line(heads14[j],v===null?'—':money12(v)+(j===7?' %':j===8?'':' ₽'))).join('')+'<details><summary>Распределённые суммы по операциям</summary>'+r.list.map(o=>line(fmt12(o.p)+' · '+safe12(o.n)+' · '+o.method,price14(o.a))).join('')+'</details>')}
+function descend14(i,k){let name=displayed14[k].rows[i].name;path14.push([dim14,name]);dim14=[dim14+1,0,1,2,3,4].find(d=>d<5&&!path14.some(x=>x[0]===d))??4;render12()}
+function profitability14(){
+displayed14=cols13.map(bucket14)
+let crumb='<button onclick="path14=[];dim14=0;render12()">Все объекты</button>'+path14.map(([d,n],i)=>' › <button onclick="dim14='+d+';path14.length='+i+';render12()">'+safe12(n)+' ×</button>').join('')
+return `<section class=analysis14><div class=row><h2>Прибыльность</h2><button class="push done" onclick="open15(0)">Распределение расходов</button><button onclick="open15(1)">Учёт материалов</button></div><p>${crumb}</p><div class="row rt12">${pathNames14.map((n,d)=>path14.some(x=>x[0]===d)?'':'<button class="'+(dim14===d?'done':'')+'" onclick="dim14='+d+';render12()">'+n+'</button>').join('')}</div>
+<div class="row opts14"><label>Постоянные расходы без своего правила<select onchange="style14=+this.value;render12()">${opt9([[0,'По выручке'],[1,'По часам оказания услуг'],[2,'Поровну между парами «услуга и мастер»']],style14)}</select></label><label>Время выполнения<select onchange="timing14=+this.value;render12()">${opt9([[0,'Плановое'],[1,'Фактическое по примеру']],timing14)}</select></label></div>
+<p class=hint>Нажмите название для перехода глубже, сумму прибыли — для детализации. Выручка и доход мастеров распределены по демонстрационным долям. Часы рассчитаны по средней цене и длительности услуги, материалы — по выбранным правилам. Доход мастеров и материалы входят в переменные расходы.</p>
+${displayed14.map((v,k)=>'<h3>'+cols13[k].name+'</h3><div class=scroll12><table><thead><tr><th>'+labels14[dim14]+'</th>'+heads14.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+[...v.rows,v.total].map((r,i)=>'<tr class="'+(r===v.total?'result':'')+'"><td><button onclick="'+(r!==v.total&&path14.length<4?'descend14':'detail14')+'('+i+','+k+')">'+safe12(r.name)+(r!==v.total&&path14.length<4?' ›':'')+'</button></td>'+numbers14(r).map((n,j)=>'<td><button onclick="detail14('+i+','+k+')">'+(n===null?'—':money12(n)+(j===7?' %':''))+'</button></td>').join('')+'</tr>').join('')+'</tbody></table></div>').join('')}</section>`
+}
+function export14(){
+let first=[['Прибыльность',scopeName(),period12(0)],['Выбор',...path14.map(x=>x[1])],['Расчёт на демонстрационных долях и нормативных весах'],['Период или объект',labels14[dim14],...heads14]],second=[['Срез','Дата признания',...labels14,'Статья','Способ распределения','Сумма в рублях']]
+displayed14.forEach((b,k)=>{for(let r of [...b.rows,b.total])first.push([cols13[k].name,r.name,...numbers14(r).map(v=>v??'—')]);if(mode13==='period'||k===displayed14.length-1)for(let o of b.total.list)second.push([cols13[k].name,fmt12(o.p),...o.key,articles[o.id].n,o.method,o.a])})
+let a=document.createElement('a');a.href=URL.createObjectURL(workbook12([first,second]));a.download='Прибыльность '+range12[0]+' — '+range12[1]+'.xlsx';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+function keys14(lines){
+let p='',counts={}
+return lines.map((l,i)=>{if(l.style!=='detail')p=l.name
+let name=l.style==='detail'?p+' / '+l.name:l.name
+let key=l.style==='detail'?'a'+articles.find(x=>x.n===l.name)?.id:l.style+l.name
+return {key,name,i,style:l.style}})}
+function groups14(){
+let blocks=[],ref=keys14(rowCache),cfg=setup14[type12]
+for(let r of ref){if(r.style==='detail')blocks.at(-1).kids.push(r);else blocks.push({...r,kids:[]})}
+cfg.calc.forEach((f,j)=>blocks.push({key:f.key,name:f.name,kids:[],f,j}))
+cfg.order=[...new Set([...cfg.order,...blocks.map(b=>b.key)])].filter(k=>blocks.some(b=>b.key===k))
+return cfg.order.map(k=>blocks.find(x=>x.key===k))}
+function calc14(f,c){
+let get=k=>c.lines[keys14(c.lines).find(x=>x.key===k)?.i]?.v
+let a=get(f.a),b=get(f.b)
+if(a==null||b==null||f.op==='%'&&!b)return null
+return round12(f.op==='%'?100*a/b:f.op==='+'?a+b:a-b)}
+function str14(v,f){return v==null?'—':money12(v)+(f?.op==='%'?' %':'')}
+function expression14(f){let k=keys14(rowCache),name=id=>k.find(r=>r.key===id)?.name||'Недоступно'
+return name(f.a)+(f.op==='%'?' ÷ ':' '+f.op+' ')+name(f.b)+(f.op==='%'?' × 100':'')}
+function explain14(j,k){
+let f=setup14[type12].calc[j],c=cols13[k],a=keys14(c.lines)
+open8(safe12(f.name),'<p>'+c.name+'</p><p>'+safe12(expression14(f))+'</p>'+[f.a,f.b].map(id=>{let r=a.find(o=>o.key===id);return r?line(safe12(r.name),money12(c.lines[r.i].v)):'Недоступно'}).join('')+line('Результат',str14(calc14(f,c),f)))}
+function table14(){
+let cfg=setup14[type12],rows=[]
+for(let block of groups14()){
+if(cfg.skip.includes(block.key))continue
+for(let r of [block,...block.kids]){
+if(cfg.skip.includes(r.key))continue
+let a=cols13.map(c=>r.f?calc14(r.f,c):c.lines[r.i].v)
+rows.push({...r,values:a,folded:r.style==='detail'&&hidden12.has(block.i),delta:delta13()&&a[0]!=null&&a[1]!=null?round12(a[0]-a[1]):null})}}
+return rows}
+function report14(){
+let body=table14().map(r=>'<tr class="'+(r.style||'result')+'" '+(r.folded?'hidden':'')+'><td>'+(r.kids?.length?'<button onclick="fold12('+r.i+')">'+(hidden12.has(r.i)?'＋':'−')+'</button>':'')+safe12(r.f?r.name:rowCache[r.i].name)+(r.f?'<small>'+safe12(expression14(r.f))+'</small>':'')+'</td>'+r.values.map((n,k)=>'<td><button onclick="'+(r.f?'explain14('+r.j:'details13('+r.i)+','+k+')">'+str14(n,r.f)+'</button></td>').join('')+(delta13()?'<td>'+str14(r.delta)+(r.f?.op==='%'&&r.delta!==null?' процентных пункта':'')+'</td>':'')+'</tr>').join('')
+return '<div class=scroll12><table><thead><tr><th>Показатель</th>'+cols13.map(c=>'<th>'+c.name+'</th>').join('')+(delta13()?'<th>Изменение</th>':'')+'</tr></thead><tbody>'+body+'</tbody></table></div>'}
+function builder14(){
+let cfg=setup14[type12],blocks=groups14()
+let tick=r=>'<label><input type=checkbox '+(cfg.skip.includes(r.key)?'':'checked')+' onchange="toggle14('+JSON.stringify(r.key).replaceAll('"','&quot;')+')"> '+safe12(r.f?r.name:rowCache[r.i].name)+'</label>'
+open8('Конструктор отчёта','<p>Перетаскивайте группы или меняйте порядок стрелками. Скрытие строк не меняет финансовый результат.</p><button class=done onclick="form14(-1)">＋ Рассчитать показатель</button><div class=builder14>'+blocks.map((b,i)=>`<div draggable=true ondragstart="event.dataTransfer.setData('text/plain','g'+${i})" ondragover="event.preventDefault()" ondrop="drop14(event,${i})"><div class=row>${tick(b)}${b.f?'<button onclick="form14('+b.j+')">Изменить</button>':''}<button class=push onclick="move14(${i},${i-1})" ${i?'':'disabled'}>↑</button><button onclick="move14(${i},${i+1})" ${i===blocks.length-1?'disabled':''}>↓</button></div>${b.kids.length?'<details><summary>Статьи</summary>'+b.kids.map(tick).join('')+'</details>':''}</div>`).join('')+'</div><p><button onclick="setup14[type12]=blank14();hidden12.clear();render12();builder14()">Стандартный шаблон</button><button class=done onclick="pop.close();views13()">Сохранить вид</button><button onclick="pop.close()">Готово</button></p>')}
+function toggle14(key){let c=setup14[type12];c.skip=c.skip.includes(key)?c.skip.filter(x=>x!==key):[...c.skip,key];render12()}
+function drop14(e,i){e.preventDefault();let k=e.dataTransfer.getData('text/plain');if(/^g\d+$/.test(k))move14(+k.slice(1),i)}
+function move14(i,j){let p=pop.scrollTop,a=setup14[type12].order;if(!a[i]||!a[j])return;a.splice(j,0,a.splice(i,1)[0]);render12();builder14();pop.scrollTop=p}
+function form14(j){
+let k=keys14(rowCache),f=setup14[type12].calc[j]||{name:'',op:'%',a:k.at(-1).key,b:k[0].key}
+let options=s=>k.map(x=>'<option value="'+safe12(x.key)+'" '+(s===x.key?'selected':'')+'>'+safe12(x.name)+'</option>').join('')
+open8('Расчётный показатель',`<form id=art12 onsubmit="event.preventDefault();commit14(${j})"><label>Название<input id=label14 required maxlength=70></label><label>Первая строка<select id=left14>${options(f.a)}</select></label><label>Действие<select id=op14>${opt9([['+','Сложить'],['-','Вычесть'],['%','Доля от второй строки в процентах']],f.op)}</select></label><label>Вторая строка<select id=right14>${options(f.b)}</select></label><p>Расходы уже записаны со знаком минус. Деление на ноль отображается прочерком.</p><button class=done>Применить</button><button type=button onclick="builder14()">Назад</button>${j<0?'':'<button type=button onclick="setup14[type12].calc.splice('+j+',1);render12();builder14()">Удалить</button>'}</form>`)
+el('label14').value=f.name}
+function commit14(j){
+let cfg=setup14[type12],name=el('label14').value.trim()
+if(!name||rowCache.some(x=>x.name===name)||cfg.calc.some((x,i)=>i!==j&&x.name===name))return alert('Введите уникальное название')
+let f={name,key:cfg.calc[j]?.key||'custom'+Date.now(),a:el('left14').value,b:el('right14').value,op:el('op14').value}
+cfg.calc[j<0?cfg.calc.length:j]=f;render12();builder14()}
+
+const plan16=(()=>{
+const root=document.getElementById('plan16'),e=id=>document.getElementById('p16'+id),money=x=>Number.isFinite(x)?Math.round(x).toLocaleString('ru-RU')+' ₽':'—',num=x=>Number.isFinite(x)?x.toLocaleString('ru-RU',{maximumFractionDigits:1}):'—',pct=x=>Number.isFinite(x)?num(x)+' %':'—',safe=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),demo=typeof compute!=='function'
+const settings=[
+['Рабочие места',1,40,1,''],['Мастера в смене в среднем',.5,40,.1,''],['Рабочие дни за месяц',1,31,1,''],['Часов на место в день',1,16,.5,' ч'],['Загрузка мастеров',0,100,.1,' %'],['Средний чек',100,15000,1,' ₽'],['Длительность визита',10,300,1,' мин'],['Доля выплат в сценарии',0,100,.1,' %'],['Материалы от выручки',0,100,.1,' %'],['Прочие переменные расходы',0,50,.1,' %'],['Аренда',0,1500000,1,' ₽'],['Другие постоянные расходы',0,3000000,1,' ₽'],['План выручки',0,10000000,1,' ₽'],['Цель по прибыли',0,5000000,1,' ₽']]
+let example=[8,3,30,10,80,1500,60,40,8,2,160000,180000,1200000,250000],base=[...example],p=[...base],fixed=true,idx=0,saved=[]
+const names=demo?['Пример салона']:['Пример салона',...branches]
+function estimate(v,cap=Infinity){
+let [chairs,team,days,h,load,check,min,pay,mat,other,rent,constant,revGoal,goal]=v
+let hours=team*days*h,max=hours*60/min,clients=Math.min(max*load/100,cap),rate=1-(pay+mat+other)/100,rev=clients*check,cost=rent+constant,profit=rev*rate-cost,even=rate>1e-8?cost/rate:Infinity,need=rate>1e-8?(cost+goal)/rate:Infinity,master=rev*pay/100
+return {rev,profit,rate,cost,even,need,clients,max,hours,staff:team/chairs*100,load:clients/max*100,used:clients/max*team/chairs*100,master,perHour:master/hours,perShift:master/(team*days),perPlace:profit/chairs,profitHour:profit/hours,margin:rev?100*profit/rev:NaN,breakLoad:even/check/max*100,check:clients?even/clients:Infinity,day:even===0?0:rev?Math.ceil(even/rev*days):Infinity,teamNeed:load?even/check*min/60/days/h/(load/100):Infinity}
+}
+function select(i){
+idx=i
+if(!i)base=[...example]
+else{
+let b=i-1,v=compute(b,0),[chairs,team,h,min]=[[8,3,10,50],[5,4,11,65],[12,8,10,90]][b],load=v.values[3],check=Math.round(v.values[0]/(team*h*28*load*60/min))
+base=[chairs,team,28,h,Math.round(load*1000)/10,check,min,Math.round(v.costs[0]/v.values[0]*100),Math.round(v.costs[1]/v.values[0]*100),0,v.costs[2],v.costs[3],v.plan,Math.round(v.plan*.2)]
+}
+p=[...base];fixed=true;render()
+}
+function adjust(i,x){
+if(x===''||!Number.isFinite(+x))return
+let [,lo,hi,step]=settings[i];p[i]=Math.max(lo,Math.min(i===1?p[0]:hi,Math.round(+x/step)*step));p[i]=+p[i].toFixed(1)
+if(i===0)p[1]=Math.min(p[0],p[1])
+if(i===4)fixed=false
+refresh()
+}
+function slider(i){let [n,lo,hi,step,u]=settings[i]
+return `<div class=slider16><label for=p16n${i}>${n}</label><span><input id=p16n${i} type=number min=${lo} max=${hi} step=${step} value=${p[i]} onchange="plan16.adjust(${i},this.value);plan16.refresh()">${u}</span><input aria-label="${n}" id=p16s${i} type=range min=${lo} max=${hi} step=${step} oninput="plan16.adjust(${i},this.value)"></div>`}
+const row=(a,b)=>'<div class=line16><span>'+a+'</span><b>'+b+'</b></div>'
+function render(){
+root.innerHTML=`<div class=heading16><h1>${demo?'Экономика салона':'Финансовое планирование'}</h1>${demo?'':'<select aria-label="Основа расчёта" onchange="plan16.select(+this.value)">'+names.map((n,i)=>'<option value="'+i+'" '+(i===idx?'selected':'')+'>'+n+'</option>').join('')+'</select>'}<button onclick="plan16.reset()">Сбросить</button></div>
+<p class=muted16>${idx?'Основа — показатели обзора за 1–28 декабря. Средний чек восстановлен из выручки и примерной длительности услуг. Цель по прибыли — 20% плана для примера.':'Модель одного месяца · изменяйте параметры и сравнивайте сценарии.'} Все изменения остаются в калькуляторе.</p>
+<div id=p16live class=live16></div><div class=layout16><div class=card16><h2>Возможности салона</h2>${[0,1,2,3].map(slider).join('')}
+<div class=shade16><label><input id=p16fixed type=checkbox onchange="plan16.lock(this.checked)"> Сохранить исходное число визитов при найме</label><small id=p16demand></small></div>
+${[4,5,6].map(slider).join('')}<h2>Расходы</h2><small>Доля выплат влияет только на прогноз. Начисления определяют правила расчёта зарплат.</small>${[7,8,9,10,11].map(slider).join('')}<h2>Цели на месяц</h2>${[12,13].map(slider).join('')}</div>
+<div><div id=p16result aria-live=polite></div><div class=card16><h2>Сравнение сценариев</h2><p class=heading16><input id=p16name maxlength=42 placeholder="Название сценария" aria-label="Название сценария"><button class=accent16 onclick="plan16.save()">Добавить</button></p><div id=p16compare></div></div></div></div>
+<details class=card16><summary>Как устроен расчёт</summary><p>Доступные часы равны числу мастеров в смене, умноженному на количество дней и часов работы. Визиты рассчитываются по загрузке и средней продолжительности. Дробные значения отражают средние ожидания. При фиксации спроса число визитов ограничено исходным значением. Изменение загрузки вручную снимает ограничение.</p><p>Прибыль равна выручке за вычетом вознаграждений, материалов, прочих переменных и постоянных расходов. Доход мастера показан за одну смену и час присутствия. В расчёт входят только введённые статьи. День выхода в прибыль рассчитан при равномерной выручке. Положительная прибыль не гарантирует наличия свободных денег.</p></details>`
+refresh();compare()
+}
+function refresh(){
+let a=estimate(base),v=estimate(p,fixed?a.clients:Infinity)
+for(let i=0;i<p.length;i++){for(let q of ['s','n']){let f=e(q+i);if(i===1)f.max=p[0];f.value=p[i]}}
+e('fixed').checked=fixed
+e('demand').textContent=fixed?'Предел — '+num(a.clients)+' визитов. Регулировка загрузки вручную изменит спрос.':'Количество визитов меняется вместе с загрузкой и числом мастеров.'
+let delta=v.profit-a.profit,need=Math.max(p[12],v.need),limit=need/v.max/p[5]*100
+const target=(name,val,goal)=>row(name,money(goal))+'<div class=track16><i style="width:'+Math.min(100,Math.max(0,goal?100*val/goal:val>=0?100:0))+'%"></i></div><small>'+(val>=goal?'Сверх цели · '+money(val-goal):'До цели · '+money(goal-val))+'</small>'
+e('live').innerHTML='<span>Выручка · '+money(v.rev)+'</span><span>Прибыль · '+money(v.profit)+'</span><span>За смену мастеру · '+money(v.perShift)+'</span>'
+e('result').innerHTML=`<div class="card16 dark16"><small>Расчётная операционная прибыль</small><div class=value16>${money(v.profit)}</div><span>${delta>=0?'+':''}${money(delta)} к исходному варианту</span>${row('Выручка',money(v.rev))}${row('Рентабельность',pct(v.margin))}${row('Все расходы',money(v.rev-v.profit))}</div>
+<div class=card16><h2>Загрузка рабочих мест</h2><div class=rail16><i style="width:${v.used}%"></i><i style="width:${v.staff-v.used}%"></i></div>
+${row('Места с мастером',pct(v.staff))}${row('Загрузка мастеров клиентами',pct(v.load))}${row('Все места с клиентами',pct(v.used))}${row('Визитов за месяц',num(v.clients))}<p class=shade16>${v.rate<=1e-8?'Переменные расходы достигли выручки. Проверьте доли затрат.':fixed&&p[1]>base[1]&&Math.abs(v.clients-a.clients)<.01?'Дополнительные смены распределяют прежний поток. Для роста выручки нужны новые визиты.':v.load>=85&&v.staff<90?'Проверьте отказы в записи перед наймом. Свободных мест в среднем — '+num(p[0]-p[1])+'.':v.load<70?'Есть свободное время у работающих мастеров. Оцените спрос на эти часы.':'При текущем графике можно принять ещё около '+Math.floor(v.max-v.clients)+' визитов.'}</p>
+${row('Доход мастера за смену',money(v.perShift))}${row('Доход мастера за час',money(v.perHour))}${row('Прибыль салона на час мастера',money(v.profitHour))}${row('Прибыль на установленное место',money(v.perPlace))}</div>
+<div class="card16 sand16"><h2>Точка безубыточности</h2><div class=value16>${money(v.even)}</div>
+${row('Выручка в день',money(v.even/p[2]))}${row('Визитов в день',num(v.even/p[5]/p[2]))}${row('Загрузка мастеров',pct(v.breakLoad))}${row('Мастеров при заданной загрузке',num(v.teamNeed))}${row('Средний чек при текущем потоке',money(v.check))}${row('Покрытие постоянных расходов',v.day===0?'С начала месяца':v.day<=p[2]?v.day+'-й рабочий день':'За месяц не достигнуто')}</div>
+<div class=card16><h2>Выполнение плана</h2>${target('План выручки',v.rev,p[12])}${target('Цель по прибыли',v.profit,p[13])}<p class=shade16>${!Number.isFinite(need)?'Положительная прибыль при таких затратах недостижима.':limit>100?'Для обеих целей нужно '+pct(limit)+' загрузки. Увеличьте доступное время или средний чек.':need<=v.rev?'Обе цели достижимы при заданных параметрах.':'Для обеих целей нужно ещё '+Math.ceil((need-v.rev)/p[5])+' визитов за месяц при таком чеке.'}</p></div>`
+}
+function compare(){
+let list=[{name:'Исходный вариант',p:base,fixed:false},...saved.filter(x=>x.idx===idx)]
+e('compare').innerHTML='<div style="overflow:auto"><table><tr><th>Вариант</th><th>Выручка</th><th>Прибыль</th><th>Доход за смену</th></tr>'+list.map(x=>{let i=saved.indexOf(x),v=estimate(x.p,x.fixed?estimate(base).clients:Infinity);return '<tr><td><button onclick="plan16.load('+i+')">'+safe(x.name)+'</button></td><td>'+money(v.rev)+'</td><td>'+money(v.profit)+'</td><td>'+money(v.perShift)+'</td></tr>'}).join('')+'</table></div><small>Нажмите название для загрузки. Сравнения сохраняются до перезагрузки страницы.</small>'
+}
+function save(){saved.push({idx,p:[...p],fixed,name:e('name').value.trim()||'Вариант '+(saved.length+1)});e('name').value='';compare()}
+function load(i){if(i<0)return select(idx);p=[...saved[i].p];fixed=saved[i].fixed;refresh()}
+return {select,adjust,refresh,render,save,load,estimate,reset:()=>select(idx),lock:v=>{fixed=v;refresh()}}
+})()
+
+const close17=el('closing17'),months17={},late17=[],rules17=['Незавершённые визиты','Расходы без согласования','Расхождения при сверке кассы','Отсутствующие регулярные начисления','Расходы без статьи','Незавершённые взаиморасчёты','Сверка с банковской выпиской'],modes17=['Вручную','По расписанию','С подтверждением','Без обязательного закрытия']
+let m17='2026-12',net17=-1,branch17=-1,role17=0,notice17='',seeded17=false
+const actor17=()=>['Собственник','Управляющий · Нравится!','Только просмотр'][role17],monthName17=m=>new Date(m+'-01T00:00:00Z').toLocaleDateString('ru-RU',{year:'numeric',month:'long',timeZone:'UTC'}),allowed17=i=>role17===0||role17===1&&netOf[i]===2
+function state17(m=m17){
+return months17[m]??={units:units.map((_,i)=>({phase:0,versions:[],done:[],mode:prefs18.profile(netOf[i])[6].mode,day:prefs18.profile(netOf[i])[6].day,block:[true,true,true,false,false,false,false],warnings:m==='2026-12'?[[5],[4],[0,1,6],[3,5]][i]:[]})),events:[],groups:{}}}
+const ids17=()=>units.map((_,i)=>i).filter(i=>(role17!==1||netOf[i]===2)&&(net17<0||netOf[i]===net17)&&(branch17<0||branch17===i))
+function event17(i,title,m=m17,who=actor17()){state17(m).events.unshift({i,title,who,time:new Date().toLocaleString('ru-RU')})}
+function lock17(b,d,p){
+return [[1],[0],[2,3],[0],[0,1,2,3]][b]?.some(i=>[d,p].some(date=>months17[date?.slice(0,7)]?.units[i].phase===2))
+}
+function data17(ids,m=m17){
+let keep=[selected12,type12,reportsData,tog13]
+try{
+selected12=ids;tog13=[true,true,true,true,false]
+let [a,b]=bounds13(m+'-01',1),res=[]
+for(type12 of [0,1]){reportsData=enhance13(entries12());let col=calc12(a,b)
+res.push({values:col.values,lines:col.lines.map(x=>[x.name,x.v,x.style]),operations:col.list.map(r=>[r.n,r.a,r.d,r.p,r.b])})}
+return {cash:res[0],pl:res[1]}
+}finally{[selected12,type12,reportsData,tog13]=keep}}
+function save17(i,why,auto=false){
+let s=state17().units[i],who=auto?'По расписанию':actor17()
+s.versions.push({...data17([i]),why,who,at:new Date().toLocaleString('ru-RU'),config:structuredClone({rules15,articles,setup14})});s.phase=2
+event17(i,'Закрытие · версия '+s.versions.length+' · '+why,m17,who)
+for(let key of [netOf[i],-1])if(state17().groups[key])state17().groups[key].stale=true
+}
+function checks17(i){
+let s=state17().units[i],a=s.warnings.filter(n=>!s.done.includes(n))
+let journal=pane.contentWindow.export12().filter(r=>!r.cancel&&r.d.startsWith(m17)&&[[1],[0],[2,3],[0],[0,1,2,3]][r.b].includes(i))
+let missing=journal.filter(r=>r.k<2&&!r.settled&&r.catId==null).length
+if(missing&&!a.includes(4))a.push(4)
+let dif=pane.contentWindow.diffs17?.([1,0,2,2][i],m17)||0
+if(dif&&!s.done.includes('cash'+dif)&&!a.includes(2))a.push(2)
+return a.map(n=>({n,hard:s.block[n],amount:n===4&&missing?missing:n===2&&dif?dif:1,live:n===4&&missing>0,token:n===2?'cash'+dif:n}))
+}
+function init17(){if(seeded17)return;seeded17=true;let old=m17;m17='2026-11';units.forEach((_,i)=>save17(i,'Исходный демонстрационный отчёт',true));m17=old}
+function inspect17(i){
+let s=state17().units[i],checks=checks17(i)
+open8(safe12(units[i]),'<p>'+monthName17(m17)+' · Проверки перед закрытием</p>'+rules17.map((title,n)=>{
+let problem=checks.find(x=>x.n===n)
+return '<div class=ck17><b>'+title+'</b><small>'+(problem?(problem.hard?'Блокирует закрытие':'Рекомендация')+' · '+problem.amount:'Проверено')+'</small>'+(problem&&allowed17(i)&&s.phase!==2?(problem.live?'<button onclick="pop.close();route(1)">Исправить в журнале</button>':'<button onclick="resolve17('+i+','+n+')">Разобрать</button>'):'')+'</div>'}).join('')+'<p><small>Проверки визитов, согласований, начислений, взаиморасчётов и банковской выписки смоделированы. Журнал и сверки учитываются дополнительно.</small></p>')
+}
+function resolve17(i,n){
+let s=state17().units[i],c=checks17(i).find(x=>x.n===n);if(!allowed17(i)||!c||c.live||s.phase===2)return
+open8(rules17[n],'<form onsubmit="event.preventDefault();confirmCheck17('+i+','+n+')"><label>Результат проверки<input required id=why17 placeholder="Что проверили или исправили"></label><p>В демо отметка снимает предупреждение. Суммы операций останутся прежними.</p><button class=done>Отметить проверенным</button></form>')
+}
+function confirmCheck17(i,n){let c=checks17(i).find(x=>x.n===n),reason=el('why17').value.trim();if(!reason||!c||c.live||!allowed17(i))return;let s=state17().units[i];s.done.push(n,c.token);s.phase=1;event17(i,rules17[n]+' · '+reason);render17();inspect17(i)}
+function settings17(ids){
+let s=state17().units[ids[0]]
+open8('Настройки закрытия',`<form id=art12 onsubmit="event.preventDefault();set17([${ids}])"><small>Для выбранного месяца · ${ids.map(i=>units[i]).join(', ')}</small><label>Режим<select id=mode17>${opt9(modes17.map((x,j)=>[j,x]),s.mode)}</select></label><label>День следующего месяца для проверки<input id=day17 type=number min=1 max=28 value=${s.day} required></label><b>Что блокирует закрытие</b>${rules17.map((x,n)=>'<label><input id=ck17'+n+' type=checkbox '+(s.block[n]?'checked':'')+'> '+x+'</label>').join('')}<small>Остальные проверки рекомендательные. При групповом изменении показаны настройки первого филиала.</small><button class=done>Сохранить</button></form>`)
+}
+function set17(ids){for(let i of ids){let s=state17().units[i];if(!allowed17(i)||s.phase===2)continue;s.mode=+el('mode17').value;s.day=+el('day17').value;s.block=rules17.map((_,n)=>el('ck17'+n).checked);event17(i,'Настройки · '+modes17[s.mode])}pop.close();render17()}
+function run17(ids,how){
+let failed=[],ok=0
+for(let i of ids){
+let s=state17().units[i];if(!allowed17(i)||s.phase===2)continue
+if(how===2&&(s.mode===0||s.mode===3))continue
+s.phase=1
+if(how===0){event17(i,'Передано на проверку');continue}
+let issues=checks17(i)
+if(issues.some(c=>c.hard)){failed.push(units[i]);event17(i,'Закрытие остановлено проверками');continue}
+if(how===2&&s.mode===2){event17(i,'Проверки пройдены, ожидает подтверждения');continue}
+save17(i,'Проверка завершена · рекомендаций '+issues.length,how===2);ok++
+}
+notice17=how===0?'Начата проверка':('Закрыто филиалов · '+ok+(failed.length?'　Проверить · '+failed.join(', '):''))
+if(pop.open)pop.close();render17()
+}
+function ask17(ids,how=1){
+let allowed=ids.filter(i=>allowed17(i)&&state17().units[i].phase!==2)
+open8(how===2?'Проверить расписание':'Закрыть период', '<p>'+monthName17(m17)+'</p>'+allowed.map(i=>line(units[i],how===2?modes17[state17().units[i].mode]:checks17(i).some(c=>c.hard)?'Заблокировано':'Можно закрыть')).join('')+'<p>'+(how===2?'Имитация конца следующего месяца. Запустятся проверки с наступившими сроками, без фоновых задач и отправки уведомлений.':'Закроются только готовые филиалы. Исходные операции закрытого месяца будут защищены в журнале.')+'</p><button class=done onclick="run17(['+allowed+'],'+how+')">Подтвердить</button>')
+}
+function correct17(i){
+let next=bounds13(m17+'-01',1,1)[0].slice(0,7)
+open8('Корректировка периода',`<form id=art12 onsubmit="event.preventDefault();post17(${i})"><p>${units[i]} · ${monthName17(m17)}</p><select id=action17 onchange="el('amount17').hidden=this.value==='0'"><option value=1>Новая версия закрытого месяца</option><option value=0>Переоткрыть для редактирования</option><option value=2>Признать в открытом периоде</option></select><div id=amount17><label>Расход по статье<select id=article17>${opt9(articles.filter(x=>!x.k&&!x.off&&x.g<6&&x.id!==24).map(x=>[x.id,safe12(x.n)]),7)}</select></label><label>Сумма в рублях<input id=cost17 type=number min=0.01 step=0.01></label><label>Открытый период для третьего варианта<input id=next17 type=month value="${next}"></label><small>В этом примере счёт ещё не оплачен. Корректировка влияет только на прибыль.</small></div><label>Причина<input id=why17 required maxlength=200></label><button class=done>Подтвердить</button></form>`)
+}
+function post17(i){
+let s=state17().units[i],action=+el('action17').value,why=el('why17').value.trim(),a=+el('cost17').value,target=action===2?el('next17').value:m17
+if(role17||!why||s.phase!==2)return
+if(!action){s.phase=1;event17(i,'Переоткрыт · '+why);for(let key of [netOf[i],-1])if(state17().groups[key])state17().groups[key].stale=true}
+else{
+if(!(a>0&&Number.isFinite(a)))return alert('Введите сумму расхода')
+if(action===2&&(!target||target<=m17||state17(target).units[i].phase===2))return alert('Выберите более поздний открытый месяц')
+late17.push({id:+el('article17').value,b:i,a:-round12(a),d:'',p:bounds13(target+'-01',1)[1],n:'Корректировка за '+monthName17(m17)+' · '+why,src:'Начисление',ref:'adjust'})
+if(action===1)save17(i,why)
+else{event17(i,'Отнесено на '+monthName17(target)+' · '+price14(a)+' · '+why);event17(i,'Расход за '+monthName17(m17)+' · '+why,target)}
+}
+pop.close();render17();if(action===1)versions17(i)
+}
+function versions17(i){
+let v=state17().units[i].versions
+open8('Версии отчёта',`<p>${units[i]} · ${monthName17(m17)}</p><div class=row>${['left17','right17'].map((n,j)=>'<select id='+n+' onchange="diff17('+i+')">'+opt9(v.map((x,k)=>[k,'Версия '+(k+1)]),j?v.length-1:0)+'</select>').join('')}</div><div id=diff17></div>`)
+diff17(i)}
+function operationChanges17(a,b){
+let bag=new Map()
+for(let [version,sign] of [[a,-1],[b,1]])for(let r of version.pl.operations.concat(version.cash.operations.filter(o=>!o[3]))){let k=JSON.stringify(r);bag.set(k,(bag.get(k)||0)+sign)}
+let changes=[...bag].filter(([k,n])=>n)
+return '<details><summary>Изменения операций · '+changes.length+'</summary>'+changes.map(([k,n])=>{let [name,amount,d,p]=JSON.parse(k);return '<div class=ck17>'+safe12(name)+'<small>'+(n>0?'Добавлено':'Исключено')+' · '+price14(amount*Math.abs(n))+' · '+fmt12(p||d)+'</small></div>'}).join('')+'</details>'}
+function diff17(i){
+let v=state17().units[i].versions,a=v[+el('left17').value],b=v[+el('right17').value]
+el('diff17').innerHTML=[...new Set([a,b])].map(x=>'<p class=hint>'+safe12(x.why)+'<small>'+x.who+' · '+x.at+'</small></p>').join('')+line('Изменение чистой прибыли',price14(b.pl.values[2]-a.pl.values[2]))+line('Изменение остатка денег',price14(b.cash.values[2]-a.cash.values[2]))+operationChanges17(a,b)+['pl','cash'].map((key,j)=>{
+let idx=x=>Object.fromEntries(x[key].lines.map(([n,v,t])=>[t+'|'+n,v])),x=idx(a),y=idx(b)
+return '<details '+(!j?'open':'')+'><summary>'+RT[1-j]+'</summary>'+[...new Set([...Object.keys(x),...Object.keys(y)])].map(k=>'<div class="ck17 '+(x[k]!==y[k]?'changed17':'')+'">'+safe12(k.split('|').slice(1).join('|'))+'<small>'+price14(x[k]||0)+' → '+price14(y[k]||0)+'</small></div>').join('')+'</details>'}).join('')
+}
+function consolidate17(){
+let ids=ids17(),st=state17()
+if(role17||branch17!==-1||!ids.every(i=>st.units[i].phase===2))return
+let old=st.groups[net17],snap=data17(ids)
+st.groups[net17]={stale:false,snap,history:[...(old?.history||[]),snap]}
+event17(-1,'Сводный отчёт · '+(net17<0?'Компания':nets[net17])+' · версия '+st.groups[net17].history.length);render17()
+}
+function render17(){
+init17()
+let ids=ids17(),st=state17(),opened=ids.filter(i=>st.units[i].phase!==2),count=ids.length-opened.length,locked=opened.filter(i=>checks17(i).some(c=>c.hard)),g=branch17===-1?st.groups[net17]:null,closed=!opened.length
+let data=closed&&g&&!g.stale?g.snap:closed&&ids.length===1?st.units[ids[0]].versions.at(-1):data17(ids)
+let v=data.pl.values,c=data.cash.values
+close17.innerHTML=`<div class="row controls"><h1>Закрытие периода</h1><input type=month value="${m17}" aria-label="Отчётный месяц" onchange="if(this.value){m17=this.value;notice17='';render17()}"><select aria-label="Пример роли" onchange="role17=+this.value;net17=role17===1?2:-1;branch17=-1;notice17='';render17()">${opt9([[0,'Собственник'],[1,'Управляющий · Нравится!'],[2,'Только просмотр']],role17)}</select></div>
+<div class=row><select aria-label="Сеть" onchange="net17=+this.value;branch17=-1;notice17='';render17()">${opt9(role17===1?[[2,nets[2]]]:[[-1,'Вся компания'],...nets.map((x,i)=>[i,x])],net17)}</select><select aria-label="Филиал" onchange="branch17=+this.value;notice17='';render17()">${opt9([[-1,'Все филиалы'],...units.map((x,i)=>[i,x]).filter(([i])=>net17<0||netOf[i]===net17)],branch17)}</select>${role17!==2&&opened.length?'<button class=push onclick="settings17(['+opened+'])">Настройки</button><button onclick="ask17(['+opened+'],2)">Проверить расписание</button>':''}</div>
+${notice17?'<div class=hint>'+notice17+'</div>':''}
+${!data.pl.operations.length&&!data.cash.operations.length?'<p class=hint>За этот месяц нет операций. Остаток денег перенесён с предыдущего периода.</p>':''}
+<div class=balances><div class="hero card17">Закрыто · ${count} из ${ids.length}<div class=big>${Math.round(count/ids.length*100)}%</div><progress value="${count}" max="${ids.length}"></progress><small>Блокирующие замечания · ${locked.length} филиалов</small></div>
+<div class=card17>Чистая прибыль<div class=big>${price14(v[2])}</div><small>Выручка · ${price14(v[0])}</small></div><div class=card17>Остаток денежных средств<div class=big>${price14(c[2])}</div><small>Денежный поток · ${price14(c[1])}</small></div></div>
+<section><div class=row><h2>${monthName17(m17)}</h2><span class=tag>${g?.stale?'Требуется пересчёт':closed&&(g||branch17!==-1)?'Закрыто':'Предварительные данные'}</span>${opened.length&&role17!==2?'<button class="push done" onclick="ask17(['+opened+'])">Закрыть готовые филиалы</button>':closed&&!role17&&branch17===-1&&(!g||g.stale)?'<button class="push done" onclick="consolidate17()">Сформировать итог · '+(net17<0?'компания':'сеть')+'</button>':''}</div>
+${ids.map(i=>{let s=st.units[i],x=checks17(i),done=s.phase===2,a=x.filter(y=>y.hard).length,can=allowed17(i)
+return `<div class=ck17><div class=row><h2>${units[i]}</h2><span class="tag ${a&&!done?'hot':''}">${['Открыт','На проверке','Закрыт'][s.phase]}</span><b class=push>${price14((done?s.versions.at(-1):data17([i])).pl.values[2])}</b></div><small>${modes17[s.mode]}${[1,2].includes(s.mode)?' · '+s.day+' числа следующего месяца':''}　·　${done?'Версия '+s.versions.length:'Блокирует закрытие · '+a+'　 Рекомендации · '+(x.length-a)}</small>
+<div class=row>${!done?'<button onclick="inspect17('+i+')">Проверки</button>':''}${can&&!done?'<button onclick="settings17(['+i+'])">Настройки</button>'+(s.phase?'':'<button onclick="run17(['+i+'],0)">На проверку</button>')+'<button onclick="ask17(['+i+'])">Закрыть</button>':''}${s.versions.length?'<button onclick="versions17('+i+')">Версии и сравнение</button>':''}${!role17&&done?'<button onclick="correct17('+i+')">Корректировка</button>':''}</div></div>`}).join('')}</section>
+<section><h2>История действий</h2>${st.events.filter(x=>ids.includes(x.i)||x.i===-1&&!role17).map(x=>'<p>'+safe12(x.title)+'<small>'+(units[x.i]||'Сводный отчёт')+' · '+x.who+' · '+x.time+'</small></p>').join('')||'<p>По выбранным филиалам действий пока нет.</p>'}</section>
+<small>Пример за декабрь 2026 года. Ноябрь уже закрыт. Доступны данные за ноябрь и 1–28 декабря, дополненные журналом. Итоги включают все расходы. Имитация ролей действует в разделе закрытия. Изменения хранятся до перезагрузки.</small>`
+}
+
+const example19=['Егор','Валентина','Марина']
+function pay19(branch,master){
+return [{Егор:0.60},{Валентина:0.40},{Марина:0.50}][branch][master]
+}
+let tips19=true
+try{tips19=localStorage.getItem('papaya.tips19')!=='off'}catch{}
+const prefs18=(()=>{
+const root=el('prefs18'),clone=structuredClone,models=['Классический салон','Без администратора','Самозанятые мастера','Аренда рабочих мест','Смешанная модель','Терминал самообслуживания'],notes=['Оплата в общей кассе администратора','Мастера принимают платежи салона','Мастер перечисляет комиссию салону','Фиксированная плата или процент','Условия зависят от сотрудника','Клиент самостоятельно проводит оплату'],levels=['Базовый','Расширенный','Профессиональный'],views=['Вся выручка','Только поступления салона','Оба представления'],features=['Календарь','Отчёты','Планирование','Закрытие периода'],blocks=['Модель работы и выручка','Состав разделов','Кассы и каналы оплаты','График выплат','Согласование расходов','Регулярные платежи','Закрытие месяца','Роли и права','Материалы','Распределение расходов'],steps=['Модель работы','Разделы и выручка','Правила','Проверка'],roles=['Мастер','Мастер-администратор','Администратор','Управляющий','Собственник']
+let index=1,step=0,saved=[],status='',persist=true
+function preset(m){
+return [{model:m,view:[0,0,2,1,2,0][m],rent:m===3?25000:0},{level:2,on:[true,true,true,true]},{shift:m===0,personal:[1,2,4].includes(m),float:3000,confirm:false,transfer:0,channels:[{n:'Терминал Сбер',s:1},{n:'Система быстрых платежей',s:2}]},{day:0,schedule:1},{mode:0,limit:3000},{remind:3,enabled:true},{mode:0,day:10},{roles:[false,false,false,true,true]},{mode:1},{mode:0}]
+}
+let profiles=[preset(2),preset(0),preset(0)]
+try{let state=JSON.parse(localStorage.getItem('papaya.profiles18'));if(state?.profiles?.length===3){profiles=state.profiles;saved=state.saved;index=state.index}}catch{persist=false}
+for(const x of [...profiles,...saved.map(t=>t.data)]){delete x[3].rate;delete x[0].fee}
+let draft=clone(profiles[index])
+const p=()=>draft,esc=safe12,opt=(a,k)=>a.map((x,i)=>'<option value="'+i+'" '+(i===k?'selected':'')+'>'+esc(x)+'</option>').join(''),btn=(t,js,cls='')=>'<button class="'+cls+'" onclick="prefs18.'+js+'">'+t+'</button>'
+const select=(n,b,k,a)=>'<label>'+n+'<select onchange="prefs18.set('+b+',\''+k+'\',+this.value)">'+opt(a,draft[b][k])+'</select></label>'
+const number=(n,b,k,max,min=0)=>'<label>'+n+'<input type=number min='+min+' max='+max+' value="'+draft[b][k]+'" onchange="this.value=Math.min(this.max,Math.max(this.min,Math.round(this.value)));prefs18.set('+b+',\''+k+'\',+this.value)"></label>'
+const toggle=(n,b,k,i)=>'<label class=toggle18><span>'+n+'</span><input type=checkbox '+((i==null?draft[b][k]:draft[b][k][i])?'checked':'')+' onchange="prefs18.set('+b+',\''+k+'\',this.checked,'+(i??-1)+')"></label>'
+function saveLocal(){try{localStorage.setItem('papaya.profiles18',JSON.stringify({profiles,saved,index:active}));persist=true}catch{persist=false}}
+function changed(){return blocks.map((n,i)=>JSON.stringify(profiles[index][i])!==JSON.stringify(draft[i])?n:'').filter(Boolean)}
+function set(b,k,v,i=-1){if(i<0)draft[b][k]=v;else draft[b][k][i]=v
+if(b===1&&k==='level')draft[1].on=[v>=1,v>=1,v===2,v>=1]
+if(b===0&&k==='model'){let d=preset(v);draft[0]=d[0];for(let key of ['shift','personal','transfer'])draft[2][key]=d[2][key]}
+status='';render()}
+function summary(){
+let a=draft[0],sale=100000,own=[0,1,5].includes(a.model)?sale:a.model===3?a.rent:sale*(1-pay19(index,example19[index]))
+return `<div class="summary18"><small>Предпросмотр · ${branches[index]}</small><h2>${models[a.model]}</h2><p>${notes[a.model]}</p>${line('Оплачено клиентами',rub(sale))}${a.view!==1?line('Управленческий оборот',rub(sale)):''}${a.view!==0?line('Получает салон',rub(own)):''}<small>${[2,4].includes(a.model)?'Пример по правилу мастера · '+example19[index]+' · '+Math.round(pay19(index,example19[index])*100)+'% мастеру. ':''}Расчёт на условных суммах. Личные средства мастера не увеличивают доступный остаток салона.</small></div>
+<section><b>Доступные разделы</b><p>Обзор · Операции · Кассы · Взаиморасчёты${features.map((n,i)=>draft[1].on[i]?' · '+n:'').join('')}</p><small>Скрытые разделы сохраняют данные. В демонстрации выбранный профиль определяет видимость разделов во всём меню.</small></section>`
+}
+function page(){
+let a=draft[0],c=draft[2]
+if(step===0)return '<h2>Как работает салон?</h2><p>Выбор модели подставляет способ учёта выручки и режим кассы. Их можно изменить.</p><div class=models18>'+models.map((n,i)=>btn(n+'<small>'+notes[i]+'</small>',"set(0,'model',"+i+")",i===a.model?'selected18':'')).join('')+'</div>'+(a.model===3?number('Аренда за месяц, ₽',0,'rent',1000000):'')
+if(step===1)return '<h2>Что показывать в финансах?</h2>'+select('Отображение выручки',0,'view',views)+select('Начальный набор функций',1,'level',levels)+'<small>Выберите готовый набор и уточните состав вручную.</small>'+features.map((n,i)=>toggle(n,1,'on',i)).join('')
+if(step===2)return `<h2>Правила филиала</h2><details open><summary>Касса и способы оплаты</summary>${toggle('Открывать и закрывать смены',2,'shift')}${toggle('Индивидуальные кассы мастеров',2,'personal')}${toggle('Подтверждать получение инкассации',2,'confirm')}${number('Разменный остаток, ₽',2,'float',1000000)}${a.model===0||a.model===4?select('Передача кассы между администраторами',2,'transfer',['Общая без ответственного','С обязательной сверкой','Без обязательной сверки']):''}<p>Наличные и расчётный счёт доступны всегда.</p>${c.channels.map((x,i)=>'<div class=row><b>'+esc(x.n)+'</b>'+btn('Удалить','remove('+i+')','push')+'</div>').join('')}<div class=row><input placeholder="Например, терминал ВТБ" id=ch18 maxlength=60><select id=chan18><option value=1>Терминал</option><option value=2>Быстрые платежи</option></select>${btn('Добавить','channel()')}</div></details>
+<details><summary>Сотрудники и подотчёт</summary><p><b>Вознаграждение мастера</b><br><small>Поступает из модуля «Правила расчёта зарплат». Для каждого мастера в каждом филиале действует своё правило. При копировании настроек оно не переносится.</small></p>${select('Периодичность выплат',3,'schedule',['Ежедневно','Еженедельно','Каждые две недели','Дважды в месяц','Ежемесячно','По требованию'])}<small>Расчёты раздельно по филиалам. Подтверждение сотрудником не требуется.</small>${roles.map((n,i)=>toggle('Личные средства · '+n,7,'roles',i)).join('')}</details>
+<details><summary>Расходы и напоминания</summary>${select('Согласование расходов',4,'mode',['Без согласования','После оплаты','До оплаты','По сумме'])}${draft[4].mode===3?number('Согласовать свыше, ₽',4,'limit',10000000):''}${toggle('Напоминать о регулярных платежах',5,'enabled')}${number('Дней до платежа',5,'remind',30)}</details>
+<details><summary>Учёт затрат и закрытие</summary>${select('Материалы по умолчанию',8,'mode',modes15)}${select('Постоянные расходы по умолчанию',9,'mode',['По выручке','По часам','Поровну'])}${select('Режим закрытия периода',6,'mode',modes17)}${[1,2].includes(draft[6].mode)?number('День следующего месяца',6,'day',28,1):''}<small>Для открытых месяцев. Закрытые версии сохраняются.</small></details>`
+return '<h2>Проверка перед применением</h2><p>'+branches[index]+'</p>'+line('Режим кассы',c.shift?'Сменный':'Непрерывный')+line('Каналы оплаты',c.channels.length+2)+line('Выручка',views[a.view])+line('Закрытие',modes17[draft[6].mode])+'<p class=hint>Изменения · '+(changed().join(', ')||'Только выбор активного профиля')+'</p><p>Изменения применятся к профилю «'+branches[index]+'». Остатки и история операций сохранятся.</p>'+btn('Применить к филиалу','apply()','main18')
+}
+function render(){
+let expanded=[...root.querySelectorAll('details')].map(d=>d.open)
+root.innerHTML=`<div class="row controls"><h1>Мастер настройки</h1><select class=push aria-label="Профиль" onchange="prefs18.choose(+this.value)">${opt(branches,index)}</select>${btn('Копировать настройки','copy()')}${btn('Мои шаблоны','templates()')}</div>
+<div class="row steps18">${steps.map((x,i)=>btn((i+1)+' · '+x,'go('+i+')',step===i?'main18':'')).join('')}</div>
+${status?'<p class=hint role=status>'+status+'</p>':''}<div class=split18><section>${page()}<div class="row footer18">${btn('Сбросить черновик','reset()')}${step?btn('Назад','go('+(step-1)+')','push'):''}${step<3?btn('Далее →','go('+(step+1)+')','main18'):''}</div></section><aside><section><label class=toggle18><span>Подсказки во всех разделах</span><input type=checkbox ${tips19?'checked':''} onchange="toggleTips19(this.checked)"></label><small>Нажмите на знак вопроса для пояснения. Выбор действует сразу в этом браузере.</small></section>${summary()}</aside></div>
+<p><small>Демо · Три операционных профиля. «Нравится!» объединяет оба филиала отчётности. Работают меню, каналы, режим кассы, правила по умолчанию и настройки закрытия. Согласования, уведомления, схема вознаграждений, роли, получатели денег и модели выручки показаны как настройки и примеры. Исторические отчёты по модели выручки не пересчитываются. ${persist?'Профили и шаблоны хранятся в этом браузере.':'Сохранение доступно только до перезагрузки.'}</small></p>`
+root.querySelectorAll('details').forEach((d,i)=>{if(expanded[i]!=null)d.open=expanded[i]})
+}
+function choose(i){if(changed().length&&!confirm('Отменить несохранённые изменения?'))return render();index=i;reset()}
+function reset(){draft=clone(profiles[index]);status='';go(0)}
+function go(n){step=n;render()}
+function channel(){let n=el('ch18').value.trim();if(!n||['Наличные','Расчётный счёт',...draft[2].channels.map(x=>x.n)].some(t=>t.toLowerCase()===n.toLowerCase()))return alert('Введите уникальное название канала');draft[2].channels.push({n,s:+el('chan18').value});render()}
+function remove(i){draft[2].channels.splice(i,1);render()}
+function copy(){open8('Копирование в «'+branches[index]+'»','<label>Источник<select id=from18>'+profiles.map((x,i)=>i===index?'':'<option value="'+i+'">'+branches[i]+'</option>').join('')+saved.map((x,i)=>'<option value="'+(3+i)+'">'+esc(x.name)+'</option>').join('')+'</select></label><p><label><input type=checkbox checked onchange="for(let x of document.querySelectorAll(\'.copy18\'))x.checked=this.checked"> Все блоки</label></p>'+blocks.map((x,i)=>'<label style="display:block;padding:5px"><input class=copy18 type=checkbox checked id=copy18'+i+'> '+x+'</label>').join('')+'<p>Только настройки. Остатки, долги, операции и подключения банков не копируются.</p>'+btn('В черновик','transfer()','done'))}
+function transfer(){let n=+el('from18').value,from=n<3?profiles[n]:saved[n-3].data;blocks.forEach((x,i)=>{if(el('copy18'+i).checked)draft[i]=clone(from[i])});pop.close();status='Блоки скопированы в черновик. Проверьте изменения перед применением.';go(3)}
+function templates(){open8('Мои шаблоны','<p>Сохранить текущий черновик как шаблон</p><input id=name18 maxlength=48 placeholder="Название">'+btn('Сохранить','saveTemplate()','done')+saved.map((x,i)=>'<p class=row>'+esc(x.name)+btn('Загрузить в черновик','load('+i+')','push')+'</p>').join(''))}
+function saveTemplate(){let name=el('name18').value.trim();if(!name||saved.some(t=>t.name===name))return alert('Введите уникальное название');saved.push({name,data:clone(draft)});saveLocal();templates()}
+function load(i){draft=clone(saved[i].data);pop.close();status='Шаблон загружен в черновик';go(3)}
+let active=index
+function apply(){
+draft[8].custom=draft[8].custom||draft[8].mode!==profiles[index][8].mode;draft[9].custom=draft[9].custom||draft[9].mode!==profiles[index][9].mode;profiles[index]=clone(draft);active=index;saveLocal();sync()
+for(let m of Object.values(months17))m.units.forEach((x,i)=>{if(netOf[i]===index&&x.phase!==2){x.mode=draft[6].mode;x.day=draft[6].day}})
+salon.selectedIndex=index+1;withdraw=null;draw();status='Сохранено · '+branches[index];render()}
+function sync(){
+let menu=el('menu');profiles[active][1].on.forEach((v,i)=>menu.children[i+4].hidden=!v)
+pane.contentWindow.configure18?.(profiles.map(x=>x[2].shift))
+}
+return {render,set,choose,reset,go,channel,remove,copy,transfer,templates,load,saveTemplate,apply,sync,profile:i=>profiles[i],channels:b=>profiles[[1,0,2,0,active][b]]?.[2].channels||[]}
+})()
+
+const guide19={
+'Выручка':'Стоимость оказанных услуг и продаж за период. Дата оплаты может отличаться от даты визита.',
+'Все расходы':'Учитываются затраты, относящиеся к периоду, включая распределённую часть общих расходов.',
+'Чистая прибыль':'Из выручки за период вычитаются все относящиеся к нему расходы.',
+'Начальный остаток':'Сколько денег было на выбранных счетах и в кассах до первой операции периода.',
+'Чистый денежный поток':'Из фактических поступлений вычитаются выплаты за тот же период.',
+'Конечный остаток':'Начальный остаток плюс поступления за период за вычетом выплат.',
+'Закрыто ·':'Счётчик показывает число закрытых филиалов среди выбранных. Проверьте замечания в оставшихся филиалах.',
+'Остаток денежных средств':'Сумма на конец выбранного месяца. Сверьте её с остатками в кассах и на счетах.',
+'Календарь':'Показывает плановые платежи и прогноз остатка денег.',
+'Отчёты':'Открывает отчёты о движении денег, прибыли и расходах.',
+'Планирование':'Позволяет оценить, как загрузка и затраты меняют прибыль.',
+'Расчётная операционная прибыль':'Из ожидаемой выручки вычитаются переменные и постоянные затраты сценария.',
+'Проверка филиала':'Проверьте замечания по этому филиалу. Сначала устраните те, которые мешают закрытию месяца.',
+'Финансы':'Выберите период и филиал. Нажмите на карточку, чтобы увидеть подробности. Подсказки можно отключить в мастере настройки.',
+'По дням':'Переключайте показатели, чтобы сравнить дни одного месяца. Для сравнения филиалов выберите одинаковые даты.',
+'Прибыль за период':'Из выручки вычитаются расходы за выбранный период. Часть денег может ещё не поступить в кассу.',
+'Сколько можно изъять':'Проверьте ближайшие выплаты и запас денег перед изъятием. Прибыль за месяц и доступная сумма могут отличаться.',
+'Куда уходят':'Здесь каждая тысяча рублей выручки разделена между расходами и прибылью.',
+'Рабочие места':'Восемь оборудованных мест и три мастера в смене дают три доступных места для записи.',
+'План выручки':'Сравните факт с планом на эту дату. Прогноз показывает итог месяца, если текущий темп сохранится.',
+'Рейтинг филиалов':'Сравнивайте филиалы за один период. При разном числе мастеров проверьте также прибыль за час.',
+'Требует внимания':'Откройте пункт, чтобы проверить причину расхождения или срок платежа.',
+'Журнал операций':'Найдите платёж по дате и филиалу. Откройте строку для проверки статьи и источника денег.',
+'Кассы салонов':'Сверку можно провести в любой момент. В непрерывном режиме закрывать смену каждый вечер не нужно.',
+'История смен':'Сверяйте время проверки и расхождения по отдельным кассам.',
+'Сверка кассы':'Пересчитайте наличные и введите фактическую сумму. Разница покажет недостачу или излишек.',
+'Закрытие смены':'Пересчитайте деньги перед завершением смены. Передавать кассу друг другу могут администраторы.',
+'Взаиморасчёты':'Выберите сотрудника, чтобы проверить начисления, полученные деньги и оставшуюся сумму.',
+'К выплате':'Сколько салон ещё должен перечислить сотрудникам и другим получателям.',
+'К получению':'Суммы, которые должны поступить салону, например комиссия мастера. Карточка скрыта, если таких расчётов нет.',
+'Просрочено':'Срок уже прошёл. Проверьте, была ли оплата внесена в журнал.',
+'На руках':'Деньги у сотрудника, по которым ещё нужен расчёт или отчёт.',
+'Календарь расчётов':'Выберите дату, чтобы проверить получателя и основание выплаты.',
+'Платёжный календарь':'Перетащите плановый платёж на другой день и проверьте прогноз остатка. Сам перенос денег не списывает.',
+'Остаток к концу дня':'К остатку на начало дня прибавляются поступления и вычитаются выплаты. Отрицательная сумма показывает возможный кассовый разрыв.',
+'Обязательства':'Проверьте предстоящие платежи и их сроки, прежде чем переносить расходы.',
+'Финансовые отчёты':'Выберите компанию, сеть или филиал и период. Например, декабрьская аренда, оплаченная в ноябре, попадёт в разные месяцы в двух отчётах.',
+'Отчёт о движении':'Платёж отражается в день фактического получения или списания денег. Запланированные платежи сюда не входят.',
+'Отчёт о прибылях':'Доходы и расходы отражаются за период, к которому они относятся, независимо от даты оплаты.',
+'Прибыльность':'Сравните результат по мастерам и направлениям. Если расходы распределены приблизительно, проверьте выбранный способ распределения.',
+'Финансовое планирование':'Меняйте параметры и сравнивайте сценарии. Расчёты не меняют операции и правила оплаты труда.',
+'Возможности салона':'Укажите число оборудованных мест и сколько мастеров обычно работают одновременно.',
+'Расходы':'Меняйте долю выплат и стоимость материалов для оценки прибыли. Для начислений используются правила конкретного мастера в филиале.',
+'Цели на месяц':'Укажите желаемый результат и проверьте, хватит ли доступных часов для его достижения.',
+'Сравнение сценариев':'Сравните исходные показатели с изменёнными при одинаковом периоде расчёта.',
+'Загрузка рабочих':'Показывает, какая часть доступного времени занята визитами.',
+'Точка безубыточности':'При этой выручке салон покрывает расходы. Прибыль равна нулю.',
+'Выполнение плана':'Сравните расчётный результат с целью на месяц. Это оценка по параметрам сценария.',
+'Закрытие периода':'Проверьте операции каждого филиала. Закрыть прошедший месяц можно позже, когда поступят все документы.',
+'История действий':'Здесь можно проверить, когда и по какой причине менялся статус периода.',
+'Мастер настройки':'Выберите филиал, пройдите четыре шага и проверьте изменения. Переключатель подсказок действует сразу во всех разделах.',
+'Как работает салон':'Выберите, кто принимает оплату клиента. Если одни мастера принимают деньги сами, а другие через салон, выберите смешанную модель.',
+'Аренда за месяц':'Укажите фиксированную сумму за рабочее место. В примере она не зависит от числа визитов.',
+'Что показывать':'Выберите нужные разделы. Скрытие раздела сохраняет его данные.',
+'Отображение выручки':'Если клиент заплатил мастеру 1 000 ₽, а мастер передал салону 400 ₽, оборот составит 1 000 ₽, поступление салона — 400 ₽. Складывать их нельзя.',
+'Начальный набор':'Выберите готовый набор разделов и при необходимости измените его переключателями.',
+'Правила филиала':'Раскройте нужную группу. Перед применением можно проверить выбранные параметры.',
+'Касса и способы':'Добавьте отдельный канал для каждого терминала. Так проще сверить поступления по банкам.',
+'Открывать и закрывать':'Отключите для непрерывной работы кассы. Сверка останется доступной.',
+'Индивидуальные кассы':'Включите, если каждый мастер сам хранит и сверяет принятую наличность.',
+'Подтверждать получение':'Включите, если получатель должен отдельно отметить получение денег.',
+'Разменный остаток':'Сколько наличных оставить в кассе для сдачи после инкассации.',
+'Передача кассы':'Определяет порядок передачи наличных от одного администратора другому.',
+'Сотрудники и подотчёт':'Расчёт вознаграждения задаётся в модуле «Правила расчёта зарплат» отдельно для каждой пары «филиал и мастер». Здесь выбирается график выплат.',
+'Периодичность выплат':'Определяет, как часто рассчитываться с сотрудниками. Сумма начислений от графика не зависит.',
+'Личные средства':'Разрешите этой роли отмечать расходы, оплаченные из своих денег, для последующего возмещения.',
+'Расходы и напоминания':'Выберите, какие расходы требуют согласования и когда напоминать о платежах.',
+'Согласование расходов':'Укажите, какие операции передать на проверку руководителю.',
+'Согласовать свыше':'Для суммы выше этого значения потребуется согласование.',
+'Напоминать о регулярных':'Напоминание помогает не пропустить срок. Деньги автоматически не списываются.',
+'Дней до платежа':'Например, при значении 3 напоминание о платеже 10 числа придёт 7 числа.',
+'Учёт затрат':'Выберите способ распределения общих расходов и срок проверки прошедшего месяца.',
+'Материалы по умолчанию':'Задайте способ оценки расхода материалов для расчёта прибыльности.',
+'Постоянные расходы':'При равном распределении каждый филиал получает одинаковую часть расходов. При распределении по выручке больше приходится на филиалы с высоким оборотом.',
+'Режим закрытия':'Выберите порядок проверки месяца. Дата закрытия может быть позже последнего дня месяца.',
+'День следующего месяца':'Например, выберите 5, чтобы оставить несколько дней на документы за прошлый месяц.',
+'Проверка перед применением':'Проверьте филиал и параметры. Правила вознаграждения мастеров сохраняются без изменений.',
+'Доступные разделы':'Так будет выглядеть состав меню после применения настроек.'
+}
+const docs19=new Set()
+function toggleTips19(on){
+ tips19=on
+ try{localStorage.setItem('papaya.tips19',on?'on':'off')}catch{}
+ for(const d of docs19)d.documentElement.classList.toggle('noTips19',!on)
+}
+function attach19(d){
+ if(!d||docs19.has(d))return
+ docs19.add(d)
+ d.documentElement.classList.toggle('noTips19',!tips19)
+ const style=d.createElement('style')
+ style.textContent='.noTips19 .tip19{display:none!important}.tip19:before{content:"?"}body .tip19{display:inline-grid;place-items:center;vertical-align:middle;margin-left:6px;border:1px solid currentColor;border-radius:50%;width:17px;height:17px;font:600 11px/1 Arial;opacity:.64;cursor:help;flex:none;color:inherit;pointer-events:auto}.tip19:hover,.tip19:focus{opacity:1;background:#ffe19b;color:#222}dialog.help19{position:fixed;inset:0;margin:auto;padding:24px;width:min(380px,88vw);height:fit-content;box-sizing:border-box;border:none;border-radius:20px;background:white;color:#232622;box-shadow:0 12px 64px #0002;text-align:left}dialog.help19::backdrop{background:#12171155}dialog.help19 p{font:15px/1.5 system-ui;color:#454943;margin:14px 0 20px}dialog.help19 button{background:#232622;color:white;border:0;border-radius:12px;padding:10px 19px;cursor:pointer}@media print{.tip19,.help19{display:none!important}}'
+ d.head.append(style)
+ function scan(){
+ for(const e of d.querySelectorAll('header>small,.dark16>small:first-child,h1,h2,summary,.balances>* ,#prefs18 label:not(.toggle18),.toggle18>span,.summary18+section>b,.wide .row>span:first-child,.gold.card')){
+ if(e.querySelector('.tip19'))continue
+ const t=[...e.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join('').trim()
+ const key=e.closest('.ck17')?'Проверка филиала':e.nextElementSibling?.textContent.startsWith('Основная касса')?'Кассы салонов':Object.keys(guide19).find(k=>t.startsWith(k))
+ if(!key)continue
+ const i=d.createElement('span')
+ i.className='tip19';i.tabIndex=0;i.setAttribute('role','button');i.setAttribute('aria-label','Пояснение • '+t)
+ const show=ev=>{
+ ev.preventDefault();ev.stopPropagation()
+ const box=d.createElement('dialog');box.className='help19';box.setAttribute('aria-label',t)
+ box.innerHTML='<strong></strong><p></p><button type="button">Понятно</button>'
+ box.firstChild.textContent=t;box.children[1].textContent=guide19[key]
+ box.lastChild.onclick=()=>box.close()
+ box.onclick=x=>{if(x.target===box)box.close()}
+ box.onclose=()=>box.remove();d.body.append(box);box.showModal()
+ }
+ i.onclick=show;i.onkeydown=x=>{if(['Enter',' '].includes(x.key))show(x)}
+ const n=[...e.childNodes].find(v=>v.nodeType===3&&v.textContent.trim())
+ n.after(i)
+ }
+ }
+ let queued=false
+ new MutationObserver(()=>{if(!queued){queued=true;requestAnimationFrame(()=>{queued=false;scan()})}}).observe(d.body,{childList:true,subtree:true})
+ scan()
+}
+if(typeof MutationObserver!=='undefined'){
+ attach19(document)
+ pane.addEventListener('load',()=>attach19(pane.contentDocument))
+}
+
+pane.srcdoc=document.getElementById('sourceDoc').textContent
+</script></html>
